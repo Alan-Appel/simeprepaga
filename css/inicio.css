@@ -1,0 +1,126 @@
+/* Inicio con identidad de SIME (v0.8.3). Solo se carga en la portada.
+   Lenguaje tomado de las campañas: fotografía humana en marcos redondeados, curva azul-verde,
+   tarjeta blanca sobre fondo niebla, títulos Manrope que combinan fino y negrita. */
+.is-home main { overflow-x: clip; }
+.hx-eyebrow { margin: 0; font-family: var(--font-display); font-size: .8125rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--ok-ink); }
+.hx-green { color: var(--ok-ink); }
+
+/* ---------- 1. Portada ---------- */
+.hx { position: relative; isolation: isolate; padding: var(--s-48) 0 var(--s-64); background: linear-gradient(180deg, #F2F0F3 0%, #F2F0F3 72%, var(--surface) 100%); }
+.hx-swoosh { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+.hx-grid { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); gap: var(--s-48); align-items: center; }
+.hx-copy { display: grid; gap: var(--s-24); align-content: center; }
+.hx h1 { font-size: clamp(2.4rem, 1.4rem + 3.2vw, 4rem); font-weight: 800; line-height: 1.04; letter-spacing: -.035em; max-width: 12ch; }
+.hx h1 .w-light { font-weight: 300; display: block; }
+.hx-lead { font-size: 1.1875rem; color: var(--ink-2); max-width: 36ch; }
+
+.hx-art { position: relative; aspect-ratio: 1.12; }
+.hx-art figure { margin: 0; position: absolute; overflow: hidden; background: #DDE7F0; box-shadow: 0 24px 48px -20px rgba(26, 45, 94, .35); }
+.hx-art .ph-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hx-main { inset: 6% 0 4% 14%; border-radius: 44px 44px 44px 180px; }
+.hx-main .ph-img { object-position: 30% 30%; }
+.hx-sm-1 { left: 0; top: 0; width: 30%; aspect-ratio: .78; border-radius: 28px; border: 6px solid #F2F0F3; }
+.hx-sm-1 .ph-img { object-position: 50% 0; }
+.hx-sm-2 { right: -2%; bottom: -8%; width: 34%; aspect-ratio: 1; border-radius: 50%; border: 6px solid var(--surface); }
+.hx-badge { position: absolute; left: 9%; bottom: 10%; width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; background: var(--sime-blue); color: #fff; box-shadow: 0 10px 24px -8px rgba(26, 45, 94, .6); }
+.hx-badge svg { width: 30px; height: 30px; }
+
+/* Composición de marca cuando no hay foto autorizada: mismo marco, sin parecer un vacío. */
+.ph-brand { display: block; width: 100%; height: 100%; color: #fff; background: linear-gradient(135deg, var(--sime-blue) 0%, #2E6E95 55%, var(--sime-green) 100%); }
+.ph-brand svg { width: 100%; height: 100%; display: block; }
+.hx-sm-1 .ph-brand { background: linear-gradient(160deg, var(--sime-green) 0%, #2E6E95 100%); }
+.hx-sm-2 .ph-brand { background: linear-gradient(200deg, #2E6E95 0%, var(--sime-blue) 100%); }
+
+/* Selector por tipo: la tarjeta blanca de la campaña, apoyada sobre la portada. */
+.hx-finder { position: relative; margin-top: var(--s-48); display: grid; gap: var(--s-16); padding: var(--s-24) var(--s-32) var(--s-32); background: var(--surface); border-radius: 28px; box-shadow: 0 1px 2px rgba(24, 33, 58, .06), 0 24px 48px -24px rgba(24, 33, 58, .22); }
+.hf-head { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s-8) var(--s-16); flex-wrap: wrap; }
+.hf-head h2 { font-size: clamp(1.25rem, 1.1rem + .6vw, 1.5rem); }
+.hf-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-12); }
+.hx-finder .audience-card { display: grid; grid-template-columns: 48px minmax(0, 1fr) auto; align-items: center; gap: var(--s-16); height: 100%; padding: var(--s-16) var(--s-16) var(--s-16) var(--s-16); border: 1.5px solid var(--line); border-radius: 20px; background: var(--surface); }
+.hx-finder .audience-card:hover { border-color: var(--sime-green); box-shadow: none; background: #F7FBFA; }
+.hx-finder .ac-icon { width: 48px; height: 48px; background: var(--sime-blue); color: #fff; }
+.hx-finder .hf-familiar .ac-icon { background: var(--sime-green); color: var(--sime-blue-deep); }
+.hx-finder .hf-empresas .ac-icon { background: #2E6E95; }
+.ac-text { display: grid; gap: 2px; }
+.ac-name { font-family: var(--font-display); font-weight: 800; font-size: 1.125rem; color: var(--sime-blue); }
+.ac-blurb { font-size: var(--fs-14); color: var(--ink-2); line-height: 1.4; }
+.ac-arrow { color: var(--sime-blue); }
+.hx-note { margin-top: var(--s-12); font-size: .8125rem; color: var(--ink-2); }
+
+/* ---------- 3. Planes destacados ---------- */
+.fx { display: block; padding-top: var(--s-48); }
+.fx .wrap { width: 100%; }
+.fx .featured-list .fp { padding: 0; gap: 0; grid-template-rows: auto 1fr; border-radius: 24px; overflow: hidden; }
+.fx .featured-list .fp::before { display: none; }
+.fx-band { --c: var(--sime-blue); --ci: #fff; display: flex; align-items: center; gap: var(--s-12); padding: var(--s-16) var(--s-24); background: var(--c); color: var(--ci); position: relative; overflow: hidden; }
+.fx-band::after { content: ""; position: absolute; right: -40px; top: -70px; width: 180px; height: 180px; border-radius: 50%; border: 26px solid currentColor; opacity: .14; }
+.fx-familiar .fx-band { --c: var(--sime-green); --ci: var(--sime-blue-deep); }
+.fx-empresas .fx-band { --c: #2E6E95; }
+.fx-icon { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: rgba(255, 255, 255, .18); }
+.fx-icon svg { width: 20px; height: 20px; }
+.fx-type { font-family: var(--font-display); font-weight: 800; font-size: .9375rem; letter-spacing: .02em; margin-right: auto; }
+.fx-band .demo-text { background: rgba(255, 255, 255, .92); color: var(--sime-blue-deep); position: relative; z-index: 1; }
+.fx-body { display: grid; grid-template-rows: auto auto 1fr auto; gap: var(--s-12); padding: var(--s-24); }
+.fx .fp-name { font-size: 1.5rem; letter-spacing: -.02em; }
+
+/* ---------- 4. Cotización ---------- */
+.qx-band { padding-block: var(--s-48); }
+.qx { position: relative; overflow: hidden; isolation: isolate; display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: var(--s-48); align-items: center; padding: var(--s-48) var(--s-48); border-radius: 32px; background: linear-gradient(120deg, var(--sime-blue-deep) 0%, var(--sime-blue) 60%, #2E6E95 100%); color: #fff; }
+.qx-curve { position: absolute; right: 0; top: 0; width: 60%; height: 100%; z-index: -1; }
+.qx h2 { color: #fff; font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.5rem); }
+.qx-copy { display: grid; gap: var(--s-16); justify-items: start; }
+.qx-copy p { color: #DCE6F5; max-width: 38ch; }
+.qx-steps { grid-template-columns: minmax(0, 1fr); gap: var(--s-12); }
+.qx-steps li { display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: var(--s-16); row-gap: 2px; align-items: center; padding: var(--s-12) var(--s-16); border-radius: 20px; background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .16); }
+.qx-steps li::before { grid-row: 1 / span 2; }
+.qx-steps h3 { color: #fff; font-size: 1.0625rem; }
+.qx-steps p { color: #DCE6F5; font-size: var(--fs-14); }
+
+/* ---------- 5. Respaldo ---------- */
+.bx-band { padding-top: var(--s-32); }
+.bx { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: var(--s-64); align-items: center; }
+.bx-art { position: relative; padding-bottom: var(--s-32); }
+.bx-photo { margin: 0; aspect-ratio: 1.45; border-radius: 180px 32px 32px 32px; overflow: hidden; background: #DDE7F0; }
+.bx-photo .ph-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.bx-photo .ph-brand { background: linear-gradient(135deg, #2E6E95 0%, var(--sime-blue) 100%); }
+.bx-lockup { position: absolute; right: var(--s-24); bottom: 0; display: flex; align-items: center; gap: var(--s-16); padding: var(--s-16) var(--s-24); background: var(--surface); border-radius: 20px; box-shadow: 0 18px 40px -18px rgba(24, 33, 58, .4); }
+.bx-sep { width: 1px; align-self: stretch; background: var(--line); }
+.bx-sb { display: grid; font-family: Georgia, 'Times New Roman', serif; font-size: 1.125rem; line-height: 1.1; color: #3A3F4B; letter-spacing: .01em; }
+.bx-sb span { font-family: var(--font); font-size: .6875rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-2); }
+.bx-copy { display: grid; gap: var(--s-16); justify-items: start; }
+.bx-copy h2 { font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.5rem); }
+.bx-lead { font-size: 1.0625rem; color: var(--ink-2); max-width: 44ch; }
+
+/* ---------- Adaptación ---------- */
+@media (max-width: 1020px) {
+  .hx-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s-32); }
+  .qx { grid-template-columns: minmax(0, 1fr); padding: var(--s-32); gap: var(--s-24); }
+  .bx { gap: var(--s-32); }
+}
+@media (max-width: 760px) {
+  .hx { padding: var(--s-24) 0 var(--s-32); }
+  .hx-grid { grid-template-columns: minmax(0, 1fr); gap: var(--s-24); }
+  .hx-art { order: -1; aspect-ratio: 1.25; margin: 0 4px var(--s-8); }
+  .hx-main { inset: 0 0 6% 10%; border-radius: 28px 28px 28px 120px; }
+  .hx-sm-1 { width: 30%; top: auto; bottom: 0; border-width: 4px; border-radius: 20px; }
+  .hx-sm-2 { width: 30%; right: -1%; bottom: -6%; border-width: 4px; }
+  .hx-badge { display: none; }
+  .hx-copy { gap: var(--s-16); }
+  .hx h1 { font-size: 2.375rem; max-width: none; }
+  .hx-lead { font-size: 1.0625rem; }
+  .hx .hero-actions .btn { flex: 1 1 auto; justify-content: center; }
+  .hx-finder { margin-top: var(--s-32); padding: var(--s-16); border-radius: 22px; gap: var(--s-12); }
+  .hf-list { grid-template-columns: minmax(0, 1fr); gap: var(--s-8); }
+  .hx-finder .audience-card { grid-template-columns: 44px minmax(0, 1fr) auto; padding: var(--s-12); border-radius: 16px; gap: var(--s-12); }
+  .hx-finder .ac-icon { width: 44px; height: 44px; }
+  .fx { padding-top: var(--s-32); }
+  .fx-body { padding: var(--s-16); }
+  .qx-band { padding-block: var(--s-32); }
+  .qx { padding: var(--s-24); border-radius: 24px; }
+  .qx-steps { grid-template-columns: minmax(0, 1fr); }
+  .bx { grid-template-columns: minmax(0, 1fr); }
+  .bx-photo { border-radius: 110px 24px 24px 24px; }
+  .bx-lockup { right: var(--s-12); left: var(--s-12); justify-content: center; padding: var(--s-12) var(--s-16); }
+}
+@media (forced-colors: active) { .fx-band, .qx { border: 1px solid CanvasText; } }
+@media (max-width: 760px) { .hx-swoosh { display: none; } }

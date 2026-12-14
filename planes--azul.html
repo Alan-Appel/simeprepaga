@@ -1,0 +1,944 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Plan Azul: coberturas, límites y condiciones · SIME Medicina Prepaga</title>
+  <meta name="claude:search" content="Vista previa navegable del sitio web de SIME Medicina Prepaga en desarrollo, con el catálogo de planes oficiales de SIME y formularios sin envío.">
+      <meta name="description" content="Cobertura especializada en salud prostática: consultas urológicas, chequeo, estudios, biopsia y cirugía. Plan de medicina prepaga de SIME en Paraguay.">
+  
+  <meta name="robots" content="noindex, nofollow">  
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SIME Medicina Prepaga">
+  <meta property="og:locale" content="es_PY">
+  <meta property="og:title" content="Plan Azul: coberturas, límites y condiciones · SIME Medicina Prepaga">
+  <meta property="og:description" content="Cobertura especializada en salud prostática: consultas urológicas, chequeo, estudios, biopsia y cirugía. Plan de medicina prepaga de SIME en Paraguay.">
+  
+  
+  <meta name="twitter:card" content="summary">
+    
+  <script id="sime-analytics-config">window.dataLayer=window.dataLayer||[];window.SIME_ANALYTICS={"enabled":false,"ga4":null,"gtm":null,"consent":null,"policy":"DEMO-2026-12","days":180,"cookie":"sime_cookies"};</script>
+  <link rel="preload" href="fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/source-sans-3-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/sime.css">
+  <link rel="stylesheet" href="css/planes.css">
+<script>document.documentElement.classList.add('x-pre')</script>  <link rel="icon" href="favicon.ico">
+</head>
+<body class="is-planes">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<div class="demo-strip" id="demo-strip" role="region" aria-label="Aviso de vista previa">
+  <div class="wrap">
+    <span class="ds-dot" aria-hidden="true"></span>
+    <p>Vista previa de desarrollo. Los planes y coberturas mostrados como ejemplo no representan información comercial vigente.</p>
+    <button type="button" id="toggle-ids" aria-pressed="false">Ver IDs SIME</button>
+  </div>
+</div>
+
+<header class="site-header" id="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="img/logo-sime-provisional.png" alt="SIME Medicina Prepaga, inicio" width="112" height="40">
+    </a>
+    <nav class="main-nav" aria-label="Principal" data-sime="SIME-02">
+      <ul>
+        <li><a href="index.html" >Inicio</a></li>
+        <li><a href="planes.html"  aria-current="page" >Planes</a></li>
+        <li><a href="comparar.html" >Comparar</a></li>
+        <li><a href="cartilla.html" >Cartilla</a></li>
+        <li><a href="empresas.html" >Empresas</a></li>
+        <li><a href="contacto.html" >Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button type="button" class="icon-btn" data-js="toggle-search" aria-expanded="false" aria-controls="search-panel" aria-label="Buscar"><svg  viewBox="0 0 20 20"  width="20" height="20"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="6"/><path d="M13.5 13.5L17 17"/></svg>
+</button>
+              <a class="icon-btn wa-btn" href="https://wa.me/595973929885?text=Hola%2C%20quiero%20informaci%C3%B3n." rel="noopener" aria-label="WhatsApp de ventas"><svg  viewBox="0 0 20 20"  width="20" height="20"  fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M4 16.5l1-3.2A6.5 6.5 0 1110 16.5a6.6 6.6 0 01-3-.7z"/></svg>
+</a>
+            <a class="btn btn-primary btn-cotizar" href="cotizar.html">Cotizar</a>
+      <button type="button" class="icon-btn menu-toggle" data-js="open-menu" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú"><svg  viewBox="0 0 20 20"  width="22" height="22"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M3 6h14M3 10h14M3 14h14"/></svg>
+</button>
+    </div>
+  </div>
+  <div class="search-panel" id="search-panel" hidden>
+    <form class="wrap" role="search" action="buscar.html" method="get">
+      <label class="sr-only" for="q">Buscar en el sitio</label>
+      <input type="search" id="q" name="q" placeholder="Buscar planes" autocomplete="off" maxlength="80" value="">
+      <button type="submit" class="btn btn-secondary btn-sm">Buscar</button>
+      <p class="small muted" id="search-note">Por ahora busca en los planes publicados. Cartilla y contenidos se suman en próximos módulos.</p>
+    </form>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu" hidden role="dialog" aria-modal="true" aria-label="Menú" data-sime="SIME-03">
+  <div class="mm-head">
+    <span class="sime-tag">SIME-03</span>
+    <img src="img/logo-sime-provisional.png" alt="SIME Medicina Prepaga" width="95" height="34" style="height:34px;width:auto">
+    <button type="button" class="icon-btn" data-js="close-menu" aria-label="Cerrar menú"><svg  viewBox="0 0 20 20"  width="16" height="16"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5L5 15"/></svg>
+</button>
+  </div>
+  <nav aria-label="Menú móvil">
+    <ul>
+      <li><a href="index.html" >Inicio</a></li>
+      <li><a href="planes.html"  aria-current="page" >Planes</a></li>
+      <li><a href="comparar.html" >Comparar planes</a></li>
+      <li><a href="cartilla.html">Cartilla</a></li>
+      <li><a href="empresas.html" >Empresas</a></li>
+      <li><a href="contacto.html" >Contacto</a></li>
+    </ul>
+  </nav>
+  <div class="mm-foot">
+    <a class="btn btn-primary" href="cotizar.html">Cotizar un plan</a>
+    <a class="btn btn-secondary" href="https://wa.me/595973929885?text=Hola%2C%20quiero%20informaci%C3%B3n." rel="noopener">WhatsApp de ventas</a>  </div>
+</div>
+
+<main id="contenido" tabindex="-1">
+<span hidden data-track-view="plan_view" data-track-plan="azul"></span>
+<div class="pp" style="--lc: #223A79; --kv: #58bd9f">
+
+
+<section class="ph has-photo" data-sime="SIME-07">
+  <div class="sr-only"><nav class="breadcrumb" aria-label="Ruta de navegación"><ol>
+  <li><a href="index.html">Inicio</a></li>  <li><a href="planes.html">Planes</a></li>  <li aria-current="page">Plan Azul</li></ol></nav>
+</div>
+  <div class="wrap ph-in">
+    <div class="ph-copy">
+      <p class="ph-eyebrow">Salud de la próstata</p>
+      <h1 class="ph-title">
+        <img class="ph-logo" src="img/candidatas/planes/azul-logo.png" alt="" width="530" height="150" decoding="async" data-candidata><span class="sr-only">Plan Azul</span>
+              </h1>
+      <p class="ph-claim">Cuidarse es de hombres.</p>
+                  <div class="ph-actions">
+                  <a class="btn btn-primary" href="cotizar.html">Solicitar cotización <svg  viewBox="0 0 20 20"  width="18" height="18"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+</a>
+          <a class="ph-ghost" href="#folleto" data-folleto-open="folleto-azul"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 5.5C5.5 4 8.5 4 12 6c3.5-2 6.5-2 9-.5v13c-2.5-1.5-5.5-1.5-9 .5-3.5-2-6.5-2-9-.5z M12 6v13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>Ver folleto</a>
+              </div>
+    </div>
+    <div class="ph-stage" aria-hidden="false">
+      <div class="ph-arc"></div>
+      <img class="ph-photo" src="img/candidatas/planes/azul-foto.webp" alt="Un hombre de barba canosa y camisa azul mira hacia adelante." width="790" height="877" decoding="async" fetchpriority="high" data-candidata>    </div>
+  </div>
+    <div class="wrap">
+    <ul class="ph-facts" role="list" aria-label="Lo principal del Plan Azul">
+            <li><span class="ph-fact-ic" aria-hidden="true"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 4v5a4 4 0 008 0V4"/><path d="M11 13v2.5a4.5 4.5 0 009 0V13"/><circle cx="20" cy="11" r="2"/><path d="M5.5 4H8.5M13.5 4h3"/></svg>
+</span><span class="ph-fact-k">Consultas urológicas</span><strong>4 por año, al 100 %</strong></li>
+            <li><span class="ph-fact-ic" aria-hidden="true"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6.5L5.2 18a2 2 0 001.8 3h10a2 2 0 001.8-3L14 9.5V3"/><path d="M7.5 15h9"/></svg>
+</span><span class="ph-fact-k">Chequeo funcional</span><strong>1 por año</strong></li>
+            <li><span class="ph-fact-ic" aria-hidden="true"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.5 5.5M8 10.5h5M10.5 8v5"/></svg>
+</span><span class="ph-fact-k">Diagnóstico avanzado</span><strong>Resonancia y biopsia por fusión</strong></li>
+          </ul>
+  </div>
+  </section>
+
+
+<section class="pp-sec pp-offer" id="ofrece" aria-labelledby="of-t"><div class="wrap">
+  <div class="pp-head">
+    <h2 id="of-t">Lo que ofrece el Plan Azul</h2>
+    <p>Tocá cada grupo para ver lo principal. El detalle de cada prestación está en «Consultá tu cobertura».</p>
+  </div>
+    <p class="pp-offer-note"><strong>Cobertura del 100 % en las prestaciones incluidas</strong>, con las carencias, los topes, las auditorías y las exclusiones por condiciones preexistentes que fija el contrato.</p>  
+  <div class="of" data-offer>
+        <button type="button" class="of-bag" id="of-b-0" aria-expanded="false" aria-controls="of-p-0" data-bag hidden>
+      <span class="of-bag-ic" aria-hidden="true"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 4v5a4 4 0 008 0V4"/><path d="M11 13v2.5a4.5 4.5 0 009 0V13"/><circle cx="20" cy="11" r="2"/><path d="M5.5 4H8.5M13.5 4h3"/></svg>
+</span>
+      <span class="of-bag-t">Prevención y control</span>
+      <span class="of-bag-peek">Consulta urológica especializada · Chequeo urológico funcional</span>
+      <svg class="of-bag-chev" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="of-panel" id="of-p-0" role="region" aria-labelledby="of-h-0" data-bag-panel>
+      <h3 class="of-panel-h" id="of-h-0"><span class="of-bag-ic" aria-hidden="true"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 4v5a4 4 0 008 0V4"/><path d="M11 13v2.5a4.5 4.5 0 009 0V13"/><circle cx="20" cy="11" r="2"/><path d="M5.5 4H8.5M13.5 4h3"/></svg>
+</span>Prevención y control</h3>
+      <ul class="of-items" role="list"><li><strong>Consulta urológica especializada</strong><span>Hasta 4 por año, al 100 %</span></li><li><strong>Chequeo urológico funcional</strong><span>1 por año: uroflujometría, ecografía renovesical y prostática, evaluación clínica</span></li></ul>
+      <a class="pp-og-link" href="#cat-prevencion" data-goto-cat="prevencion" aria-label="Ver el detalle en tu cobertura: Prevención y control">Ver el detalle en tu cobertura <svg class="chev" viewBox="0 0 20 20"  width="16" height="16"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5"/></svg>
+</a>
+    </div>
+        <button type="button" class="of-bag" id="of-b-1" aria-expanded="false" aria-controls="of-p-1" data-bag hidden>
+      <span class="of-bag-ic" aria-hidden="true"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6.5L5.2 18a2 2 0 001.8 3h10a2 2 0 001.8-3L14 9.5V3"/><path d="M7.5 15h9"/></svg>
+</span>
+      <span class="of-bag-t">Diagnóstico especializado</span>
+      <span class="of-bag-peek">Urodinamia completa · Resonancia multiparamétrica de próstata · Biopsia por fusión ARTEMIS</span>
+      <svg class="of-bag-chev" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="of-panel" id="of-p-1" role="region" aria-labelledby="of-h-1" data-bag-panel>
+      <h3 class="of-panel-h" id="of-h-1"><span class="of-bag-ic" aria-hidden="true"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6.5L5.2 18a2 2 0 001.8 3h10a2 2 0 001.8-3L14 9.5V3"/><path d="M7.5 15h9"/></svg>
+</span>Diagnóstico especializado</h3>
+      <ul class="of-items" role="list"><li><strong>Urodinamia completa</strong><span>1 por año, con 180 días de carencia</span></li><li><strong>Resonancia multiparamétrica de próstata</strong><span>1 por año, con 180 días de carencia</span></li><li><strong>Biopsia por fusión ARTEMIS</strong><span>1 por año, con 270 días de carencia</span></li></ul>
+      <a class="pp-og-link" href="#cat-diagnostico" data-goto-cat="diagnostico" aria-label="Ver el detalle en tu cobertura: Diagnóstico especializado">Ver el detalle en tu cobertura <svg class="chev" viewBox="0 0 20 20"  width="16" height="16"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5"/></svg>
+</a>
+    </div>
+        <button type="button" class="of-bag" id="of-b-2" aria-expanded="false" aria-controls="of-p-2" data-bag hidden>
+      <span class="of-bag-ic" aria-hidden="true"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 3.5l6 6-9 9H5.5v-6z"/><path d="M12 6l6 6M5.5 18.5l-2 2"/></svg>
+</span>
+      <span class="of-bag-t">Tratamientos y cirugías</span>
+      <span class="of-bag-peek">HoLEP, enucleación con láser Holmium · Prostatectomía robótica REVO-i · Evaluación prequirúrgica</span>
+      <svg class="of-bag-chev" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="of-panel" id="of-p-2" role="region" aria-labelledby="of-h-2" data-bag-panel>
+      <h3 class="of-panel-h" id="of-h-2"><span class="of-bag-ic" aria-hidden="true"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 3.5l6 6-9 9H5.5v-6z"/><path d="M12 6l6 6M5.5 18.5l-2 2"/></svg>
+</span>Tratamientos y cirugías</h3>
+      <ul class="of-items" role="list"><li><strong>HoLEP, enucleación con láser Holmium</strong><span>Evento único, con 365 días de carencia y auditoría preoperatoria</span></li><li><strong>Prostatectomía robótica REVO-i</strong><span>Evento único, con 365 días de carencia y auditoría médica y técnica</span></li><li><strong>Evaluación prequirúrgica</strong><span>2 por año</span></li></ul>
+      <a class="pp-og-link" href="#cat-tratamientos" data-goto-cat="tratamientos" aria-label="Ver el detalle en tu cobertura: Tratamientos y cirugías">Ver el detalle en tu cobertura <svg class="chev" viewBox="0 0 20 20"  width="16" height="16"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5"/></svg>
+</a>
+    </div>
+        <button type="button" class="of-bag" id="of-b-3" aria-expanded="false" aria-controls="of-p-3" data-bag hidden>
+      <span class="of-bag-ic" aria-hidden="true"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 18V7M3 14h18v4M21 14v-2.5A2.5 2.5 0 0018.5 9H11v5"/><circle cx="7" cy="11" r="2"/></svg>
+</span>
+      <span class="of-bag-t">Seguimiento y servicios complementarios</span>
+      <span class="of-bag-peek">Internación postoperatoria · Teleconsultas de seguimiento · Ambulancia</span>
+      <svg class="of-bag-chev" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="of-panel" id="of-p-3" role="region" aria-labelledby="of-h-3" data-bag-panel>
+      <h3 class="of-panel-h" id="of-h-3"><span class="of-bag-ic" aria-hidden="true"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 18V7M3 14h18v4M21 14v-2.5A2.5 2.5 0 0018.5 9H11v5"/><circle cx="7" cy="11" r="2"/></svg>
+</span>Seguimiento y servicios complementarios</h3>
+      <ul class="of-items" role="list"><li><strong>Internación postoperatoria</strong><span>10 días por año</span></li><li><strong>Teleconsultas de seguimiento</strong><span>Según indicación clínica</span></li><li><strong>Ambulancia</strong><span>1 traslado por año</span></li></ul>
+      <a class="pp-og-link" href="#cat-seguimiento" data-goto-cat="seguimiento" aria-label="Ver el detalle en tu cobertura: Seguimiento y servicios complementarios">Ver el detalle en tu cobertura <svg class="chev" viewBox="0 0 20 20"  width="16" height="16"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5"/></svg>
+</a>
+    </div>
+      </div>
+  <p class="pp-offer-fine">Prestaciones exclusivas para el abordaje de patologías prostáticas, brindadas en el Sanatorio Santa Bárbara. Sujetas a períodos de carencia, topes y condiciones del plan.</p></div></section>
+
+
+<section class="pp-sec pp-x" id="coberturas" aria-labelledby="cq-title" data-explorer data-plan="Plan Azul"><div class="wrap">
+  <div class="pp-x-grid">
+  <div class="pp-x-main">
+    <p class="pp-eyebrow">Plan Azul</p>
+    <h2 id="cq-title" class="pp-x-title">Consultá tu cobertura</h2>
+    <p id="cq-hint" class="pp-x-sub">Buscá una especialidad, un estudio o un procedimiento y conocé su cobertura, período, carencia y condiciones, según el Plan Azul. Este plan cubre únicamente las prestaciones de su tabla, para patologías prostáticas.</p>
+    <div class="pp-tools">
+      <form class="pp-search" role="search" action="#coberturas" aria-label="Buscar en las coberturas del Plan Azul" data-search>
+      <label for="cq" class="sr-only">Buscar prestación médica</label>
+      <svg class="pp-search-ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="cq" name="cobertura" type="search" autocomplete="off" spellcheck="false" placeholder="Buscar prestación médica…"
+        aria-describedby="cq-hint" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="cq-sug">
+      <button type="button" class="pp-search-clear" data-clear hidden>Borrar<span class="sr-only"> la búsqueda</span></button>
+      <ul id="cq-sug" class="pp-sug" role="listbox" aria-label="Sugerencias" hidden></ul>
+    </form>
+      <div class="pp-catpick" data-catpick>
+        <button type="button" class="pp-cat-toggle" data-cat-toggle aria-expanded="false" aria-controls="pp-cat-menu" hidden>
+          <span class="pp-cat-k">Categoría</span>
+          <span class="pp-cat-v"><span data-cat-label>Prevención</span> <span class="pp-n" data-cat-n>2</span></span>
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="pp-filters" id="pp-cat-menu" role="group" aria-label="Filtrar por categoría" data-filters hidden>
+          <button type="button" data-cat="" aria-pressed="false"><span class="pp-fl">Todas las categorías</span> <span class="pp-n">12</span></button>
+                    <button type="button" data-cat="prevencion" aria-pressed="true"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 4v5a4 4 0 008 0V4"/><path d="M11 13v2.5a4.5 4.5 0 009 0V13"/><circle cx="20" cy="11" r="2"/><path d="M5.5 4H8.5M13.5 4h3"/></svg>
+<span class="pp-fl">Prevención</span> <span class="pp-n">2</span></button>
+                    <button type="button" data-cat="diagnostico" aria-pressed="false"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.5 5.5M8 10.5h5M10.5 8v5"/></svg>
+<span class="pp-fl">Diagnóstico</span> <span class="pp-n">3</span></button>
+                    <button type="button" data-cat="tratamientos" aria-pressed="false"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 3.5l6 6-9 9H5.5v-6z"/><path d="M12 6l6 6M5.5 18.5l-2 2"/></svg>
+<span class="pp-fl">Tratamientos</span> <span class="pp-n">3</span></button>
+                    <button type="button" data-cat="seguimiento" aria-pressed="false"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6.5L5.2 18a2 2 0 001.8 3h10a2 2 0 001.8-3L14 9.5V3"/><path d="M7.5 15h9"/></svg>
+<span class="pp-fl">Seguimiento</span> <span class="pp-n">4</span></button>
+                  </div>
+      </div>
+    </div>
+    <p class="pp-status sr-only" id="cq-status" role="status" aria-live="polite"></p>
+
+    <div class="pp-results" data-results>
+            <section class="pp-group" id="cat-prevencion" data-group="prevencion" aria-labelledby="g-prevencion">
+        <div class="pp-group-head">
+          <h3 id="g-prevencion">Prevención y control</h3><span class="pp-group-n">2 prestaciones</span>
+          <label class="pp-sort" data-sort-wrap hidden>Ordenar: <select data-sort><option value="doc">Como en el documento</option><option value="az">A – Z</option></select></label>
+        </div>
+        <ul class="pp-list" role="list">
+                                                  <li class="pp-item is-cubierto" id="azul-consulta-urologica-especializada" data-cat="prevencion" data-q="consulta urologica especializada prostata urologia urologo prevencion y control" data-name="Consulta urológica especializada" data-i="0">
+            <article class="pp-row" aria-labelledby="n-azul-consulta-urologica-especializada">
+              <span class="pp-row-ic" aria-hidden="true"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 4v5a4 4 0 008 0V4"/><path d="M11 13v2.5a4.5 4.5 0 009 0V13"/><circle cx="20" cy="11" r="2"/><path d="M5.5 4H8.5M13.5 4h3"/></svg>
+</span>
+              <div class="pp-row-main">
+                <h4 id="n-azul-consulta-urologica-especializada"><button type="button" class="pp-row-btn" data-pick aria-controls="pp-panel">Consulta urológica especializada</button></h4>
+                <p class="pp-row-sub">Con urólogos habilitados por SIME. Ampliables según indicación clínica.</p>              </div>
+              <dl class="pp-row-facts">
+                <div><dt>Cobertura</dt><dd class="is-ok">Hasta 4, al 100 %</dd></div>
+                                <div><dt>Período</dt><dd>Por año</dd></div>
+                                              </dl>
+              <svg class="pp-row-go" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <details class="pp-more" data-more>
+                <summary>Ver condiciones completas</summary>
+                <div class="pp-more-body">
+                  <dl class="pp-facts" data-facts>
+                    <div><dt>Cobertura</dt><dd>Hasta 4, al 100 %</dd></div>
+                                        <div data-k="periodo"><dt>Período</dt><dd>Por año</dd></div>                    <div data-k="carencia"><dt>Carencia</dt><dd>Inmediata</dd></div>
+                    <div data-k="lugar"><dt>Dónde</dt><dd>Sanatorio Santa Bárbara</dd></div>                                      </dl>
+                                                      <h5>Condiciones</h5><ul data-cond><li>Con urólogos habilitados por SIME. Ampliables según indicación clínica.</li><li>Exclusivamente para el abordaje de patologías prostáticas.</li></ul>
+                                                      <h5>Tope</h5><p>El tope corresponde solo a esta prestación.</p>
+                                    <h5>No incluye</h5><ul><li>Las prestaciones que no figuran en la tabla de cobertura.</li></ul>                                    <p class="pp-src">Fuente: Plan Azul · Plan de Cobertura Especializada en Salud Prostática (SIME S.A.), página 2. <a href="#condiciones">Requisitos y exclusiones generales del plan</a></p>
+                </div>
+              </details>
+            </article>
+          </li>
+                                                  <li class="pp-item is-cubierto" id="azul-chequeo-urologico-funcional" data-cat="prevencion" data-q="chequeo urologico funcional prostata urologia urologo prevencion y control" data-name="Chequeo urológico funcional" data-i="1">
+            <article class="pp-row" aria-labelledby="n-azul-chequeo-urologico-funcional">
+              <span class="pp-row-ic" aria-hidden="true"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 4v5a4 4 0 008 0V4"/><path d="M11 13v2.5a4.5 4.5 0 009 0V13"/><circle cx="20" cy="11" r="2"/><path d="M5.5 4H8.5M13.5 4h3"/></svg>
+</span>
+              <div class="pp-row-main">
+                <h4 id="n-azul-chequeo-urologico-funcional"><button type="button" class="pp-row-btn" data-pick aria-controls="pp-panel">Chequeo urológico funcional</button></h4>
+                <p class="pp-row-sub">Uroflujometría (según indicación), ecografía renovesical y prostática, evaluación clínica urológica.</p>              </div>
+              <dl class="pp-row-facts">
+                <div><dt>Cobertura</dt><dd class="is-ok">1</dd></div>
+                                <div><dt>Período</dt><dd>Por año</dd></div>
+                                              </dl>
+              <svg class="pp-row-go" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <details class="pp-more" data-more>
+                <summary>Ver condiciones completas</summary>
+                <div class="pp-more-body">
+                  <dl class="pp-facts" data-facts>
+                    <div><dt>Cobertura</dt><dd>1</dd></div>
+                                        <div data-k="periodo"><dt>Período</dt><dd>Por año</dd></div>                    <div data-k="carencia"><dt>Carencia</dt><dd>Inmediata</dd></div>
+                    <div data-k="lugar"><dt>Dónde</dt><dd>Sanatorio Santa Bárbara</dd></div>                                      </dl>
+                                                      <h5>Condiciones</h5><ul data-cond><li>Uroflujometría (según indicación), ecografía renovesical y prostática, evaluación clínica urológica.</li><li>Exclusivamente para el abordaje de patologías prostáticas.</li></ul>
+                                                      <h5>Tope</h5><p>El tope corresponde solo a esta prestación.</p>
+                                    <h5>No incluye</h5><ul><li>Las prestaciones que no figuran en la tabla de cobertura.</li></ul>                                    <p class="pp-src">Fuente: Plan Azul · Plan de Cobertura Especializada en Salud Prostática (SIME S.A.), página 2. <a href="#condiciones">Requisitos y exclusiones generales del plan</a></p>
+                </div>
+              </details>
+            </article>
+          </li>
+                  </ul>
+        <button type="button" class="pp-showall" data-showall="prevencion" hidden>Ver las 2 prestaciones de Prevención</button>
+      </section>
+            <section class="pp-group" id="cat-diagnostico" data-group="diagnostico" aria-labelledby="g-diagnostico">
+        <div class="pp-group-head">
+          <h3 id="g-diagnostico">Diagnóstico especializado</h3><span class="pp-group-n">3 prestaciones</span>
+          <label class="pp-sort" data-sort-wrap hidden>Ordenar: <select data-sort><option value="doc">Como en el documento</option><option value="az">A – Z</option></select></label>
+        </div>
+        <ul class="pp-list" role="list">
+                                                  <li class="pp-item is-cubierto" id="azul-urodinamia-completa" data-cat="diagnostico" data-q="urodinamia completa prostata urologia diagnostico especializado" data-name="Urodinamia completa" data-i="0">
+            <article class="pp-row" aria-labelledby="n-azul-urodinamia-completa">
+              <span class="pp-row-ic" aria-hidden="true"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.5 5.5M8 10.5h5M10.5 8v5"/></svg>
+</span>
+              <div class="pp-row-main">
+                <h4 id="n-azul-urodinamia-completa"><button type="button" class="pp-row-btn" data-pick aria-controls="pp-panel">Urodinamia completa</button></h4>
+                <p class="pp-row-sub">Presión-flujo, cistometría.</p>              </div>
+              <dl class="pp-row-facts">
+                <div><dt>Cobertura</dt><dd class="is-ok">1</dd></div>
+                                <div><dt>Período</dt><dd>Por año</dd></div>
+                                              </dl>
+              <svg class="pp-row-go" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <details class="pp-more" data-more>
+                <summary>Ver condiciones completas</summary>
+                <div class="pp-more-body">
+                  <dl class="pp-facts" data-facts>
+                    <div><dt>Cobertura</dt><dd>1</dd></div>
+                                        <div data-k="periodo"><dt>Período</dt><dd>Por año</dd></div>                    <div data-k="carencia"><dt>Carencia</dt><dd>180 días</dd></div>
+                    <div data-k="lugar"><dt>Dónde</dt><dd>Sanatorio Santa Bárbara</dd></div>                                      </dl>
+                                                      <h5>Condiciones</h5><ul data-cond><li>Presión-flujo, cistometría.</li><li>Exclusivamente para el abordaje de patologías prostáticas.</li></ul>
+                                                      <h5>Tope</h5><p>El tope corresponde solo a esta prestación.</p>
+                                    <h5>No incluye</h5><ul><li>Las prestaciones que no figuran en la tabla de cobertura.</li></ul>                                    <p class="pp-src">Fuente: Plan Azul · Plan de Cobertura Especializada en Salud Prostática (SIME S.A.), página 2. <a href="#condiciones">Requisitos y exclusiones generales del plan</a></p>
+                </div>
+              </details>
+            </article>
+          </li>
+                                                  <li class="pp-item is-cubierto" id="azul-resonancia-magnetica-multiparametrica-de-prostata-mpmri-sist" data-cat="diagnostico" data-q="resonancia magnetica multiparametrica de prostata (mpmri), sistema artemis de fusion prostata urologia rmn resonador diagnostico especializado" data-name="Resonancia magnética multiparamétrica de próstata (mpMRI), sistema ARTEMIS de fusión" data-i="1">
+            <article class="pp-row" aria-labelledby="n-azul-resonancia-magnetica-multiparametrica-de-prostata-mpmri-sist">
+              <span class="pp-row-ic" aria-hidden="true"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.5 5.5M8 10.5h5M10.5 8v5"/></svg>
+</span>
+              <div class="pp-row-main">
+                <h4 id="n-azul-resonancia-magnetica-multiparametrica-de-prostata-mpmri-sist"><button type="button" class="pp-row-btn" data-pick aria-controls="pp-panel">Resonancia magnética multiparamétrica de próstata (mpMRI), sistema ARTEMIS de fusión</button></h4>
+                <p class="pp-row-sub">En centro habilitado por SIME.</p>              </div>
+              <dl class="pp-row-facts">
+                <div><dt>Cobertura</dt><dd class="is-ok">1</dd></div>
+                                <div><dt>Período</dt><dd>Por año</dd></div>
+                                              </dl>
+              <svg class="pp-row-go" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <details class="pp-more" data-more>
+                <summary>Ver condiciones completas</summary>
+                <div class="pp-more-body">
+                  <dl class="pp-facts" data-facts>
+                    <div><dt>Cobertura</dt><dd>1</dd></div>
+                                        <div data-k="periodo"><dt>Período</dt><dd>Por año</dd></div>                    <div data-k="carencia"><dt>Carencia</dt><dd>180 días</dd></div>
+                    <div data-k="lugar"><dt>Dónde</dt><dd>Centro habilitado por SIME</dd></div>                                      </dl>
+                                                      <h5>Condiciones</h5><ul data-cond><li>En centro habilitado por SIME.</li><li>Exclusivamente para el abordaje de patologías prostáticas.</li></ul>
+                                                      <h5>Tope</h5><p>El tope corresponde solo a esta prestación.</p>
+                                    <h5>No incluye</h5><ul><li>Las prestaciones que no figuran en la tabla de cobertura.</li></ul>                                    <p class="pp-src">Fuente: Plan Azul · Plan de Cobertura Especializada en Salud Prostática (SIME S.A.), página 2. <a href="#condiciones">Requisitos y exclusiones generales del plan</a></p>
+                </div>
+              </details>
+            </article>
+          </li>
+                                                  <li class="pp-item is-cubierto" id="azul-biopsia-prostatica-por-fusion-artemis" data-cat="diagnostico" data-q="biopsia prostatica por fusion artemis prostata urologia diagnostico especializado" data-name="Biopsia prostática por fusión ARTEMIS" data-i="2">
+            <article class="pp-row" aria-labelledby="n-azul-biopsia-prostatica-por-fusion-artemis">
+              <span class="pp-row-ic" aria-hidden="true"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.5 5.5M8 10.5h5M10.5 8v5"/></svg>
+</span>
+              <div class="pp-row-main">
+                <h4 id="n-azul-biopsia-prostatica-por-fusion-artemis"><button type="button" class="pp-row-btn" data-pick aria-controls="pp-panel">Biopsia prostática por fusión ARTEMIS</button></h4>
+                <p class="pp-row-sub">Honorarios, insumos de quirófano y sala, derecho operatorio, pensión y uso del sistema ARTEMIS.</p>              </div>
+              <dl class="pp-row-facts">
+                <div><dt>Cobertura</dt><dd class="is-ok">1</dd></div>
+                                <div><dt>Período</dt><dd>Por año</dd></div>
+                                              </dl>
+              <svg class="pp-row-go" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <details class="pp-more" data-more>
+                <summary>Ver condiciones completas</summary>
+                <div class="pp-more-body">
+                  <dl class="pp-facts" data-facts>
+                    <div><dt>Cobertura</dt><dd>1</dd></div>
+                                        <div data-k="periodo"><dt>Período</dt><dd>Por año</dd></div>                    <div data-k="carencia"><dt>Carencia</dt><dd>270 días</dd></div>
+                    <div data-k="lugar"><dt>Dónde</dt><dd>Sanatorio Santa Bárbara</dd></div>                                      </dl>
+                                                      <h5>Condiciones</h5><ul data-cond><li>Honorarios, insumos de quirófano y sala, derecho operatorio, pensión y uso del sistema ARTEMIS.</li><li>Exclusivamente para el abordaje de patologías prostáticas.</li></ul>
+                                                      <h5>Tope</h5><p>El tope corresponde solo a esta prestación.</p>
+                                    <h5>No incluye</h5><ul><li>Las prestaciones que no figuran en la tabla de cobertura.</li></ul>                                    <p class="pp-src">Fuente: Plan Azul · Plan de Cobertura Especializada en Salud Prostática (SIME S.A.), página 2. <a href="#condiciones">Requisitos y exclusiones generales del plan</a></p>
+                </div>
+              </details>
+            </article>
+          </li>
+                  </ul>
+        <button type="button" class="pp-showall" data-showall="diagnostico" hidden>Ver las 3 prestaciones de Diagnóstico</button>
+      </section>
+            <section class="pp-group" id="cat-tratamientos" data-group="tratamientos" aria-labelledby="g-tratamientos">
+        <div class="pp-group-head">
+          <h3 id="g-tratamientos">Tratamientos y cirugías</h3><span class="pp-group-n">3 prestaciones</span>
+          <label class="pp-sort" data-sort-wrap hidden>Ordenar: <select data-sort><option value="doc">Como en el documento</option><option value="az">A – Z</option></select></label>
+        </div>
+        <ul class="pp-list" role="list">
+                                                  <li class="pp-item is-cubierto" id="azul-evaluacion-prequirurgica" data-cat="tratamientos" data-q="evaluacion prequirurgica prostata urologia tratamientos y cirugias" data-name="Evaluación prequirúrgica" data-i="0">
+            <article class="pp-row" aria-labelledby="n-azul-evaluacion-prequirurgica">
+              <span class="pp-row-ic" aria-hidden="true"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 3.5l6 6-9 9H5.5v-6z"/><path d="M12 6l6 6M5.5 18.5l-2 2"/></svg>
+</span>
+              <div class="pp-row-main">
+                <h4 id="n-azul-evaluacion-prequirurgica"><button type="button" class="pp-row-btn" data-pick aria-controls="pp-panel">Evaluación prequirúrgica</button></h4>
+                <p class="pp-row-sub">Laboratorio, ECG, radiografía de tórax y evaluación clínica.</p>              </div>
+              <dl class="pp-row-facts">
+                <div><dt>Cobertura</dt><dd class="is-ok">2</dd></div>
+                                <div><dt>Período</dt><dd>Por año</dd></div>
+                                              </dl>
+              <svg class="pp-row-go" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <details class="pp-more" data-more>
+                <summary>Ver condiciones completas</summary>
+                <div class="pp-more-body">
+                  <dl class="pp-facts" data-facts>
+                    <div><dt>Cobertura</dt><dd>2</dd></div>
+                                        <div data-k="periodo"><dt>Período</dt><dd>Por año</dd></div>                    <div data-k="carencia"><dt>Carencia</dt><dd>Según la cirugía</dd></div>
+                    <div data-k="lugar"><dt>Dónde</dt><dd>Sanatorio Santa Bárbara</dd></div>                                      </dl>
+                                                      <h5>Condiciones</h5><ul data-cond><li>Laboratorio, ECG, radiografía de tórax y evaluación clínica.</li><li>Con médico en convenio con SIME.</li><li>Exclusivamente para el abordaje de patologías prostáticas.</li></ul>
+                                                      <h5>Tope</h5><p>El tope corresponde solo a esta prestación.</p>
+                                    <h5>No incluye</h5><ul><li>Las prestaciones que no figuran en la tabla de cobertura.</li></ul>                                    <p class="pp-src">Fuente: Plan Azul · Plan de Cobertura Especializada en Salud Prostática (SIME S.A.), página 2. <a href="#condiciones">Requisitos y exclusiones generales del plan</a></p>
+                </div>
+              </details>
+            </article>
+          </li>
+                                                  <li class="pp-item is-cubierto" id="azul-holep" data-cat="tratamientos" data-q="holep prostata urologia tratamientos y cirugias" data-name="HoLEP" data-i="1">
+            <article class="pp-row" aria-labelledby="n-azul-holep">
+              <span class="pp-row-ic" aria-hidden="true"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 3.5l6 6-9 9H5.5v-6z"/><path d="M12 6l6 6M5.5 18.5l-2 2"/></svg>
+</span>
+              <div class="pp-row-main">
+                <h4 id="n-azul-holep"><button type="button" class="pp-row-btn" data-pick aria-controls="pp-panel">HoLEP</button></h4>
+                <p class="pp-row-sub">Enucleación con láser Holmium.</p>              </div>
+              <dl class="pp-row-facts">
+                <div><dt>Cobertura</dt><dd class="is-ok">Evento único</dd></div>
+                                <div><dt>Carencia</dt><dd>365 días</dd></div>                              </dl>
+              <svg class="pp-row-go" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <details class="pp-more" data-more>
+                <summary>Ver condiciones completas</summary>
+                <div class="pp-more-body">
+                  <dl class="pp-facts" data-facts>
+                    <div><dt>Cobertura</dt><dd>Evento único</dd></div>
+                                                            <div data-k="carencia"><dt>Carencia</dt><dd>365 días</dd></div>
+                    <div data-k="lugar"><dt>Dónde</dt><dd>Sanatorio Santa Bárbara</dd></div>                                      </dl>
+                                                      <h5>Condiciones</h5><ul data-cond><li>Enucleación con láser Holmium.</li><li>Honorarios, insumos, pensión, derecho operatorio y láser de alta potencia. Requiere auditoría preoperatoria.</li><li>Exclusivamente para el abordaje de patologías prostáticas.</li></ul>
+                                                      <h5>Tope</h5><p>El tope corresponde solo a esta prestación.</p>
+                                    <h5>No incluye</h5><ul><li>Las prestaciones que no figuran en la tabla de cobertura.</li></ul>                  <h5>A tener en cuenta</h5><ul><li>Cualquiera de estas condiciones previas excluye la cobertura del procedimiento quirúrgico correspondiente, sin importar el tiempo transcurrido. Consultas, estudios, biopsia y HoLEP se rigen solo por sus carencias.</li></ul>                  <p class="pp-src">Fuente: Plan Azul · Plan de Cobertura Especializada en Salud Prostática (SIME S.A.), página 2. <a href="#condiciones">Requisitos y exclusiones generales del plan</a></p>
+                </div>
+              </details>
+            </article>
+          </li>
+                                                  <li class="pp-item is-cubierto" id="azul-prostatectomia-robotica-revo-i" data-cat="tratamientos" data-q="prostatectomia robotica revo-i prostata urologia tratamientos y cirugias" data-name="Prostatectomía robótica REVO-i" data-i="2">
+            <article class="pp-row" aria-labelledby="n-azul-prostatectomia-robotica-revo-i">
+              <span class="pp-row-ic" aria-hidden="true"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 3.5l6 6-9 9H5.5v-6z"/><path d="M12 6l6 6M5.5 18.5l-2 2"/></svg>
+</span>
+              <div class="pp-row-main">
+                <h4 id="n-azul-prostatectomia-robotica-revo-i"><button type="button" class="pp-row-btn" data-pick aria-controls="pp-panel">Prostatectomía robótica REVO-i</button></h4>
+                <p class="pp-row-sub">Honorarios, robot REVO-i, derecho operatorio, insumos de quirófano y sala, pensión. Requiere auditoría médica y técnica.</p>              </div>
+              <dl class="pp-row-facts">
+                <div><dt>Cobertura</dt><dd class="is-ok">Evento único</dd></div>
+                                <div><dt>Carencia</dt><dd>365 días</dd></div>                              </dl>
+              <svg class="pp-row-go" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <details class="pp-more" data-more>
+                <summary>Ver condiciones completas</summary>
+                <div class="pp-more-body">
+                  <dl class="pp-facts" data-facts>
+                    <div><dt>Cobertura</dt><dd>Evento único</dd></div>
+                                                            <div data-k="carencia"><dt>Carencia</dt><dd>365 días</dd></div>
+                    <div data-k="lugar"><dt>Dónde</dt><dd>Sanatorio Santa Bárbara</dd></div>                                      </dl>
+                                                      <h5>Condiciones</h5><ul data-cond><li>Honorarios, robot REVO-i, derecho operatorio, insumos de quirófano y sala, pensión. Requiere auditoría médica y técnica.</li><li>Exclusivamente para el abordaje de patologías prostáticas.</li></ul>
+                                                      <h5>Tope</h5><p>El tope corresponde solo a esta prestación.</p>
+                                    <h5>No incluye</h5><ul><li>Las prestaciones que no figuran en la tabla de cobertura.</li></ul>                  <h5>A tener en cuenta</h5><ul><li>Cualquiera de estas condiciones previas excluye la cobertura del procedimiento quirúrgico correspondiente, sin importar el tiempo transcurrido. Consultas, estudios, biopsia y HoLEP se rigen solo por sus carencias.</li></ul>                  <p class="pp-src">Fuente: Plan Azul · Plan de Cobertura Especializada en Salud Prostática (SIME S.A.), página 2. <a href="#condiciones">Requisitos y exclusiones generales del plan</a></p>
+                </div>
+              </details>
+            </article>
+          </li>
+                  </ul>
+        <button type="button" class="pp-showall" data-showall="tratamientos" hidden>Ver las 3 prestaciones de Tratamientos</button>
+      </section>
+            <section class="pp-group" id="cat-seguimiento" data-group="seguimiento" aria-labelledby="g-seguimiento">
+        <div class="pp-group-head">
+          <h3 id="g-seguimiento">Seguimiento y servicios complementarios</h3><span class="pp-group-n">4 prestaciones</span>
+          <label class="pp-sort" data-sort-wrap hidden>Ordenar: <select data-sort><option value="doc">Como en el documento</option><option value="az">A – Z</option></select></label>
+        </div>
+        <ul class="pp-list" role="list">
+                                                  <li class="pp-item is-cubierto" id="azul-internacion-postoperatoria" data-cat="seguimiento" data-q="internacion postoperatoria prostata urologia hospitalizacion internado seguimiento y servicios complementarios" data-name="Internación postoperatoria" data-i="0">
+            <article class="pp-row" aria-labelledby="n-azul-internacion-postoperatoria">
+              <span class="pp-row-ic" aria-hidden="true"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6.5L5.2 18a2 2 0 001.8 3h10a2 2 0 001.8-3L14 9.5V3"/><path d="M7.5 15h9"/></svg>
+</span>
+              <div class="pp-row-main">
+                <h4 id="n-azul-internacion-postoperatoria"><button type="button" class="pp-row-btn" data-pick aria-controls="pp-panel">Internación postoperatoria</button></h4>
+                <p class="pp-row-sub">Pensión sanatorial, honorarios del cirujano y hasta 2 especialidades en convenio. Medicamentos y descartables hasta Gs. 5.000.000.</p>              </div>
+              <dl class="pp-row-facts">
+                <div><dt>Cobertura</dt><dd class="is-ok">10 días</dd></div>
+                                <div><dt>Período</dt><dd>Por año</dd></div>
+                                              </dl>
+              <svg class="pp-row-go" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <details class="pp-more" data-more>
+                <summary>Ver condiciones completas</summary>
+                <div class="pp-more-body">
+                  <dl class="pp-facts" data-facts>
+                    <div><dt>Cobertura</dt><dd>10 días</dd></div>
+                                        <div data-k="periodo"><dt>Período</dt><dd>Por año</dd></div>                    <div data-k="carencia"><dt>Carencia</dt><dd>Según la cirugía</dd></div>
+                    <div data-k="lugar"><dt>Dónde</dt><dd>Sanatorio Santa Bárbara</dd></div>                                      </dl>
+                                                      <h5>Condiciones</h5><ul data-cond><li>Pensión sanatorial, honorarios del cirujano y hasta 2 especialidades en convenio. Medicamentos y descartables hasta Gs. 5.000.000.</li><li>Exclusivamente para el abordaje de patologías prostáticas.</li></ul>
+                                                      <h5>Tope</h5><p>El tope corresponde solo a esta prestación.</p>
+                                    <h5>No incluye</h5><ul><li>Las prestaciones que no figuran en la tabla de cobertura.</li></ul>                                    <p class="pp-src">Fuente: Plan Azul · Plan de Cobertura Especializada en Salud Prostática (SIME S.A.), página 2. <a href="#condiciones">Requisitos y exclusiones generales del plan</a></p>
+                </div>
+              </details>
+            </article>
+          </li>
+                                                  <li class="pp-item is-cubierto" id="azul-interconsultas-en-internacion" data-cat="seguimiento" data-q="interconsultas en internacion prostata urologia hospitalizacion internado seguimiento y servicios complementarios" data-name="Interconsultas en internación" data-i="1">
+            <article class="pp-row" aria-labelledby="n-azul-interconsultas-en-internacion">
+              <span class="pp-row-ic" aria-hidden="true"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6.5L5.2 18a2 2 0 001.8 3h10a2 2 0 001.8-3L14 9.5V3"/><path d="M7.5 15h9"/></svg>
+</span>
+              <div class="pp-row-main">
+                <h4 id="n-azul-interconsultas-en-internacion"><button type="button" class="pp-row-btn" data-pick aria-controls="pp-panel">Interconsultas en internación</button></h4>
+                <p class="pp-row-sub">Con médicos en convenio, según indicación del tratante.</p>              </div>
+              <dl class="pp-row-facts">
+                <div><dt>Cobertura</dt><dd class="is-ok">Hasta 2 especialidades por evento</dd></div>
+                                <div><dt>Período</dt><dd>2 por año</dd></div>
+                                              </dl>
+              <svg class="pp-row-go" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <details class="pp-more" data-more>
+                <summary>Ver condiciones completas</summary>
+                <div class="pp-more-body">
+                  <dl class="pp-facts" data-facts>
+                    <div><dt>Cobertura</dt><dd>Hasta 2 especialidades por evento</dd></div>
+                                        <div data-k="periodo"><dt>Período</dt><dd>2 por año</dd></div>                    <div data-k="carencia"><dt>Carencia</dt><dd>Según la cirugía</dd></div>
+                    <div data-k="lugar"><dt>Dónde</dt><dd>Sanatorio Santa Bárbara</dd></div>                                      </dl>
+                                                      <h5>Condiciones</h5><ul data-cond><li>Con médicos en convenio, según indicación del tratante.</li><li>Exclusivamente para el abordaje de patologías prostáticas.</li></ul>
+                                                      <h5>Tope</h5><p>El tope corresponde solo a esta prestación.</p>
+                                    <h5>No incluye</h5><ul><li>Las prestaciones que no figuran en la tabla de cobertura.</li></ul>                                    <p class="pp-src">Fuente: Plan Azul · Plan de Cobertura Especializada en Salud Prostática (SIME S.A.), página 2. <a href="#condiciones">Requisitos y exclusiones generales del plan</a></p>
+                </div>
+              </details>
+            </article>
+          </li>
+                                                  <li class="pp-item is-cubierto" id="azul-teleconsultas-de-seguimiento" data-cat="seguimiento" data-q="teleconsultas de seguimiento prostata urologia consulta virtual videollamada seguimiento y servicios complementarios" data-name="Teleconsultas de seguimiento" data-i="2">
+            <article class="pp-row" aria-labelledby="n-azul-teleconsultas-de-seguimiento">
+              <span class="pp-row-ic" aria-hidden="true"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6.5L5.2 18a2 2 0 001.8 3h10a2 2 0 001.8-3L14 9.5V3"/><path d="M7.5 15h9"/></svg>
+</span>
+              <div class="pp-row-main">
+                <h4 id="n-azul-teleconsultas-de-seguimiento"><button type="button" class="pp-row-btn" data-pick aria-controls="pp-panel">Teleconsultas de seguimiento</button></h4>
+                <p class="pp-row-sub">Controles posbiopsia o poscirugía con el urólogo tratante.</p>              </div>
+              <dl class="pp-row-facts">
+                <div><dt>Cobertura</dt><dd class="is-ok">Según indicación clínica</dd></div>
+                                <div><dt>Carencia</dt><dd>Según la cirugía</dd></div>                              </dl>
+              <svg class="pp-row-go" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <details class="pp-more" data-more>
+                <summary>Ver condiciones completas</summary>
+                <div class="pp-more-body">
+                  <dl class="pp-facts" data-facts>
+                    <div><dt>Cobertura</dt><dd>Según indicación clínica</dd></div>
+                                                            <div data-k="carencia"><dt>Carencia</dt><dd>Según la cirugía</dd></div>
+                    <div data-k="lugar"><dt>Dónde</dt><dd>Sanatorio Santa Bárbara</dd></div>                                      </dl>
+                                                      <h5>Condiciones</h5><ul data-cond><li>Controles posbiopsia o poscirugía con el urólogo tratante.</li><li>Exclusivamente para el abordaje de patologías prostáticas.</li></ul>
+                                                      <h5>Tope</h5><p>El tope corresponde solo a esta prestación.</p>
+                                    <h5>No incluye</h5><ul><li>Las prestaciones que no figuran en la tabla de cobertura.</li></ul>                                    <p class="pp-src">Fuente: Plan Azul · Plan de Cobertura Especializada en Salud Prostática (SIME S.A.), página 2. <a href="#condiciones">Requisitos y exclusiones generales del plan</a></p>
+                </div>
+              </details>
+            </article>
+          </li>
+                                                  <li class="pp-item is-cubierto" id="azul-servicio-de-ambulancia" data-cat="seguimiento" data-q="servicio de ambulancia prostata urologia traslado emergencia seguimiento y servicios complementarios" data-name="Servicio de ambulancia" data-i="3">
+            <article class="pp-row" aria-labelledby="n-azul-servicio-de-ambulancia">
+              <span class="pp-row-ic" aria-hidden="true"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6.5L5.2 18a2 2 0 001.8 3h10a2 2 0 001.8-3L14 9.5V3"/><path d="M7.5 15h9"/></svg>
+</span>
+              <div class="pp-row-main">
+                <h4 id="n-azul-servicio-de-ambulancia"><button type="button" class="pp-row-btn" data-pick aria-controls="pp-panel">Servicio de ambulancia</button></h4>
+                <p class="pp-row-sub">Traslado a otro centro según indicación médica.</p>              </div>
+              <dl class="pp-row-facts">
+                <div><dt>Cobertura</dt><dd class="is-ok">1</dd></div>
+                                <div><dt>Período</dt><dd>Por año</dd></div>
+                                              </dl>
+              <svg class="pp-row-go" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <details class="pp-more" data-more>
+                <summary>Ver condiciones completas</summary>
+                <div class="pp-more-body">
+                  <dl class="pp-facts" data-facts>
+                    <div><dt>Cobertura</dt><dd>1</dd></div>
+                                        <div data-k="periodo"><dt>Período</dt><dd>Por año</dd></div>                    <div data-k="carencia"><dt>Carencia</dt><dd>Según la cirugía</dd></div>
+                    <div data-k="lugar"><dt>Dónde</dt><dd>Sanatorio Santa Bárbara</dd></div>                                      </dl>
+                                                      <h5>Condiciones</h5><ul data-cond><li>Traslado a otro centro según indicación médica.</li><li>Exclusivamente para el abordaje de patologías prostáticas.</li></ul>
+                                                      <h5>Tope</h5><p>El tope corresponde solo a esta prestación.</p>
+                                    <h5>No incluye</h5><ul><li>Las prestaciones que no figuran en la tabla de cobertura.</li></ul>                                    <p class="pp-src">Fuente: Plan Azul · Plan de Cobertura Especializada en Salud Prostática (SIME S.A.), página 2. <a href="#condiciones">Requisitos y exclusiones generales del plan</a></p>
+                </div>
+              </details>
+            </article>
+          </li>
+                  </ul>
+        <button type="button" class="pp-showall" data-showall="seguimiento" hidden>Ver las 4 prestaciones de Seguimiento</button>
+      </section>
+          </div>
+
+    <div class="pp-empty" data-empty hidden>
+      <h3>No encontramos «<span data-empty-q></span>» en el documento del Plan Azul</h3>
+      <p>Que no figure significa que el documento no lo informa; no quiere decir que esté cubierto ni que esté excluido. Probá con otra palabra o consultá con un asesor.</p>
+      <div class="pp-empty-actions">
+        <button type="button" class="btn btn-ghost" data-clear>Ver todas las coberturas</button>
+        <a class="pp-link" href="https://wa.me/595973929885?text=Hola%2C%20quiero%20informaci%C3%B3n." rel="noopener">Consultar por WhatsApp <svg  viewBox="0 0 20 20"  width="18" height="18"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+</a>      </div>
+    </div>
+  </div>
+
+  <aside class="pp-panel" id="pp-panel" aria-label="Detalle de la prestación" data-panel hidden>
+    <div class="pp-panel-in" data-panel-in tabindex="-1">
+      <button type="button" class="pp-panel-close" data-panel-close aria-label="Cerrar el detalle"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      <div class="pp-panel-head">
+        <span class="pp-panel-ic" data-p-ic aria-hidden="true"></span>
+        <div><h3 data-p-name></h3><p data-p-sub></p></div>
+        <span class="pp-panel-plan">Plan Azul</span>
+      </div>
+      <div class="pp-panel-boxes">
+        <div class="pp-box is-cob"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><div><span>Cobertura</span><strong data-p-cob></strong></div></div>
+        <div class="pp-box is-car" data-p-carbox><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><div><span>Carencia</span><strong data-p-car></strong></div></div>
+      </div>
+      <dl class="pp-panel-rows">
+        <div data-p-perrow><dt>Período</dt><dd data-p-per></dd></div>
+        <div data-p-lugrow><dt>Dónde</dt><dd data-p-lug></dd></div>
+      </dl>
+      <div class="pp-imp"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 11v6M12 7.5v.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><div><strong>Importante</strong><p data-p-imp></p></div></div>
+      <details class="pp-panel-more" data-p-more>
+        <summary><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M7 3h7l5 5v13H7z M14 3v5h5M10 13h6M10 17h6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>Ver condiciones completas</summary>
+        <div class="pp-more-body" data-p-body></div>
+      </details>
+    </div>
+  </aside>
+  </div>
+</div></section>
+
+
+<section class="pp-sec pp-contract" id="condiciones" aria-labelledby="ct-t"><div class="wrap">
+  <div class="pp-head">
+    <h2 id="ct-t">Requisitos y condiciones</h2>
+    <p>Lo que vale para todas las prestaciones del plan, según su documento oficial. Las condiciones propias de cada prestación están en su ficha.</p>
+  </div>
+  <div class="pp-ct-grid">
+        <details class="pp-ct" open>
+      <summary><h3>Condiciones preexistentes</h3></summary>
+      <div class="pp-ct-body">
+        <p>Al suscribirse se declara, bajo responsabilidad propia, si se presenta o se presentó alguna de estas condiciones:</p>
+        <ul><li>Diagnóstico de cáncer de próstata, en cualquier estadio.</li><li>Indicación quirúrgica prostática emitida por un urólogo.</li><li>Biopsia prostática con resultado de malignidad o sospecha de malignidad.</li><li>Seguimiento activo por sospecha de cáncer de próstata (PSA en ascenso documentado o biopsia pendiente).</li><li>Hormonoterapia, quimioterapia o radioterapia por causa prostática.</li></ul>
+        <p class="pp-ct-strong">Cualquiera de estas condiciones previas excluye la cobertura del procedimiento quirúrgico correspondiente, sin importar el tiempo transcurrido. Consultas, estudios, biopsia y HoLEP se rigen solo por sus carencias.</p>
+      </div>
+    </details>
+        <details class="pp-ct">
+      <summary><h3>Requisitos de acceso</h3></summary>
+      <div class="pp-ct-body"><ul><li>Declaración jurada de salud, completa y firmada, al suscribirse.</li><li>Presentar el documento correspondiente para acceder a la red de prestadores.</li><li>Consultar con SIME antes de realizar un procedimiento si hay dudas sobre su cobertura.</li></ul></div>
+    </details>
+    <details class="pp-ct">
+      <summary><h3>Condiciones de utilización</h3></summary>
+      <div class="pp-ct-body"><ul><li>Cobertura integral del 100 %, exclusivamente para patologías prostáticas, en el Sanatorio Santa Bárbara.</li><li>Renovación anual. La prima puede ajustarse al tramo de edad en cada renovación.</li><li>La vigencia empieza con la acreditación del primer pago.</li><li>También pueden contratarlo afiliados de otras empresas de medicina prepaga, con la cobertura de la tabla 1.1 del documento (biopsia, HoLEP, prostatectomía robótica, consulta urológica y evaluación y seguimiento quirúrgico).</li></ul></div>
+    </details>
+    <details class="pp-ct">
+      <summary><h3>Períodos de carencia</h3></summary>
+      <div class="pp-ct-body"><dl class="pp-car"><div><dt>Inmediata</dt><dd>Consultas urológicas y chequeo funcional</dd></div><div><dt>180 días</dt><dd>Urodinamia y resonancia multiparamétrica</dd></div><div><dt>270 días</dt><dd>Biopsia por fusión</dd></div><div><dt>365 días</dt><dd>HoLEP y prostatectomía robótica</dd></div><div><dt>Según la cirugía</dt><dd>Internación, interconsultas, teleconsultas, ambulancia y evaluación prequirúrgica</dd></div></dl></div>
+    </details>
+    <details class="pp-ct">
+      <summary><h3>Exclusiones</h3></summary>
+      <div class="pp-ct-body">
+                            <ul><li>Las prestaciones que no figuran en la tabla de cobertura.</li><li>La omisión o falsedad en la declaración jurada permite a SIME rechazar la cobertura y rescindir el contrato.</li></ul>
+              </div>
+    </details>
+    <details class="pp-ct">
+      <summary><h3>Documentación oficial</h3></summary>
+      <div class="pp-ct-body">
+        <p>Fuente: <strong>Plan Azul · Plan de Cobertura Especializada en Salud Prostática (SIME S.A.)</strong>.</p>
+        <p>Para la cobertura exacta de tu caso, consultá con un asesor de SIME antes de realizar un procedimiento.</p>
+      </div>
+    </details>
+  </div>
+</div></section>
+
+<section class="pp-cta" aria-labelledby="cta-t"><div class="wrap">
+  <div>
+    <h2 id="cta-t">¿Querés conocer más sobre este plan?</h2>
+    <p>Un asesor de SIME te informa precios, vigencia y requisitos de ingreso.</p>
+  </div>
+  <div class="pp-cta-actions">
+    <a class="btn btn-primary" href="cotizar.html">Solicitar cotización <svg  viewBox="0 0 20 20"  width="18" height="18"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+</a>
+    <a class="btn btn-ghost" href="https://wa.me/595973929885?text=Hola%2C%20quiero%20informaci%C3%B3n." rel="noopener">Escribinos por WhatsApp</a>  </div>
+</div></section>
+</div>
+<dialog class="fb" id="folleto-azul" aria-labelledby="fb-t-azul" data-folleto data-cob="/planes/azul#coberturas" style="--lc: #223A79">
+  <h2 class="sr-only" id="fb-t-azul">Folleto del Plan Azul</h2>
+  <div class="fb-top">
+    <button type="button" class="fb-ic" data-fb-full aria-label="Pantalla completa" hidden><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+    <button type="button" class="fb-ic" data-fb-close aria-label="Cerrar el folleto"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+
+  <div class="fb-stage">
+    <button type="button" class="fb-arrow is-prev" data-fb-prev aria-label="Página anterior"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div class="fb-book" data-fb-book>
+                  <section class="fb-page is-tapa is-odd" data-fb-page="1" data-title="Tapa"
+        role="group" aria-roledescription="página" aria-label="Página 1 de 10: Tapa" hidden>
+        <div class="fb-in">
+                    <img class="fb-sime" src="img/logo-sime-blanco.png" alt="SIME Medicina Prepaga" width="126" height="45" loading="lazy">
+            <div class="fb-cover-copy">
+              <img class="fb-plogo" src="img/candidatas/planes/azul-logo-blanco.png" alt="Plan Azul" loading="lazy" data-candidata>              <p class="fb-tag">Salud de la próstata</p>              <span class="fb-rule" aria-hidden="true"></span>
+              <p class="fb-claim">Cuidarse es de hombres.</p>            </div>
+            <img class="fb-cover-photo" src="img/candidatas/planes/azul-foto.webp" alt="Un hombre de barba canosa y camisa azul mira hacia adelante." loading="lazy" decoding="async" data-candidata>            <p class="fb-sb"><img src="img/logo-santa-barbara-blanco.png" alt="" width="40" height="40" loading="lazy"><span>Con el respaldo del<strong>Sanatorio Santa Bárbara</strong></span></p>
+                    </div>
+              </section>
+                  <section class="fb-page is-que_es is-even" data-fb-page="2" data-title="¿Qué es el Plan Azul?"
+        role="group" aria-roledescription="página" aria-label="Página 2 de 10: ¿Qué es el Plan Azul?" hidden>
+        <div class="fb-in">
+                    <h3>¿Qué es el Plan Azul?</h3><span class="fb-rule" aria-hidden="true"></span>
+            <p class="fb-lead">Un plan pensado exclusivamente para la salud de la próstata: te acompaña en la prevención, el diagnóstico y el tratamiento.</p>
+            <ul class="fb-axes" role="list">
+                            <li><span class="fb-axis-ic"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 4v5a4 4 0 008 0V4"/><path d="M11 13v2.5a4.5 4.5 0 009 0V13"/><circle cx="20" cy="11" r="2"/><path d="M5.5 4H8.5M13.5 4h3"/></svg>
+</span><div><strong>Prevención y control</strong><span>Consulta urológica especializada · Chequeo urológico funcional</span></div></li>
+                            <li><span class="fb-axis-ic"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6.5L5.2 18a2 2 0 001.8 3h10a2 2 0 001.8-3L14 9.5V3"/><path d="M7.5 15h9"/></svg>
+</span><div><strong>Diagnóstico especializado</strong><span>Urodinamia completa · Resonancia multiparamétrica de próstata · Biopsia por fusión ARTEMIS</span></div></li>
+                            <li><span class="fb-axis-ic"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 3.5l6 6-9 9H5.5v-6z"/><path d="M12 6l6 6M5.5 18.5l-2 2"/></svg>
+</span><div><strong>Tratamientos y cirugías</strong><span>HoLEP, enucleación con láser Holmium · Prostatectomía robótica REVO-i · Evaluación prequirúrgica</span></div></li>
+                            <li><span class="fb-axis-ic"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 18V7M3 14h18v4M21 14v-2.5A2.5 2.5 0 0018.5 9H11v5"/><circle cx="7" cy="11" r="2"/></svg>
+</span><div><strong>Seguimiento y servicios complementarios</strong><span>Internación postoperatoria · Teleconsultas de seguimiento · Ambulancia</span></div></li>
+                          </ul>
+                    </div>
+        <p class="fb-folio" aria-hidden="true"><span>SIME · Plan Azul</span><span>02</span></p>      </section>
+                  <section class="fb-page is-grupo is-odd" data-fb-page="3" data-title="Prevención y control"
+        role="group" aria-roledescription="página" aria-label="Página 3 de 10: Prevención y control" hidden>
+        <div class="fb-in">
+                                <p class="fb-eyebrow">Lo que ofrece el plan</p>
+            <div class="fb-gh"><span class="fb-axis-ic"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 4v5a4 4 0 008 0V4"/><path d="M11 13v2.5a4.5 4.5 0 009 0V13"/><circle cx="20" cy="11" r="2"/><path d="M5.5 4H8.5M13.5 4h3"/></svg>
+</span><h3>Prevención y control</h3></div>
+            <ul class="fb-items" role="list"><li><strong>Consulta urológica especializada</strong><span>Hasta 4 por año, al 100 %</span></li><li><strong>Chequeo urológico funcional</strong><span>1 por año: uroflujometría, ecografía renovesical y prostática, evaluación clínica</span></li></ul>
+            <a class="fb-more" href="planes--azul.html#cat-prevencion" data-fb-cat="prevencion">Ver el detalle en tu cobertura <svg  viewBox="0 0 20 20"  width="16" height="16"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+</a>
+                    </div>
+        <p class="fb-folio" aria-hidden="true"><span>SIME · Plan Azul</span><span>03</span></p>      </section>
+                  <section class="fb-page is-grupo is-even" data-fb-page="4" data-title="Diagnóstico especializado"
+        role="group" aria-roledescription="página" aria-label="Página 4 de 10: Diagnóstico especializado" hidden>
+        <div class="fb-in">
+                                <p class="fb-eyebrow">Lo que ofrece el plan</p>
+            <div class="fb-gh"><span class="fb-axis-ic"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6.5L5.2 18a2 2 0 001.8 3h10a2 2 0 001.8-3L14 9.5V3"/><path d="M7.5 15h9"/></svg>
+</span><h3>Diagnóstico especializado</h3></div>
+            <ul class="fb-items" role="list"><li><strong>Urodinamia completa</strong><span>1 por año, con 180 días de carencia</span></li><li><strong>Resonancia multiparamétrica de próstata</strong><span>1 por año, con 180 días de carencia</span></li><li><strong>Biopsia por fusión ARTEMIS</strong><span>1 por año, con 270 días de carencia</span></li></ul>
+            <a class="fb-more" href="planes--azul.html#cat-diagnostico" data-fb-cat="diagnostico">Ver el detalle en tu cobertura <svg  viewBox="0 0 20 20"  width="16" height="16"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+</a>
+                    </div>
+        <p class="fb-folio" aria-hidden="true"><span>SIME · Plan Azul</span><span>04</span></p>      </section>
+                  <section class="fb-page is-grupo is-odd" data-fb-page="5" data-title="Tratamientos y cirugías"
+        role="group" aria-roledescription="página" aria-label="Página 5 de 10: Tratamientos y cirugías" hidden>
+        <div class="fb-in">
+                                <p class="fb-eyebrow">Lo que ofrece el plan</p>
+            <div class="fb-gh"><span class="fb-axis-ic"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 3.5l6 6-9 9H5.5v-6z"/><path d="M12 6l6 6M5.5 18.5l-2 2"/></svg>
+</span><h3>Tratamientos y cirugías</h3></div>
+            <ul class="fb-items" role="list"><li><strong>HoLEP, enucleación con láser Holmium</strong><span>Evento único, con 365 días de carencia y auditoría preoperatoria</span></li><li><strong>Prostatectomía robótica REVO-i</strong><span>Evento único, con 365 días de carencia y auditoría médica y técnica</span></li><li><strong>Evaluación prequirúrgica</strong><span>2 por año</span></li></ul>
+            <a class="fb-more" href="planes--azul.html#cat-tratamientos" data-fb-cat="tratamientos">Ver el detalle en tu cobertura <svg  viewBox="0 0 20 20"  width="16" height="16"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+</a>
+                    </div>
+        <p class="fb-folio" aria-hidden="true"><span>SIME · Plan Azul</span><span>05</span></p>      </section>
+                  <section class="fb-page is-grupo is-even" data-fb-page="6" data-title="Seguimiento y servicios complementarios"
+        role="group" aria-roledescription="página" aria-label="Página 6 de 10: Seguimiento y servicios complementarios" hidden>
+        <div class="fb-in">
+                                <p class="fb-eyebrow">Lo que ofrece el plan</p>
+            <div class="fb-gh"><span class="fb-axis-ic"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 18V7M3 14h18v4M21 14v-2.5A2.5 2.5 0 0018.5 9H11v5"/><circle cx="7" cy="11" r="2"/></svg>
+</span><h3>Seguimiento y servicios complementarios</h3></div>
+            <ul class="fb-items" role="list"><li><strong>Internación postoperatoria</strong><span>10 días por año</span></li><li><strong>Teleconsultas de seguimiento</strong><span>Según indicación clínica</span></li><li><strong>Ambulancia</strong><span>1 traslado por año</span></li></ul>
+            <a class="fb-more" href="planes--azul.html#cat-seguimiento" data-fb-cat="seguimiento">Ver el detalle en tu cobertura <svg  viewBox="0 0 20 20"  width="16" height="16"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+</a>
+                    </div>
+        <p class="fb-folio" aria-hidden="true"><span>SIME · Plan Azul</span><span>06</span></p>      </section>
+                  <section class="fb-page is-carencias is-odd" data-fb-page="7" data-title="Períodos de carencia"
+        role="group" aria-roledescription="página" aria-label="Página 7 de 10: Períodos de carencia" hidden>
+        <div class="fb-in">
+                    <p class="fb-eyebrow">Antes de usar el plan</p>
+            <h3>Períodos de carencia</h3><span class="fb-rule" aria-hidden="true"></span>
+            <dl class="fb-car"><div><dt>Inmediata</dt><dd>Consultas urológicas y chequeo funcional</dd></div><div><dt>180 días</dt><dd>Urodinamia y resonancia multiparamétrica</dd></div><div><dt>270 días</dt><dd>Biopsia por fusión</dd></div><div><dt>365 días</dt><dd>HoLEP y prostatectomía robótica</dd></div><div><dt>Según la cirugía</dt><dd>Internación, interconsultas, teleconsultas, ambulancia y evaluación prequirúrgica</dd></div></dl>
+            <p class="fb-warn"><strong>Condiciones preexistentes.</strong> Cualquiera de estas condiciones previas excluye la cobertura del procedimiento quirúrgico correspondiente, sin importar el tiempo transcurrido. Consultas, estudios, biopsia y HoLEP se rigen solo por sus carencias.</p>                    </div>
+        <p class="fb-folio" aria-hidden="true"><span>SIME · Plan Azul</span><span>07</span></p>      </section>
+                  <section class="fb-page is-requisitos is-even" data-fb-page="8" data-title="Requisitos de acceso"
+        role="group" aria-roledescription="página" aria-label="Página 8 de 10: Requisitos de acceso" hidden>
+        <div class="fb-in">
+                    <p class="fb-eyebrow">Según el documento oficial</p>
+            <h3>Requisitos de acceso</h3><span class="fb-rule" aria-hidden="true"></span>
+            <ul class="fb-list"><li>Declaración jurada de salud, completa y firmada, al suscribirse.</li><li>Presentar el documento correspondiente para acceder a la red de prestadores.</li><li>Consultar con SIME antes de realizar un procedimiento si hay dudas sobre su cobertura.</li></ul>
+                    </div>
+        <p class="fb-folio" aria-hidden="true"><span>SIME · Plan Azul</span><span>08</span></p>      </section>
+                  <section class="fb-page is-requisitos is-odd" data-fb-page="9" data-title="Condiciones de utilización"
+        role="group" aria-roledescription="página" aria-label="Página 9 de 10: Condiciones de utilización" hidden>
+        <div class="fb-in">
+                    <p class="fb-eyebrow">Según el documento oficial</p>
+            <h3>Condiciones de utilización</h3><span class="fb-rule" aria-hidden="true"></span>
+            <ul class="fb-list"><li>Cobertura integral del 100 %, exclusivamente para patologías prostáticas, en el Sanatorio Santa Bárbara.</li><li>Renovación anual. La prima puede ajustarse al tramo de edad en cada renovación.</li><li>La vigencia empieza con la acreditación del primer pago.</li><li>También pueden contratarlo afiliados de otras empresas de medicina prepaga, con la cobertura de la tabla 1.1 del documento (biopsia, HoLEP, prostatectomía robótica, consulta urológica y evaluación y seguimiento quirúrgico).</li></ul>
+                    </div>
+        <p class="fb-folio" aria-hidden="true"><span>SIME · Plan Azul</span><span>09</span></p>      </section>
+                  <section class="fb-page is-contratapa is-even" data-fb-page="10" data-title="Consultá tu cobertura"
+        role="group" aria-roledescription="página" aria-label="Página 10 de 10: Consultá tu cobertura" hidden>
+        <div class="fb-in">
+                    <img class="fb-sime" src="img/logo-sime-blanco.png" alt="SIME Medicina Prepaga" width="126" height="45" loading="lazy">
+            <div class="fb-back-copy">
+              <h3>¿Querés saber si algo está cubierto?</h3>
+              <p>Buscá cualquier consulta, estudio o procedimiento del Plan Azul y mirá su cobertura, su carencia y dónde se realiza.</p>
+              <div class="fb-back-actions">
+                <a class="btn btn-primary" href="planes--azul.html#coberturas" data-fb-cob>Consultar cobertura completa <svg  viewBox="0 0 20 20"  width="18" height="18"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+</a>
+                <a class="fb-link" href="cotizar.html">Solicitar cotización</a>
+              </div>
+            </div>
+            <p class="fb-fine">Prestaciones exclusivas para el abordaje de patologías prostáticas, brindadas en el Sanatorio Santa Bárbara. Sujetas a períodos de carencia, topes y condiciones del plan. Precios y vigencia los informa un asesor de SIME.</p>
+                    </div>
+              </section>
+          </div>
+    <button type="button" class="fb-arrow is-next" data-fb-next aria-label="Página siguiente"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+
+  <div class="fb-bar">
+    <div class="fb-index-wrap">
+      <button type="button" class="fb-index-btn" data-fb-index aria-expanded="false" aria-controls="fb-idx-azul"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>Índice</button>
+      <ol class="fb-index" id="fb-idx-azul" hidden>
+        <li><button type="button" data-fb-go="1"><span>01</span>Tapa</button></li> <li><button type="button" data-fb-go="2"><span>02</span>¿Qué es el Plan Azul?</button></li> <li><button type="button" data-fb-go="3"><span>03</span>Prevención y control</button></li> <li><button type="button" data-fb-go="4"><span>04</span>Diagnóstico especializado</button></li> <li><button type="button" data-fb-go="5"><span>05</span>Tratamientos y cirugías</button></li> <li><button type="button" data-fb-go="6"><span>06</span>Seguimiento y servicios complementarios</button></li> <li><button type="button" data-fb-go="7"><span>07</span>Períodos de carencia</button></li> <li><button type="button" data-fb-go="8"><span>08</span>Requisitos de acceso</button></li> <li><button type="button" data-fb-go="9"><span>09</span>Condiciones de utilización</button></li> <li><button type="button" data-fb-go="10"><span>10</span>Consultá tu cobertura</button></li>       </ol>
+    </div>
+    <div class="fb-center">
+      <p class="fb-count" data-fb-count aria-hidden="true">1 / 10</p>
+      <div class="fb-dots" data-fb-dots role="group" aria-label="Ir a una página"></div>
+    </div>
+    <a class="btn btn-primary btn-sm fb-cob" href="planes--azul.html#coberturas" data-fb-cob>Consultar cobertura completa <svg  viewBox="0 0 20 20"  width="16" height="16"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+</a>
+  </div>
+  <p class="sr-only" role="status" aria-live="polite" data-fb-live></p>
+</dialog>
+</main>
+
+
+<footer class="site-footer ft">
+  <div class="wrap">
+
+    <div class="ft-cta">
+      <div class="ft-cta-copy">
+        <p class="ft-cta-title">Tu salud, nuestra prioridad.</p>
+        <p class="ft-cta-text">Encontrá el plan de salud ideal para vos y tu familia.</p>
+      </div>
+      <a class="btn btn-primary ft-cta-btn" href="contacto.html">Solicitar asesoramiento <svg  viewBox="0 0 20 20"  width="18" height="18"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+</a>
+    </div>
+
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <a class="ft-logo" href="index.html"><img src="img/logo-sime-blanco.png" alt="SIME Medicina Prepaga, inicio" width="126" height="45" loading="lazy" decoding="async"></a>
+        <p class="ft-tagline">Cuidamos lo que más importa, acompañándote en cada etapa de tu vida.</p>
+
+                <ul class="ft-social" aria-label="Redes sociales">
+                      <li><a class="ft-soc" href="https://www.instagram.com/simeprepaga/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de SIME (se abre en una pestaña nueva)"><svg class="brand-ic" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>
+<span class="ft-tip" aria-hidden="true">Instagram</span></a></li>
+                      <li><a class="ft-soc" href="https://wa.me/595973929885?text=Hola%2C%20quiero%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de SIME (se abre en una pestaña nueva)"><svg class="brand-ic" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+<span class="ft-tip" aria-hidden="true">WhatsApp</span></a></li>
+                      <li><a class="ft-soc" href="https://www.facebook.com/p/Sime-Prepaga-61595250956385/" target="_blank" rel="noopener noreferrer" aria-label="Facebook de SIME (se abre en una pestaña nueva)"><svg class="brand-ic" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>
+<span class="ft-tip" aria-hidden="true">Facebook</span></a></li>
+                    <li class="ft-soc-sep" aria-hidden="true"></li>                      <li><a class="ft-soc ft-soc--sb" href="https://www.linkedin.com/company/sanatorio-santa-barbara/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn del Sanatorio Santa Bárbara (se abre en una pestaña nueva)"><svg class="brand-ic" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+<span class="ft-tip" aria-hidden="true">LinkedIn · Sanatorio Santa Bárbara</span></a></li>
+                  </ul>
+        
+        <div class="ft-backing">
+          <span class="ft-backing-label">Con el respaldo del</span>
+                      <a class="ft-backing-logo" href="respaldo-santa-barbara.html"><img src="img/logo-santa-barbara-blanco.png" alt="Sanatorio Santa Bárbara: conocé el respaldo" width="130" height="39" loading="lazy" decoding="async"></a>
+                  </div>
+      </div>
+
+      <nav class="ft-col" aria-labelledby="ft-h-planes">
+        <details class="ft-acc" open>
+          <summary><h2 id="ft-h-planes">Nuestros planes</h2><svg class="chev ft-chev" viewBox="0 0 20 20"  width="18" height="18"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5"/></svg>
+</summary>
+          <ul class="ft-links">
+            <li><a href="planes.html">Planes de salud</a></li>
+            <li><a href="comparar.html">Comparar planes</a></li>
+            <li><a href="orientador.html">Orientador de planes</a></li><li><a href="ofertas.html">Ofertas vigentes</a></li>            <li><a href="coberturas.html">Cobertura médica por necesidad</a></li>
+            <li><a href="empresas.html">Planes para empresas</a></li>
+            <li><a href="cotizar.html">Solicitar cotización</a></li>
+            <li><a href="afiliacion.html">Iniciar afiliación</a></li>
+          </ul>
+        </details>
+      </nav>
+
+      <nav class="ft-col" aria-labelledby="ft-h-info">
+        <details class="ft-acc" open>
+          <summary><h2 id="ft-h-info">Información y servicios</h2><svg class="chev ft-chev" viewBox="0 0 20 20"  width="18" height="18"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5"/></svg>
+</summary>
+          <ul class="ft-links">
+                                        <li><a href="sime.html">Quiénes somos</a></li>
+                                        <li><a href="respaldo-santa-barbara.html">Respaldo Santa Bárbara</a></li>
+                          <li><a href="cartilla.html">Cartilla médica</a></li>              <li><a href="tramites.html">Trámites</a></li>
+                                        <li><a href="documentos.html">Documentos</a></li>
+                                        <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+                                                  <li><a href="beneficios.html">Beneficios para afiliados</a></li>
+                          <li><a href="novedades.html">Novedades y prevención</a></li>
+                      </ul>
+        </details>
+      </nav>
+
+      <div class="ft-col ft-channels">
+        <h2 id="ft-h-canales">Canales de atención</h2>
+        <address>
+          <ul class="ft-ch">
+            <li>
+              <span class="ft-ch-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7a2.5 2.5 0 0 1-2.5 2.5H10l-4 3.5V16h0a2 2 0 0 1-2-2z"/><path d="M8.5 9h7M8.5 12h4.5"/></svg></span>
+              <span class="ft-ch-txt"><span class="ft-ch-lbl">Atención comercial</span><a href="contacto.html">Escribinos desde el formulario</a></span>
+            </li>
+                        <li>
+              <span class="ft-ch-ic" aria-hidden="true"><svg class="brand-ic" width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</span>
+              <span class="ft-ch-txt"><span class="ft-ch-lbl">WhatsApp comercial</span><a href="https://wa.me/595973929885?text=Hola%2C%20quiero%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer">Chateá con un asesor<span class="sr-only"> (se abre en una pestaña nueva)</span></a></span>
+            </li>
+                                                <li>
+              <span class="ft-ch-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg></span>
+              <span class="ft-ch-txt"><span class="ft-ch-lbl">Correo</span><a href="mailto:info@sime.com.py">info@sime.com.py</a></span>
+            </li>
+                                    <li>
+              <span class="ft-ch-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+              <span class="ft-ch-txt"><span class="ft-ch-lbl">Ubicación</span>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Alejandro+Ravizza+263%2C+Asunci%C3%B3n%2C+Paraguay" target="_blank" rel="noopener noreferrer">Alejandro Ravizza 263, Asunción<span class="sr-only"> (ver en el mapa (se abre en una pestaña nueva))</span></a>
+                              </span>
+            </li>
+                                    <li>
+              <span class="ft-ch-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+              <span class="ft-ch-txt"><span class="ft-ch-lbl">Horarios</span><span>Lunes a viernes: 08:00 a 18:00</span><span>Sábados: 08:00 a 11:00</span></span>
+            </li>
+                      </ul>
+        </address>
+                          <p class="ft-note">El teléfono de atención al afiliado se suma cuando SIME lo confirme.</p>
+              </div>
+    </div>
+  </div>
+
+  <div class="ft-bottom">
+    <div class="wrap ft-legal">
+      <nav class="ft-legal-nav" aria-label="Información legal" data-sime="SIME-30" data-estado="textos-pendientes"><span class="sime-tag">SIME-30</span>
+        <ul>
+          <li><a href="legales.html">Política de privacidad</a></li>
+          <li><a href="legales.html">Términos y condiciones</a></li>
+          <li><a href="legales.html">Política de cookies</a></li>
+                  </ul>
+      </nav>
+      <p class="ft-copy">© 2026 SIME Medicina Prepaga. Todos los derechos reservados.</p>
+      <p class="ft-dev">Desarrollado por Vector <span class="ft-ver">· v0.9.14-nav-inicio</span></p>
+      <span class="trace-cross"><span class="sime-tag" data-sime="SIME-31">SIME-31 diseño adaptable</span><span class="sime-tag" data-sime="SIME-32">SIME-32 accesibilidad</span><span class="sime-tag" data-sime="SIME-33">SIME-33 velocidad</span></span>
+    </div>
+  </div>
+</footer>
+
+<div class="sr-only" aria-live="polite" id="live"></div>
+<div class="toast" id="toast" role="status" hidden></div>
+<script src="js/sime.js" defer></script>
+<script src="js/planes.js" defer></script>
+<script src="js/folleto.js" defer></script><script>
+/* Vista previa estática: los formularios no envían datos. */
+document.addEventListener('submit', function (e) { e.preventDefault(); e.stopImmediatePropagation();
+  var t = document.getElementById('toast'); if (t) { t.textContent = 'Vista previa sin envío: en esta versión los formularios no envían ni guardan datos.'; t.hidden = false; setTimeout(function () { t.hidden = true; }, 4000); } }, true);
+</script>
+</body>
+</html>
