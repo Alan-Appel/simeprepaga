@@ -1131,9 +1131,7 @@ a.ft-backing-logo:hover { opacity: 1; }
 .red-label { font-size: .9375rem; color: var(--ink-2); }
 .red-sb { height: 40px; width: auto; }
 .red-sep { width: 1px; height: 34px; background: #cfd6e3; }
-.red-cer { display: inline-grid; justify-items: start; gap: 3px; }
-.red-cer img { height: 24px; width: auto; }
-.red-cer small { font: 800 .5625rem/1 var(--font-display, sans-serif); letter-spacing: .02em; text-transform: uppercase; color: #005A97; white-space: nowrap; }
+.red-cer { height: 40px; width: auto; }
 .mm-red { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; padding: var(--s-12) var(--gutter-r) 0 var(--gutter-l); }
 .mm-red > span:first-child { width: 100%; font-size: .875rem; color: var(--ink-2); }
 .mm-red > img { height: 36px; width: auto; }
