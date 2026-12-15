@@ -1192,36 +1192,22 @@ a.ft-backing-logo:hover { opacity: 1; }
   .sb-photo { aspect-ratio: 4 / 3.4; max-height: 420px; }
 }
 @media (max-width: 560px) { .sb-serv-grid { grid-template-columns: minmax(0, 1fr); } .sb-serv-card { padding: 18px; } }
-/* Segunda cara del folleto: tecnología (CER) y Ciudad Salud */
-.sb-tech { position: relative; overflow: hidden; padding: clamp(48px, 6vw, 84px) 0; background: linear-gradient(135deg, #1E3976 0%, #24468C 55%, #2C5DA8 100%); color: #fff; }
-.sb-tech::after { content: ""; position: absolute; right: -120px; top: -140px; width: 420px; height: 420px; border-radius: 50%; border: 60px solid rgba(49, 173, 236, .12); pointer-events: none; }
-.sb-tech h2 { display: flex; align-items: center; gap: 16px; margin: 0 0 clamp(24px, 3vw, 36px); font: 400 clamp(1.625rem, 1.1rem + 1.8vw, 2.375rem)/1.12 var(--font-display); letter-spacing: -.02em; color: #fff; }
-.sb-tech h2 b { font-weight: 800; }
-.sb-tech-ic { flex: none; display: grid; place-items: center; width: 54px; height: 54px; border-radius: 16px; background: rgba(49, 173, 236, .18); color: #7FD0F5; }
-.sb-tech-ic svg { width: 30px; height: 30px; }
-.sb-tech-grid { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(14px, 1.8vw, 22px); }
-.sb-tech-main { display: grid; align-content: center; gap: 10px; padding: clamp(24px, 3vw, 36px); border-radius: 24px; background: #31ADEC; box-shadow: 0 20px 44px -24px rgba(0, 0, 0, .45); }
-.sb-tech-main img { width: 150px; height: auto; filter: brightness(0) invert(1); margin-bottom: 6px; }
-.sb-tech-main h3 { margin: 0; font: 800 .875rem/1.3 var(--font-display); letter-spacing: .08em; text-transform: uppercase; color: #fff; }
-.sb-tech-main p { margin: 0; font-size: 1.0625rem; line-height: 1.55; color: #fff; }
-.sb-tech-list { list-style: none; margin: 0; padding: 0; display: grid; gap: clamp(10px, 1.2vw, 14px); }
-.sb-tech-list li { display: grid; grid-template-columns: 120px minmax(0, 1fr); align-items: center; gap: 16px; padding: 18px 22px; border-radius: 18px; background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .14); }
-.sb-tech-list h3 { margin: 0; font: 800 1.125rem/1.1 var(--font-display); letter-spacing: .04em; color: #7FD0F5; }
-.sb-tech-list p { margin: 0; color: rgba(255, 255, 255, .92); line-height: 1.45; }
-.sb-future { padding: clamp(48px, 6vw, 84px) 0 clamp(24px, 3vw, 40px); }
-.sb-future-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); align-items: center; gap: clamp(24px, 5vw, 64px); }
-.sb-future h2 { margin: 0 0 16px; font: 400 clamp(1.75rem, 1.2rem + 1.8vw, 2.5rem)/1.1 var(--font-display); letter-spacing: -.025em; color: #1E3976; }
-.sb-future h2 span { font-weight: 800; }
-.sb-future-grid > div > p { margin: 0; max-width: 56ch; font-size: clamp(1.0625rem, 1rem + .3vw, 1.1875rem); line-height: 1.6; color: var(--ink-2); }
-.sb-future-grid > div > p strong { color: var(--ink); }
-.sb-city { position: relative; overflow: hidden; padding: clamp(26px, 3vw, 36px); border-radius: 24px; background: linear-gradient(150deg, #EAF6FD 0%, #fff 70%); border: 1px solid #D6ECF8; }
-.sb-city::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 6px; background: linear-gradient(180deg, #31ADEC, #1E3976); }
-.sb-city-k { margin: 0 0 6px; font: 800 .75rem/1.2 var(--font-display); letter-spacing: .14em; text-transform: uppercase; color: #31ADEC; }
-.sb-city h3 { margin: 0 0 8px; font: 800 clamp(1.75rem, 1.3rem + 1.4vw, 2.25rem)/1.05 var(--font-display); letter-spacing: -.02em; color: #1E3976; }
-.sb-city p:last-child { margin: 0; line-height: 1.55; color: var(--ink-2); }
-.sb-city strong { color: #1E3976; }
+/* Segunda cara del folleto: mismo lenguaje que los servicios (fondo claro, tarjetas con borde) */
+.sb-serv { padding-bottom: clamp(20px, 2.5vw, 32px); }
+.sb-tech { padding: clamp(20px, 2.5vw, 32px) 0 clamp(44px, 6vw, 72px); }
+.sb-tech h2 { margin: 0 0 clamp(18px, 2.4vw, 28px); font: 400 clamp(1.75rem, 1.2rem + 1.8vw, 2.5rem)/1.1 var(--font-display); letter-spacing: -.025em; color: #1E3976; }
+.sb-tech h2 span { font-weight: 800; }
+.sb-cer { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: clamp(18px, 3vw, 40px); padding: 22px clamp(22px, 3vw, 32px); margin-bottom: clamp(12px, 1.6vw, 20px); border: 1px solid #E3E8F0; border-radius: 20px; background: #F2F5FA; }
+.sb-cer img { width: clamp(120px, 12vw, 150px); height: auto; display: block; }
+.sb-cer p { margin: 0; max-width: 60ch; padding-left: clamp(18px, 3vw, 40px); border-left: 1px solid #D5DEEA; font-size: clamp(1rem, .96rem + .2vw, 1.0625rem); line-height: 1.55; color: var(--ink); }
+.sb-future { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: clamp(18px, 3vw, 40px); align-items: center; margin-top: clamp(12px, 1.6vw, 20px); padding: 24px clamp(22px, 3vw, 32px); border: 1px solid #E3E8F0; border-radius: 20px; background: #fff; }
+.sb-future h3 { margin: 0 0 8px; font: 800 1.1875rem/1.2 var(--font-display); color: #1E3976; }
+.sb-future p { margin: 0; font-size: var(--fs-15, .9375rem); line-height: 1.55; color: var(--ink-2); }
+.sb-city { padding-left: clamp(18px, 3vw, 40px); border-left: 1px solid #E3E8F0; }
+.sb-city h3 { font-size: 1.5rem; letter-spacing: -.01em; }
 @media (max-width: 860px) {
-  .sb-tech-grid, .sb-future-grid { grid-template-columns: minmax(0, 1fr); }
-  .sb-tech h2 { align-items: flex-start; }
-  .sb-tech-list li { grid-template-columns: minmax(0, 1fr); gap: 4px; padding: 16px 18px; }
+  .sb-cer, .sb-future { grid-template-columns: minmax(0, 1fr); }
+  .sb-cer p { padding-left: 0; border-left: 0; }
+  .sb-city { padding-left: 0; padding-top: 18px; border-left: 0; border-top: 1px solid #E3E8F0; }
 }
+.sb-tech-grid h3 span { text-transform: none; }
