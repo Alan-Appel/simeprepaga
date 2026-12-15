@@ -597,3 +597,14 @@
 .i2-contact-list .cta { grid-area: cta; justify-self: end; margin-top: 8px; font: 700 .875rem/1 var(--font-display); color: #57BC9F; letter-spacing: .01em; }
 .i2-contact-list a:hover .cta { color: #223A79; }
 @media (max-width: 720px) { .i2-contact-list .cta { justify-self: end; } }
+
+/* ===== 15/12: Respaldo con render del sanatorio y sello «30 años cuidando tu salud» (pedido de Alan) ===== */
+.i2-back { padding: 96px 0 40px; }
+.i2-back-photo.is-render { aspect-ratio: .98; background: linear-gradient(180deg, #eef0f4 0%, #e4e7ee 100%); }
+.i2-back-photo.is-render img { object-position: 50% 12%; filter: saturate(1.04) contrast(1.03); }
+.i2-back-seal { position: absolute; top: -26px; right: -22px; z-index: 2; width: clamp(170px, 15vw, 232px); height: auto; padding: 18px 22px 16px; box-sizing: content-box; border-radius: 26px; background: radial-gradient(120% 120% at 0% 0%, #2a4d96 0%, #1E3976 55%, #183166 100%); box-shadow: 0 24px 48px -20px rgba(30, 57, 118, .55); }
+.i2-back-lockup img:last-child { width: 128px; }
+@media (max-width: 760px) {
+  .i2-back-seal { top: -18px; right: 8px; width: 140px; padding: 12px 14px 10px; border-radius: 18px; }
+  .i2-back-photo.is-render { aspect-ratio: .92; }
+}

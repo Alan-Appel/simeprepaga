@@ -47,7 +47,7 @@
         <li><a href="planes.html" >Planes</a></li>
         <li><a href="comparar.html" >Comparar</a></li>
         <li><a href="cartilla.html" >Cartilla</a></li>
-        <li><a href="empresas.html" >Empresas</a></li>
+        <li><a href="convenios.html" >Convenios</a></li>
         <li><a href="contacto.html" >Contacto</a></li>
       </ul>
     </nav>
@@ -70,6 +70,14 @@
     </form>
   </div>
 </header>
+<div class="red-strip" data-sime="SIME-02">
+  <div class="wrap">
+    <span class="red-label">Red asistencial</span>
+    <img class="red-sb" src="img/red/santa-barbara.svg" alt="Sanatorio Santa Bárbara" width="132" height="45">
+    <span class="red-sep" aria-hidden="true"></span>
+    <span class="red-cer"><img src="img/red/cer.svg" alt="CER" width="96" height="29"><small>Centro de Especialidades Robóticas</small></span>
+  </div>
+</div>
 
 <div class="mobile-menu" id="mobile-menu" hidden role="dialog" aria-modal="true" aria-label="Menú" data-sime="SIME-03">
   <div class="mm-head">
@@ -84,10 +92,15 @@
       <li><a href="planes.html" >Planes</a></li>
       <li><a href="comparar.html" >Comparar planes</a></li>
       <li><a href="cartilla.html">Cartilla</a></li>
-      <li><a href="empresas.html" >Empresas</a></li>
+      <li><a href="convenios.html" >Convenios</a></li>
       <li><a href="contacto.html" >Contacto</a></li>
     </ul>
   </nav>
+  <div class="mm-red" aria-label="Red asistencial">
+    <span>Red asistencial</span>
+    <img src="img/red/santa-barbara.svg" alt="Sanatorio Santa Bárbara" width="118" height="40">
+    <span class="red-cer"><img src="img/red/cer.svg" alt="CER" width="70" height="21"><small>Centro de Especialidades Robóticas</small></span>
+  </div>
   <div class="mm-foot">
     <a class="btn btn-primary" href="cotizar.html">Cotizar un plan</a>
     <a class="btn btn-secondary" href="https://wa.me/595973929885?text=Hola%2C%20quiero%20informaci%C3%B3n." rel="noopener">WhatsApp de ventas</a>  </div>
@@ -137,7 +150,7 @@
           <p class="i2-pick-lead">Cada persona vive una etapa diferente. Conocé las líneas de SIME y encontrá por dónde empezar.</p>
         </div>
         <div class="i2-pick-claim">
-          <p class="i2-claim">Si me importa,<br><span>lo cuido.</span></p>
+          <p class="i2-claim">SIME importa,<br><span>lo cuido.</span></p>
           <p>Elegí una línea para conocer sus planes. Sin complicarte, sin información de más.</p>
         </div>
       </div>
@@ -158,7 +171,28 @@
     </div>
   </section>
 
-  <!-- 2. Por qué elegirnos: solo hechos verificables en el sitio + respaldo institucional -->
+  <!-- 2. Respaldo (pedido de Alan 15/12: arriba de «¿Por qué elegirnos?», render del sanatorio y sello «30 años») -->
+  <section class="i2-back" aria-labelledby="i2-back-t">
+    <div class="wrap i2-back-wrap">
+      <div class="i2-back-art">
+        <figure class="i2-back-photo is-render"><img src="img/candidatas/sanatorio-render.webp" alt="Render del edificio del Sanatorio Santa Bárbara." width="1000" height="1311" loading="lazy"></figure>
+        <img class="i2-back-seal" src="img/red/sello-30-anos.svg" alt="30 años cuidando tu salud" width="260" height="133" loading="lazy">
+        <div class="i2-back-lockup" role="img" aria-label="SIME Medicina Prepaga y Sanatorio Santa Bárbara">
+          <img src="img/logo-sime-provisional.png" alt="" width="132" height="47" loading="lazy">
+          <span class="i2-back-sep" aria-hidden="true"></span>
+          <img src="img/red/santa-barbara.svg" alt="" width="128" height="43" loading="lazy">
+        </div>
+      </div>
+      <div class="i2-back-copy">
+        <p class="i2-pick-kicker">Respaldo médico</p>
+        <h2 id="i2-back-t"><span>Respaldo del</span> Sanatorio Santa Bárbara</h2>
+        <p class="i2-back-lead">SIME Medicina Prepaga cuenta con el respaldo del Sanatorio Santa Bárbara. Cada institución conserva su propia identidad.</p>
+        <a class="i2-back-btn" href="respaldo-santa-barbara.html">Conocer el respaldo <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Por qué elegirnos: solo hechos verificables en el sitio + respaldo institucional -->
   <section class="i2-why" aria-labelledby="i2-why-t">
     <div class="wrap i2-why-wrap">
       <header class="i2-why-head">
@@ -189,26 +223,6 @@
         </ol>
       </div>
       <p class="i2-fine">Textos de propuesta: SIME los valida antes de publicar.</p>
-    </div>
-  </section>
-
-  <!-- 4. Respaldo: composición editorial con las dos identidades -->
-  <section class="i2-back" aria-labelledby="i2-back-t">
-    <div class="wrap i2-back-wrap">
-      <div class="i2-back-art">
-        <figure class="i2-back-photo"><img src="img/candidatas/respaldo-equipo.webp" alt="Profesionales de la salud revisan información en una tableta." loading="lazy"></figure>
-        <div class="i2-back-lockup" role="img" aria-label="SIME Medicina Prepaga y Sanatorio Santa Bárbara">
-          <img src="img/logo-sime-provisional.png" alt="" width="132" height="47" loading="lazy">
-          <span class="i2-back-sep" aria-hidden="true"></span>
-          <img src="img/logo-santa-barbara.png" alt="" width="128" height="38" loading="lazy">
-        </div>
-      </div>
-      <div class="i2-back-copy">
-        <p class="i2-pick-kicker">Respaldo médico</p>
-        <h2 id="i2-back-t"><span>Respaldo del</span> Sanatorio Santa Bárbara</h2>
-        <p class="i2-back-lead">SIME Medicina Prepaga cuenta con el respaldo del Sanatorio Santa Bárbara. Cada institución conserva su propia identidad.</p>
-        <a class="i2-back-btn" href="respaldo-santa-barbara.html">Conocer el respaldo <span aria-hidden="true">→</span></a>
-      </div>
     </div>
   </section>
 

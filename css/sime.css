@@ -1124,3 +1124,41 @@ a.ft-backing-logo:hover { opacity: 1; }
   /* Que la barra fija de acción (planes, comparador) no tape la franja legal */
   .is-plan-page .ft-bottom, .has-bottom-bar .ft-bottom { padding-bottom: 88px; }
 }
+
+/* ===== v0.9.19 Red asistencial bajo el encabezado (pedido de Alan 15/12): Santa Bárbara y CER en azul ===== */
+.red-strip { background: #fff; border-bottom: 1px solid var(--line); }
+.red-strip .wrap { display: flex; align-items: center; justify-content: center; gap: clamp(18px, 2.4vw, 36px); min-height: 64px; padding-block: 8px; }
+.red-label { font-size: .9375rem; color: var(--ink-2); }
+.red-sb { height: 40px; width: auto; }
+.red-sep { width: 1px; height: 34px; background: #cfd6e3; }
+.red-cer { display: inline-grid; justify-items: start; gap: 3px; }
+.red-cer img { height: 24px; width: auto; }
+.red-cer small { font: 800 .5625rem/1 var(--font-display, sans-serif); letter-spacing: .02em; text-transform: uppercase; color: #005A97; white-space: nowrap; }
+.mm-red { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; padding: var(--s-12) var(--gutter-r) 0 var(--gutter-l); }
+.mm-red > span:first-child { width: 100%; font-size: .875rem; color: var(--ink-2); }
+.mm-red > img { height: 36px; width: auto; }
+@media (max-width: 1020px) { .red-strip { display: none; } }
+
+/* Convenios */
+.cv-hero { padding: clamp(32px, 4vw, 56px) 0 var(--s-16); text-align: center; background: linear-gradient(180deg, var(--sime-mist, #F2F0F3) 0%, #fff 100%); }
+.cv-eyebrow { margin: 0 0 var(--s-8); font: 800 .8125rem/1.2 var(--font-display); letter-spacing: .14em; text-transform: uppercase; color: #1f7a62; }
+.cv-hero h1 { margin: 0 auto; max-width: 22ch; font: 400 clamp(1.875rem, 1.3rem + 2.2vw, 2.875rem)/1.1 var(--font-display); letter-spacing: -.025em; color: var(--sime-blue); }
+.cv-hero h1 span { font-weight: 800; }
+.cv-sec { padding: var(--s-24) 0 var(--s-48, 48px); }
+.cv-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-16); }
+.cv-grid li { display: grid; place-items: center; min-height: 150px; padding: 24px; border: 1px solid #e3e8f0; border-radius: 18px; background: #fff; transition: box-shadow .2s, border-color .2s; }
+.cv-grid li:hover { border-color: #cfd6e3; box-shadow: 0 12px 30px rgba(24, 33, 58, .07); }
+.cv-grid img { max-height: 72px; max-width: 82%; width: auto; height: auto; object-fit: contain; }
+.cv-note { margin: var(--s-16) 0 0; font-size: var(--fs-14); color: var(--ink-2); text-align: center; }
+.cv-emp { margin-top: var(--s-32); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-16); padding: clamp(20px, 3vw, 32px); border-radius: 18px; background: var(--sime-mist, #F2F0F3); }
+.cv-emp h2 { margin: 0 0 4px; font: 800 1.25rem/1.25 var(--font-display); color: var(--sime-blue); }
+.cv-emp p { margin: 0; color: var(--ink-2); }
+@media (max-width: 760px) { .cv-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .cv-grid li { min-height: 116px; padding: 16px; } .cv-grid img { max-height: 54px; } }
+
+/* ===== v0.9.19 Pantallas grandes y zoom bajo: la página escala en proporción en vez de quedar chica y centrada ===== */
+@media (min-width: 1560px) { html { zoom: 1.08; } }
+@media (min-width: 1700px) { html { zoom: 1.16; } }
+@media (min-width: 1860px) { html { zoom: 1.24; } }
+@media (min-width: 2040px) { html { zoom: 1.32; } }
+@media (min-width: 2300px) { html { zoom: 1.45; } }
+@media (min-width: 2700px) { html { zoom: 1.65; } }
