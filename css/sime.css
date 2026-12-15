@@ -1146,7 +1146,7 @@ a.ft-backing-logo:hover { opacity: 1; }
 .cv-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-16); }
 .cv-grid li { display: grid; place-items: center; min-height: 150px; padding: 24px; border: 1px solid #e3e8f0; border-radius: 18px; background: #fff; transition: box-shadow .2s, border-color .2s; }
 .cv-grid li:hover { border-color: #cfd6e3; box-shadow: 0 12px 30px rgba(24, 33, 58, .07); }
-.cv-grid img { max-height: 72px; max-width: 82%; width: auto; height: auto; object-fit: contain; }
+.cv-grid img { max-height: 92px; max-width: 78%; width: auto; height: auto; object-fit: contain; }
 .cv-note { margin: var(--s-16) 0 0; font-size: var(--fs-14); color: var(--ink-2); text-align: center; }
 .cv-emp { margin-top: var(--s-32); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-16); padding: clamp(20px, 3vw, 32px); border-radius: 18px; background: var(--sime-mist, #F2F0F3); }
 .cv-emp h2 { margin: 0 0 4px; font: 800 1.25rem/1.25 var(--font-display); color: var(--sime-blue); }
@@ -1160,3 +1160,35 @@ a.ft-backing-logo:hover { opacity: 1; }
 @media (min-width: 2040px) { html { zoom: 1.32; } }
 @media (min-width: 2300px) { html { zoom: 1.45; } }
 @media (min-width: 2700px) { html { zoom: 1.65; } }
+
+/* ===== v0.9.22 Respaldo del Sanatorio Santa Bárbara (pedido de Alan 15/12): 30 años, historia y servicios ===== */
+.sb-hero { padding: clamp(16px, 2vw, 28px) 0 clamp(36px, 5vw, 64px); background: linear-gradient(180deg, #F2F5FA 0%, #fff 100%); }
+.sb-hero-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); align-items: center; gap: clamp(28px, 5vw, 72px); margin-top: var(--s-16); }
+.sb-30 { display: block; width: clamp(200px, 22vw, 290px); height: auto; margin: 0 0 clamp(18px, 2.4vw, 28px); }
+.sb-eyebrow { margin: 0 0 10px; font: 800 .8125rem/1.2 var(--font-display); letter-spacing: .14em; text-transform: uppercase; color: #31ADEC; }
+.sb-hero h1 { margin: 0; font: 400 clamp(2rem, 1.3rem + 2.4vw, 3.125rem)/1.06 var(--font-display); letter-spacing: -.03em; color: #1E3976; }
+.sb-hero h1 span { font-weight: 800; }
+.sb-lead { margin: clamp(16px, 2vw, 24px) 0 0; max-width: 46ch; font-size: clamp(1.0625rem, 1rem + .3vw, 1.1875rem); line-height: 1.55; color: var(--ink); }
+.sb-lead strong { color: #1E3976; }
+.sb-lead-2 { margin-top: 12px; color: var(--ink-2); }
+.sb-photo { position: relative; margin: 0; aspect-ratio: 4 / 4.6; border-radius: 28px; overflow: hidden; background: linear-gradient(160deg, #E7EDF7, #CFDBEE); box-shadow: 0 24px 60px -28px rgba(30, 57, 118, .45); }
+.sb-photo > img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 14%; display: block; }
+.sb-photo-logo { position: absolute; left: 18px; bottom: 18px; padding: 10px 16px; border-radius: 16px; background: rgba(255, 255, 255, .94); box-shadow: 0 8px 24px rgba(24, 33, 58, .12); }
+.sb-photo-logo img { display: block; height: 38px; width: auto; }
+.sb-serv { padding: clamp(44px, 6vw, 80px) 0; }
+.sb-serv h2 { margin: 0 0 clamp(22px, 3vw, 36px); font: 400 clamp(1.75rem, 1.2rem + 1.8vw, 2.5rem)/1.1 var(--font-display); letter-spacing: -.025em; color: #1E3976; }
+.sb-serv h2 span { font-weight: 800; }
+.sb-serv-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(12px, 1.6vw, 20px); }
+.sb-serv-card { display: grid; grid-template-columns: 44px minmax(0, 1fr); column-gap: 14px; row-gap: 6px; align-content: start; padding: 22px 22px 20px; border: 1px solid #E3E8F0; border-radius: 20px; background: #fff; transition: border-color .2s, box-shadow .2s; }
+.sb-serv-card:hover { border-color: #cfd6e3; box-shadow: 0 14px 34px -18px rgba(30, 57, 118, .35); }
+.sb-serv-ic { grid-row: span 2; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 14px; background: #EAF6FD; color: #1E3976; }
+.sb-serv-ic svg { width: 24px; height: 24px; }
+.sb-serv-card h3 { margin: 0; }
+.sb-serv-card h3 span { display: inline-block; padding: 4px 9px; border-radius: 6px; background: #31ADEC; color: #fff; font: 800 .75rem/1.2 var(--font-display); letter-spacing: .06em; text-transform: uppercase; }
+.sb-serv-card p { margin: 0; font-size: var(--fs-15, .9375rem); line-height: 1.5; color: var(--ink-2); }
+@media (max-width: 980px) { .sb-serv-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 860px) {
+  .sb-hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .sb-photo { aspect-ratio: 4 / 3.4; max-height: 420px; }
+}
+@media (max-width: 560px) { .sb-serv-grid { grid-template-columns: minmax(0, 1fr); } .sb-serv-card { padding: 18px; } }

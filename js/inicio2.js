@@ -58,3 +58,14 @@ document.querySelectorAll('[data-rail]').forEach(function (b) { b.addEventListen
     b.addEventListener('keydown', function (e) { var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!d) return; e.preventDefault(); pick(tabs[(i + d + tabs.length) % tabs.length].dataset.line, true); });
   });
 })();
+
+/* Contacto bajo la portada: la tarjeta baja al entrar en pantalla (sin animación con «reducir movimiento»). */
+(function () {
+  var c = document.querySelector('.i2-contact.is-top');
+  if (!c || !('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  c.classList.add('will-drop');
+  var io = new IntersectionObserver(function (es) {
+    if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); setTimeout(function () { c.classList.add('is-in'); }, 350); }
+  }, { threshold: 0.2 });
+  io.observe(c);
+})();

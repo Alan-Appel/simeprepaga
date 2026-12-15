@@ -608,3 +608,21 @@
   .i2-back-seal { top: -18px; right: 8px; width: 140px; padding: 12px 14px 10px; border-radius: 18px; }
   .i2-back-photo.is-render { aspect-ratio: .92; }
 }
+
+/* ===== v0.9.22 Contacto bajo la portada (pedido de Alan 15/12): tarjeta que baja desde debajo de la portada ===== */
+.i2-hero { position: relative; z-index: 2; }
+.i2-contact.is-top { position: relative; z-index: 1; padding: 0 0 34px; margin-top: -30px; overflow: hidden; }
+.i2-contact.is-top .i2-contact-wrap { padding-left: var(--gutter-l); padding-right: var(--gutter-r); padding-bottom: 6px; }
+.i2-contact.is-top .i2-contact-card { margin: 0 clamp(16px, 4vw, 56px); padding-top: 56px; border-radius: 0 0 28px 28px; border-top: 0; }
+.i2-contact.is-top .i2-fine { margin: 12px clamp(16px, 4vw, 56px) 0; }
+.i2-contact.is-top + .i2-pick { margin-top: 4px; }
+@media (prefers-reduced-motion: no-preference) {
+  .i2-contact.is-top.will-drop .i2-contact-card { transform: translateY(-105%); }
+  .i2-contact.is-top.will-drop .i2-fine { opacity: 0; }
+  .i2-contact.is-top.is-in .i2-contact-card { transform: none; transition: transform .95s cubic-bezier(.2, .85, .25, 1); }
+  .i2-contact.is-top.is-in .i2-fine { opacity: 1; transition: opacity .5s .7s; }
+}
+@media (max-width: 760px) {
+  .i2-contact.is-top { margin-top: -24px; }
+  .i2-contact.is-top .i2-contact-card { margin: 0 10px; padding-top: 44px; border-radius: 0 0 22px 22px; }
+}
