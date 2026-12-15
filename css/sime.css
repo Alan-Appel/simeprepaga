@@ -1,4 +1,4 @@
-/* Layout: una columna editorial de 1160px, secciones en bandas blancas y azul-gris muy suave; la acción principal siempre en verde SIME con texto azul (DD-02).
+/* Layout: una columna editorial de 1280px, secciones en bandas blancas y azul-gris muy suave; la acción principal siempre en verde SIME con texto azul (DD-02).
    Tema único claro, elegido a propósito: el sitio institucional final será claro y el prototipo evalúa esa identidad. */
 /* Respaldo con métricas ajustadas: evita que el texto salte al cargar la fuente (CLS). */
 @font-face { font-family: 'Source Sans 3 fallback'; src: local('Arial'), local('Liberation Sans'), local('Helvetica'); size-adjust: 90%; ascent-override: 109%; descent-override: 30%; line-gap-override: 0%; }
@@ -37,7 +37,7 @@
   --s-4: 4px; --s-8: 8px; --s-12: 12px; --s-16: 16px; --s-24: 24px; --s-32: 32px; --s-48: 48px; --s-64: 64px; --s-96: 96px;
   --shadow: 0 1px 2px rgba(24, 33, 58, .06), 0 8px 24px rgba(24, 33, 58, .06);
   --gutter: clamp(20px, 4.5vw, 56px);
-  --max: calc(1160px + 2 * var(--gutter));
+  --max: calc(1280px + 2 * var(--gutter));
   --gutter-l: max(var(--gutter), env(safe-area-inset-left, 0px));
   --gutter-r: max(var(--gutter), env(safe-area-inset-right, 0px));
 }
