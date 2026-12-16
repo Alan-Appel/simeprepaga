@@ -626,3 +626,10 @@
   .i2-contact.is-top { margin-top: -24px; }
   .i2-contact.is-top .i2-contact-card { margin: 0 10px; padding-top: 44px; border-radius: 0 0 22px 22px; }
 }
+
+/* v0.9.29 QR «Hablá con un asesor SIME» dentro de la tarjeta de contacto (solo pantallas grandes) */
+.i2-asesor { padding-left: 40px; border-left: 1.5px solid #E7E7ED; gap: 16px; }
+.i2-asesor .asesor-qr { width: 84px; height: 84px; padding: 7px; }
+.i2-asesor .asesor-t { font-size: 1rem; }
+.i2-asesor .asesor-t svg { width: 28px; height: 28px; }
+@media (max-width: 1180px) { .i2-asesor { display: none; } }
