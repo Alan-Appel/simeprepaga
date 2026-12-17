@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Comparar planes · SIME Medicina Prepaga</title>
   <meta name="claude:search" content="Vista previa navegable del sitio web de SIME Medicina Prepaga en desarrollo, con planes y coberturas de ejemplo marcados como DEMO. Incluye catálogo de planes, fichas, comparador y formularios sin envío.">
-      <meta name="description" content="Compara hasta tres planes de SIME por las mismas categorías de cobertura.">
+      <meta name="description" content="Compará dos planes de SIME Medicina Prepaga lado a lado: consultas, urgencias, estudios, internación, cirugías y más, según el documento de cada plan.">
   
   <meta name="robots" content="noindex, nofollow">  
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SIME Medicina Prepaga">
   <meta property="og:locale" content="es_PY">
   <meta property="og:title" content="Comparar planes · SIME Medicina Prepaga">
-  <meta property="og:description" content="Compara hasta tres planes de SIME por las mismas categorías de cobertura.">
+  <meta property="og:description" content="Compará dos planes de SIME Medicina Prepaga lado a lado: consultas, urgencias, estudios, internación, cirugías y más, según el documento de cada plan.">
   
   
   <meta name="twitter:card" content="summary">
@@ -22,7 +22,7 @@
   <link rel="preload" href="fonts/source-sans-3-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/sime.css">
-    <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/planes.css">  <link rel="icon" href="favicon.ico">
 </head>
 <body class="">
 <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -43,8 +43,13 @@
     <nav class="main-nav" aria-label="Principal" data-sime="SIME-02">
       <ul>
         <li><a href="index.html" >Inicio</a></li>
-        <li><a href="planes.html" >Planes</a></li>
-        <li><a href="comparar.html"  aria-current="page" >Comparar</a></li>
+        <li class="nav-dd" data-js="nav-dd">
+          <button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="nav-dd-planes"  data-current >Planes <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub" id="nav-dd-planes">
+            <li><a href="planes.html" ><strong>Ver planes</strong><span>Todas las líneas y sus coberturas</span></a></li>
+            <li><a href="comparar.html"  aria-current="page" ><strong>Comparar planes</strong><span>Diferencias entre planes, lado a lado</span></a></li>
+          </ul>
+        </li>
         <li><a href="cartilla.html" >Cartilla</a></li>
         <li><a href="convenios.html" >Convenios</a></li>
         <li><a href="contacto.html" >Contacto</a></li>
@@ -90,7 +95,7 @@
     <ul>
       <li><a href="index.html" >Inicio</a></li>
       <li><a href="planes.html" >Planes</a></li>
-      <li><a href="comparar.html"  aria-current="page" >Comparar planes</a></li>
+      <li class="mm-sub"><a href="comparar.html"  aria-current="page" >Comparar planes</a></li>
       <li><a href="cartilla.html">Cartilla</a></li>
       <li><a href="convenios.html" >Convenios</a></li>
       <li><a href="contacto.html" >Contacto</a></li>
@@ -107,21 +112,1016 @@
 </div>
 
 <main id="contenido" tabindex="-1">
-<div class="wrap">
-    <div class="page-head" data-sime="SIME-08"><span class="sime-tag">SIME-08</span>
-<h1>Comparar planes</h1><p class="lead">Las mismas categorías, lado a lado. Activa “solo diferencias” para ir a lo que cambia.</p></div>
 
-  <div class="picker"><p class="small muted" id="picker-label">Planes seleccionados: 0 de 3</p>
-    <div class="picker-row" role="group" aria-labelledby="picker-label">
-                                <a class="chip" href="comparar__planes-plan-demo-a.html" data-on="false">Plan A<span class="sr-only">: agregar</span></a>
-                                        <a class="chip" href="comparar__planes-plan-demo-b.html" data-on="false">Plan B<span class="sr-only">: agregar</span></a>
-                                        <a class="chip" href="comparar__planes-plan-demo-c.html" data-on="false">Plan C<span class="sr-only">: agregar</span></a>
-                                        <a class="chip" href="comparar__planes-plan-demo-empresas.html" data-on="false">Plan Empresas<span class="sr-only">: agregar</span></a>
-                  </div>
-          </div>
+<span hidden data-track-view="compare_view" data-track-plans-count="2"></span>
 
-      <div class="empty"><h2 style="font-size:1.25rem">Todavía no elegiste planes</h2><p class="muted">Selecciona al menos dos planes en la lista de arriba para ver sus diferencias.</p><a class="btn btn-secondary btn-sm" href="planes.html">Ir al catálogo</a></div>
+<section class="cx-hero"><div class="wrap cl-wrap">
+  <p class="cf-eyebrow">Planes de medicina prepaga</p>
+  <h1>Comparar planes</h1>
+  <p class="cx-lead">Elegí dos planes y mirá, prestación por prestación, qué cubre cada uno. Los datos salen del documento oficial de cada plan.</p>
+
+  <form class="cx-pick" id="cx-pick" action="comparar.html" method="get">
+        <label class="cx-sel">
+      <span>Primer plan</span>
+      <select name="a" data-cx-sel="a">
+        <option value="vida" selected>Plan Vida</option><option value="vida-plus" >Plan Vida Plus</option><option value="dorado" >Plan Dorado</option><option value="dorado-plus" >Plan Dorado Plus</option>      </select>
+    </label>
+    <span class="cx-vs" aria-hidden="true">vs</span>        <label class="cx-sel">
+      <span>Segundo plan</span>
+      <select name="b" data-cx-sel="b">
+        <option value="vida" >Plan Vida</option><option value="vida-plus" selected>Plan Vida Plus</option><option value="dorado" >Plan Dorado</option><option value="dorado-plus" >Plan Dorado Plus</option>      </select>
+    </label>
+            <noscript><button class="btn btn-secondary" type="submit">Comparar</button></noscript>
+  </form>
+  <div class="cx-pairs" aria-label="Comparaciones rápidas">
+        <a class="cx-pair" href="comparar.html" data-pair="vida|vida-plus"  aria-current="true" >Vida y Vida Plus</a>
+        <a class="cx-pair" href="comparar.html" data-pair="dorado|dorado-plus" >Dorado y Dorado Plus</a>
+        <a class="cx-pair" href="comparar.html" data-pair="vida-plus|dorado" >Vida Plus y Dorado</a>
+      </div>
+</div></section>
+
+<section class="cx-body" id="cmp" data-a="vida" data-b="vida-plus"><div class="wrap cl-wrap">
+
+  <div class="cx-heads" role="presentation">
+    <div class="cx-heads-k"><label class="cx-dif"><input type="checkbox" id="cx-dif"> <span>Solo diferencias</span></label></div>
+        <div class="cx-head" data-plan="vida" style="--c: #5D9CBD" >
+      <p class="cx-head-line">Vida</p>
+      <p class="cx-head-name">Plan Vida</p>
+      <div class="cx-head-act">
+        <a href="cotizar__plan-vida.html" class="btn btn-primary btn-sm">Cotizar</a>
+        <a href="planes--vida.html" class="cx-head-link">Ver plan</a>
+      </div>
+    </div>
+        <div class="cx-head" data-plan="vida-plus" style="--c: #5D9CBD" >
+      <p class="cx-head-line">Vida</p>
+      <p class="cx-head-name">Plan Vida Plus</p>
+      <div class="cx-head-act">
+        <a href="cotizar__plan-vida-plus.html" class="btn btn-primary btn-sm">Cotizar</a>
+        <a href="planes--vida-plus.html" class="cx-head-link">Ver plan</a>
+      </div>
+    </div>
+        <div class="cx-head" data-plan="dorado" style="--c: #D9C296"  hidden >
+      <p class="cx-head-line">Dorado</p>
+      <p class="cx-head-name">Plan Dorado</p>
+      <div class="cx-head-act">
+        <a href="cotizar__plan-dorado.html" class="btn btn-primary btn-sm">Cotizar</a>
+        <a href="planes--dorado.html" class="cx-head-link">Ver plan</a>
+      </div>
+    </div>
+        <div class="cx-head" data-plan="dorado-plus" style="--c: #D9C296"  hidden >
+      <p class="cx-head-line">Dorado</p>
+      <p class="cx-head-name">Plan Dorado Plus</p>
+      <div class="cx-head-act">
+        <a href="cotizar__plan-dorado-plus.html" class="btn btn-primary btn-sm">Cotizar</a>
+        <a href="planes--dorado-plus.html" class="cx-head-link">Ver plan</a>
+      </div>
+    </div>
+      </div>
+
+  
+  <div class="cx-cuadro" data-only-pair="vida|vida-plus" >
+    <div class="cx-cuadro-head">
+      <h2>Qué suma Vida Plus frente a Vida</h2>
+      <p>Según el cuadro comparativo de coberturas de SIME.</p>
+    </div>
+    <ul class="cx-cuadro-list" role="list">
+            <li><span class="cx-cq-serv">Consultas de especialidades (grupo **)</span><span class="cx-cq-cambio">4 → 5 por mes</span><span class="cx-cq-dif">+1 consulta mensual</span></li>
+            <li><span class="cx-cq-serv">Consultas de especialidades (grupo ***)</span><span class="cx-cq-cambio">3 → 4 por año</span><span class="cx-cq-dif">+1 consulta anual</span></li>
+            <li><span class="cx-cq-serv">Urgencias en el Sanatorio Santa Bárbara</span><span class="cx-cq-cambio">Gs. 100.000 → 150.000 por evento</span><span class="cx-cq-dif">+50 % en monto</span></li>
+            <li><span class="cx-cq-serv">Urgencias en otros sanatorios</span><span class="cx-cq-cambio">5 → 7 por año · Gs. 50.000 → 100.000</span><span class="cx-cq-dif">+2 eventos y +100 % en monto</span></li>
+            <li><span class="cx-cq-serv">Enfermería y nebulizaciones</span><span class="cx-cq-cambio">8 → 10 nebulizaciones · Gs. 100.000 → 150.000</span><span class="cx-cq-dif">+2 servicios y +50 % en monto</span></li>
+            <li><span class="cx-cq-serv">Radiografías simples</span><span class="cx-cq-cambio">10 → 12 por año · 2 → 3 posiciones</span><span class="cx-cq-dif">+2 estudios y mayor alcance</span></li>
+            <li><span class="cx-cq-serv">Primeros auxilios y procedimientos menores</span><span class="cx-cq-cambio">5 → 7 por año · Gs. 100.000 → 150.000</span><span class="cx-cq-dif">+2 eventos y +50 % en monto</span></li>
+            <li><span class="cx-cq-serv">Fisioterapia ambulatoria</span><span class="cx-cq-cambio">10 → 12 sesiones por año</span><span class="cx-cq-dif">+2 sesiones</span></li>
+            <li><span class="cx-cq-serv">Laboratorio complementario o especializado</span><span class="cx-cq-cambio">Máximo 60 → 90 por año · 2 → 3 usos por determinación</span><span class="cx-cq-dif">+50 % de capacidad anual</span></li>
+            <li><span class="cx-cq-serv">Estudios de diagnóstico especializados</span><span class="cx-cq-cambio">Suma resonancia, densitometría y ortopantomografía</span><span class="cx-cq-dif">Mayor alcance</span></li>
+            <li><span class="cx-cq-serv">Ecografías simples</span><span class="cx-cq-cambio">10 → 12 por año</span><span class="cx-cq-dif">+2 estudios</span></li>
+            <li><span class="cx-cq-serv">Internación clínica</span><span class="cx-cq-cambio">15 → 20 días por año · carencia 180 → 150 días · Gs. 1.000.000 → 1.500.000</span><span class="cx-cq-dif">+5 días, 30 días menos de carencia y +50 % en monto</span></li>
+            <li><span class="cx-cq-serv">Internación quirúrgica</span><span class="cx-cq-cambio">10 → 15 días por año · Gs. 1.000.000 → 1.500.000</span><span class="cx-cq-dif">+5 días y +50 % en monto</span></li>
+            <li><span class="cx-cq-serv">Cirugías cubiertas</span><span class="cx-cq-cambio">2 por año → 3 por contrato, del conjunto</span><span class="cx-cq-dif">+1 cirugía</span></li>
+            <li><span class="cx-cq-serv">Maternidad, parto normal o cesárea</span><span class="cx-cq-cambio">Gs. 1.000.000 → 1.500.000 por evento</span><span class="cx-cq-dif">+50 % en monto</span></li>
+            <li><span class="cx-cq-serv">Terapia intensiva</span><span class="cx-cq-cambio">5 → 7 días por año · Gs. 1.000.000 → 1.500.000</span><span class="cx-cq-dif">+2 días y +50 % en monto</span></li>
+          </ul>
+    <p class="cx-cuadro-same"><strong>Iguales en los dos planes:</strong> Clínica médica ilimitada · Consultas del grupo (*): 3 por mes · Ambulancia: 3 por año, hasta 30 km · Laboratorio de rutina: 60 determinaciones por año.</p>
   </div>
+
+    <section class="cx-cat" data-cat="consultas" aria-labelledby="cx-consultas">
+    <h2 id="cx-consultas" class="cx-cat-t"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 4v5a4 4 0 008 0V4"/><path d="M11 13v2.5a4.5 4.5 0 009 0V13"/><circle cx="20" cy="11" r="2"/><path d="M5.5 4H8.5M13.5 4h3"/></svg>
+ Consultas médicas</h2>
+    <table class="cx-table">
+      <caption class="sr-only">Consultas médicas: comparación de los planes elegidos</caption>
+      <thead class="sr-only"><tr><th scope="col">Prestación</th><th scope="col" data-plan="vida" >Plan Vida</th><th scope="col" data-plan="vida-plus" >Plan Vida Plus</th><th scope="col" data-plan="dorado"  hidden >Plan Dorado</th><th scope="col" data-plan="dorado-plus"  hidden >Plan Dorado Plus</th></tr></thead>
+      <tbody>
+                      <tr data-has="vida vida-plus" >
+          <th scope="row">Clínica médica</th>
+                                  <td data-plan="vida"  data-f="77ca4d781b6b793a8d03e93aa7d52781"  >
+                              <p class="cx-v">Ilimitada</p>
+                <p class="cx-m"> Carencia: inmediata</p>                                                                          </td>
+                                  <td data-plan="vida-plus"  data-f="77ca4d781b6b793a8d03e93aa7d52781"  >
+                              <p class="cx-v">Ilimitada</p>
+                <p class="cx-m"> Carencia: inmediata</p>                                                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus" >
+          <th scope="row">Ginecología y Obstetricia, Pediatría clínica</th>
+                                  <td data-plan="vida"  data-f="098572abc7401befc49d68ab338fbbcc"  >
+                              <p class="cx-v">Hasta 3 consultas</p>
+                <p class="cx-m">Por mes, por beneficiario ·  Carencia: inmediata</p>                                                                          </td>
+                                  <td data-plan="vida-plus"  data-f="098572abc7401befc49d68ab338fbbcc"  >
+                              <p class="cx-v">Hasta 3 consultas</p>
+                <p class="cx-m">Por mes, por beneficiario ·  Carencia: inmediata</p>                                                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus" >
+          <th scope="row">Alergia e Inmunología, Cirugía general, Cirugía pediátrica, Diabetología, Gastroenterología, Geriatría, Hematología, Mastología, Medicina familiar, Neumología, Nutrición, Oftalmología, Otorrinolaringología, Traumatología y Ortopedia, Urología</th>
+                                  <td data-plan="vida"  data-f="0fdd01bda960550b1c67a03207f4955a"  >
+                              <p class="cx-v">Hasta 4 consultas del conjunto</p>
+                <p class="cx-m">Por mes, por beneficiario ·  Carencia: inmediata</p>                                                                          </td>
+                                  <td data-plan="vida-plus"  data-f="a35d2c4951331b71df279022df01033c"  >
+                              <p class="cx-v">Hasta 5 consultas del conjunto</p>
+                <p class="cx-m">Por mes, por beneficiario ·  Carencia: inmediata</p>                                                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus" >
+          <th scope="row">Cardiología clínica y pediátrica, Coloproctología, Dermatología, Endocrinología, Flebología, Fonoaudiología, Infectología, Nefrología, Neurocirugía, Neurología y Neurología pediátrica, Oncología, Psicología, Reumatología</th>
+                                  <td data-plan="vida"  data-f="4c093781b21c5a5700bd5b52d2191025"  >
+                              <p class="cx-v">Hasta 3 consultas</p>
+                <p class="cx-m">Por año de contrato, por beneficiario ·  Carencia: inmediata</p>                                                                          </td>
+                                  <td data-plan="vida-plus"  data-f="306de14698be334606cd58f82d1985b8"  >
+                              <p class="cx-v">Hasta 4 consultas</p>
+                <p class="cx-m">Por año de contrato, por beneficiario ·  Carencia: inmediata</p>                                                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="dorado"  hidden >
+          <th scope="row">Clínica médica, Cirugía general, Geriatría, Ginecología, Neumología, Otorrinolaringología, Reumatología, Traumatología, Urología</th>
+                                  <td data-plan="vida"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="vida-plus"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado"  data-f="6519be7a31fe87453a8597c8e1b0a5c7"   hidden >
+                              <p class="cx-v">Ilimitadas</p>
+                <p class="cx-m"> Carencia: inmediata</p>                                <p class="cx-n">Con ticket moderador o la metodología que indique SIME.</p>                                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="dorado"  hidden >
+          <th scope="row">Gastroenterología</th>
+                                  <td data-plan="vida"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="vida-plus"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado"  data-f="795cbb7b8a3a4e634d97eb61ae8e2ba6"   hidden >
+                              <p class="cx-v">A confirmar con SIME</p>
+                <p class="cx-m"> Carencia: inmediata</p>                                                                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="dorado"  hidden >
+          <th scope="row">Cardiología, Neurología, Oftalmología</th>
+                                  <td data-plan="vida"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="vida-plus"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado"  data-f="51ccfec239c95273bdb91f106fc12b3a"   hidden >
+                              <p class="cx-v">Hasta 5 consultas</p>
+                <p class="cx-m">Por año, por contrato ·  Carencia: inmediata</p>                                <p class="cx-n">Previa visación.</p>                                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="dorado-plus"  hidden >
+          <th scope="row">Clínica médica, Cardiología, Cirugía general, Gastroenterología, Geriatría, Ginecología, Neumología, Otorrinolaringología, Reumatología, Traumatología, Urología</th>
+                                  <td data-plan="vida"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="vida-plus"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"  data-f="6519be7a31fe87453a8597c8e1b0a5c7"   hidden >
+                              <p class="cx-v">Ilimitadas</p>
+                <p class="cx-m"> Carencia: inmediata</p>                                <p class="cx-n">Con ticket moderador o la metodología que indique SIME.</p>                                          </td>
+                  </tr>
+                      <tr data-has="dorado-plus"  hidden >
+          <th scope="row">Dermatología, Endocrinología, Nefrología, Neurología, Oftalmología</th>
+                                  <td data-plan="vida"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="vida-plus"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"  data-f="aa20f739227b242d69a4ea4d2bee2ca6"   hidden >
+                              <p class="cx-v">Hasta 10 consultas</p>
+                <p class="cx-m">Por año, por contrato ·  Carencia: inmediata</p>                                <p class="cx-n">Previa visación.</p>                                          </td>
+                  </tr>
+            </tbody>
+    </table>
+    <div class="cx-solo" hidden>
+      <p class="cx-solo-t">Cada plan lo detalla de otra forma</p>
+      <div class="cx-solo-cols"></div>
+    </div>
+  </section>
+    <section class="cx-cat" data-cat="urgencias" aria-labelledby="cx-urgencias">
+    <h2 id="cx-urgencias" class="cx-cat-t"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="6.5" width="17" height="12" rx="2.5"/><path d="M9 6.5V5a1.5 1.5 0 011.5-1.5h3A1.5 1.5 0 0115 5v1.5M12 10v5M9.5 12.5h5"/></svg>
+ Urgencias y emergencias</h2>
+    <table class="cx-table">
+      <caption class="sr-only">Urgencias y emergencias: comparación de los planes elegidos</caption>
+      <thead class="sr-only"><tr><th scope="col">Prestación</th><th scope="col" data-plan="vida" >Plan Vida</th><th scope="col" data-plan="vida-plus" >Plan Vida Plus</th><th scope="col" data-plan="dorado"  hidden >Plan Dorado</th><th scope="col" data-plan="dorado-plus"  hidden >Plan Dorado Plus</th></tr></thead>
+      <tbody>
+                      <tr data-has="vida vida-plus" >
+          <th scope="row">Urgencias en el Sanatorio Santa Bárbara</th>
+                                  <td data-plan="vida"  data-f="6390ad088b9a203917c12d40b3ef3564"  >
+                              <p class="cx-v">Ilimitadas</p>
+                <p class="cx-m"> Carencia: inmediata</p>                                <p class="cx-n">Sala de urgencias u observación hasta 3 horas. Medicamentos y descartables hasta Gs. 100.000 por evento.</p>                                          </td>
+                                  <td data-plan="vida-plus"  data-f="81e00ce7115dbeae6f8bf7633cd7d116"  >
+                              <p class="cx-v">Ilimitadas</p>
+                <p class="cx-m"> Carencia: inmediata</p>                                <p class="cx-n">Sala de urgencias u observación hasta 4 horas. Medicamentos y descartables hasta Gs. 150.000 por evento.</p>                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus" >
+          <th scope="row">Urgencias en otros sanatorios habilitados</th>
+                                  <td data-plan="vida"  data-f="00c48f5d965569dca1bcb8063c9c286b"  >
+                              <p class="cx-v">Hasta 5</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: inmediata</p>                                <p class="cx-n">Observación hasta 1 hora. Medicamentos y descartables hasta Gs. 50.000 por evento.</p>                                          </td>
+                                  <td data-plan="vida-plus"  data-f="4a286677f0facbd94d8d85f00c75a5fa"  >
+                              <p class="cx-v">Hasta 7</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: inmediata</p>                                <p class="cx-n">Observación hasta 2 horas. Medicamentos y descartables hasta Gs. 100.000 por evento.</p>                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus" >
+          <th scope="row">Primeros auxilios y procedimientos menores, Sanatorio Santa Bárbara</th>
+                                  <td data-plan="vida"  data-f="8b788de9edef0f458db0536c004ea72a"  >
+                              <p class="cx-v">Hasta 5 del conjunto</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 60 días</p>                <p class="cx-i">sondas, lavado de oído, curaciones, yeso y férula, suturas simples, taponamiento nasal, extracción de cuerpo extraño, lavado gástrico, enema, nevus, quiste sebáceo, reducción incruenta de fractura</p>                <p class="cx-n">Observación hasta 3 horas. Medicamentos y descartables hasta Gs. 100.000 por evento.</p>                                          </td>
+                                  <td data-plan="vida-plus"  data-f="424434a15c76fc3922e4dbb225630e46"  >
+                              <p class="cx-v">Hasta 7 del conjunto</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 60 días</p>                <p class="cx-i">sondas, lavado de oído, curaciones, yeso y férula, suturas simples, taponamiento nasal, extracción de cuerpo extraño, lavado gástrico, enema, nevus, quiste sebáceo, reducción incruenta de fractura, uña encarnada, lipoma,...</p>                <p class="cx-n">Observación hasta 4 horas. Medicamentos y descartables hasta Gs. 150.000 por evento.</p>                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus" >
+          <th scope="row">Primeros auxilios y procedimientos menores, otros sanatorios</th>
+                                  <td data-plan="vida"  data-f="8c96c62b781b087238752188e3f1856d"  >
+                              <p class="cx-v">Hasta 2 eventos</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 60 días</p>                                <p class="cx-n">Observación hasta 1 hora. Medicamentos y descartables hasta Gs. 50.000 por evento.</p>                                          </td>
+                                  <td data-plan="vida-plus"  data-f="8463ab64b274c8496d8157cc0783820d"  >
+                              <p class="cx-v">Hasta 3 eventos</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 60 días</p>                                <p class="cx-n">Observación hasta 2 horas. Medicamentos y descartables: monto a confirmar.</p>                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="dorado dorado-plus"  hidden >
+          <th scope="row">Servicio de urgencias</th>
+                                  <td data-plan="vida"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="vida-plus"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado"  data-f="86bb215a287cce53d7c78f052818b456"   hidden >
+                              <p class="cx-v">Sin límite</p>
+                <p class="cx-m"> Carencia: inmediata</p>                <p class="cx-i">Toma de presión y hemoglucotest, aplicación de medicamentos, sondas vesical y nasogástrica, curaciones, enema, nebulización con oxígeno sin medicamentos, taponamiento nasal, extracción de cuerpo extraño y lavado de oído,...</p>                <p class="cx-n">Uso de sala o recuperación hasta 6 horas.</p>                                          </td>
+                                  <td data-plan="dorado-plus"  data-f="86bb215a287cce53d7c78f052818b456"   hidden >
+                              <p class="cx-v">Sin límite</p>
+                <p class="cx-m"> Carencia: inmediata</p>                <p class="cx-i">Toma de presión y hemoglucotest, aplicación de medicamentos, sondas vesical y nasogástrica, curaciones, enema, nebulización con oxígeno sin medicamentos, taponamiento nasal, extracción de cuerpo extraño y lavado de oído</p>                <p class="cx-n">Uso de sala o recuperación hasta 6 horas.</p>                                          </td>
+                  </tr>
+            </tbody>
+    </table>
+    <div class="cx-solo" hidden>
+      <p class="cx-solo-t">Cada plan lo detalla de otra forma</p>
+      <div class="cx-solo-cols"></div>
+    </div>
+  </section>
+    <section class="cx-cat" data-cat="estudios" aria-labelledby="cx-estudios">
+    <h2 id="cx-estudios" class="cx-cat-t"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6.5L5.2 18a2 2 0 001.8 3h10a2 2 0 001.8-3L14 9.5V3"/><path d="M7.5 15h9"/></svg>
+ Estudios y análisis</h2>
+    <table class="cx-table">
+      <caption class="sr-only">Estudios y análisis: comparación de los planes elegidos</caption>
+      <thead class="sr-only"><tr><th scope="col">Prestación</th><th scope="col" data-plan="vida" >Plan Vida</th><th scope="col" data-plan="vida-plus" >Plan Vida Plus</th><th scope="col" data-plan="dorado"  hidden >Plan Dorado</th><th scope="col" data-plan="dorado-plus"  hidden >Plan Dorado Plus</th></tr></thead>
+      <tbody>
+                      <tr data-has="vida vida-plus" >
+          <th scope="row">Laboratorio de rutina</th>
+                                  <td data-plan="vida"  data-f="3b09feda8fee9bae16610ce7b4ef2d8f"  >
+                              <p class="cx-v">Hasta 3 por determinación, máximo 60 determinaciones</p>
+                <p class="cx-m">Por año, por beneficiario ·  Carencia: inmediata</p>                                                                          </td>
+                                  <td data-plan="vida-plus"  data-f="3b09feda8fee9bae16610ce7b4ef2d8f"  >
+                              <p class="cx-v">Hasta 3 por determinación, máximo 60 determinaciones</p>
+                <p class="cx-m">Por año, por beneficiario ·  Carencia: inmediata</p>                                                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus dorado dorado-plus" >
+          <th scope="row">Radiografías simples</th>
+                                  <td data-plan="vida"  data-f="b7fa8a5f205f820f8abb71a44b032938"  >
+                              <p class="cx-v">Hasta 10, hasta 2 posiciones por evento</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: inmediata</p>                                                                          </td>
+                                  <td data-plan="vida-plus"  data-f="e60369a0e1a622f2a3bb7b6653996170"  >
+                              <p class="cx-v">Hasta 12, hasta 3 posiciones por evento</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: inmediata</p>                                                                          </td>
+                                  <td data-plan="dorado"  data-f="1ba7ad576c04c4f6e88db0f6ad9f6735"   hidden >
+                              <p class="cx-v">Hasta 30, hasta 3 posiciones</p>
+                <p class="cx-m">Por año ·  Carencia: inmediata</p>                                <p class="cx-n">Contrastes, pruebas alérgicas, equipos y sala a cargo del asociado.</p>                                          </td>
+                                  <td data-plan="dorado-plus"  data-f="1ba7ad576c04c4f6e88db0f6ad9f6735"   hidden >
+                              <p class="cx-v">Hasta 30, hasta 3 posiciones</p>
+                <p class="cx-m">Por año ·  Carencia: inmediata</p>                <p class="cx-i">suma árbol urinario, mastoides, maxilares, órbita</p>                <p class="cx-n">Contrastes, pruebas alérgicas, equipos y sala a cargo del asociado.</p>                                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus" >
+          <th scope="row">Laboratorio complementario o especializado</th>
+                                  <td data-plan="vida"  data-f="7d29036997d986c6ccc1a9a6757894ae"  >
+                              <p class="cx-v">Hasta 2 por determinación, máximo 60 determinaciones</p>
+                <p class="cx-m">Por año, por beneficiario ·  Carencia: 90 días</p>                                                                          </td>
+                                  <td data-plan="vida-plus"  data-f="61e4c1b5d3d17b7fc74a62b2bca4ae41"  >
+                              <p class="cx-v">Hasta 3 por determinación, máximo 90 determinaciones</p>
+                <p class="cx-m">Por año, por beneficiario ·  Carencia: 90 días</p>                                                <p class="cx-src">Cifra del cuadro comparativo de SIME (el contrato la escribe de forma ambigua).</p>                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus" >
+          <th scope="row">Ecografías simples</th>
+                                  <td data-plan="vida"  data-f="583aa972365d6cd61498fd98d1c384d4"  >
+                              <p class="cx-v">Hasta 10</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: Según el estudio (Anexo 1, ítem 5)</p>                                                                          </td>
+                                  <td data-plan="vida-plus"  data-f="d37bcbc04025813ba6f08fb1519db022"  >
+                              <p class="cx-v">Hasta 12</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: Según el estudio</p>                                                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus" >
+          <th scope="row">Electrocardiograma</th>
+                                  <td data-plan="vida"  data-f="c6cb28cb4574fc185465ab72338f09b4"  >
+                              <p class="cx-v">3</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 60 días</p>                                                                          </td>
+                                  <td data-plan="vida-plus"  data-f="c6cb28cb4574fc185465ab72338f09b4"  >
+                              <p class="cx-v">3</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 60 días</p>                                                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus" >
+          <th scope="row">Anatomía patológica, audiometría, ecocardiograma con Doppler, impedanciometría, PAP y colposcopía, timpanometría</th>
+                                  <td data-plan="vida"  data-f="9620343c75206f825d4b5784dfc68dc6"  >
+                              <p class="cx-v">2 de cada uno</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 60 días</p>                                                                          </td>
+                                  <td data-plan="vida-plus"  data-f="9620343c75206f825d4b5784dfc68dc6"  >
+                              <p class="cx-v">2 de cada uno</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 60 días</p>                                                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus" >
+          <th scope="row">Mamografía bilateral</th>
+                                  <td data-plan="vida"  data-f="bddaa2b1368881e5dcf44aa342b5ade7"  >
+                              <p class="cx-v">1</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 60 días</p>                                                                          </td>
+                                  <td data-plan="vida-plus"  data-f="bddaa2b1368881e5dcf44aa342b5ade7"  >
+                              <p class="cx-v">1</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 60 días</p>                                                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus" >
+          <th scope="row">Espirometría</th>
+                                  <td data-plan="vida"  data-f="bc0ee6b04f17665b32560d89d944ef20"  >
+                              <p class="cx-v">1</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 90 días</p>                                                                          </td>
+                                  <td data-plan="vida-plus"  data-f="bc0ee6b04f17665b32560d89d944ef20"  >
+                              <p class="cx-v">1</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 90 días</p>                                                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus" >
+          <th scope="row">Holter y M.A.P.A.</th>
+                                  <td data-plan="vida"  data-f="bc0ee6b04f17665b32560d89d944ef20"  >
+                              <p class="cx-v">1</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 90 días</p>                                                                          </td>
+                                  <td data-plan="vida-plus"  data-f="0b51cc8bdad992bd0d74fa05faab594d"  >
+                              <p class="cx-v">2</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 90 días</p>                                                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus" >
+          <th scope="row">Electroencefalograma, ergometría</th>
+                                  <td data-plan="vida"  data-f="b32c2bce51c6ebcc820e3fd64c36aa31"  >
+                              <p class="cx-v">2 de cada uno</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 120 días</p>                                                                          </td>
+                                  <td data-plan="vida-plus"  data-f="b32c2bce51c6ebcc820e3fd64c36aa31"  >
+                              <p class="cx-v">2 de cada uno</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 120 días</p>                                                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus" >
+          <th scope="row">Tomografía</th>
+                                  <td data-plan="vida"  data-f="3dbd73fa395e388b1df8cd96e19561d1"  >
+                              <p class="cx-v">1</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 120 días</p>                                                                          </td>
+                                  <td data-plan="vida-plus"  data-f="2b716e019aff9e10cbe3d475aede5143"  >
+                              <p class="cx-v">2</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 180 días</p>                                                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus" >
+          <th scope="row">Endoscopía digestiva alta y baja</th>
+                                  <td data-plan="vida"  data-f="d43373efa90c8c1669b151259fe944b8"  >
+                              <p class="cx-v">1</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 180 días</p>                                <p class="cx-n">Incluye honorarios, uso de torre en el Sanatorio Santa Bárbara, anestesista, y medicamentos y descartables hasta Gs. 200.000.</p>                                          </td>
+                                  <td data-plan="vida-plus"  data-f="da8fe5bd9bcf024cd142753455c8a9f1"  >
+                              <p class="cx-v">1</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 180 días</p>                                <p class="cx-n">Medicamentos y descartables hasta Gs. 200.000.</p>                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus" >
+          <th scope="row">Ecografías prenatales</th>
+                                  <td data-plan="vida"  data-f="3581f18c41cdbdb81b088f04ed6ba28c"  >
+                              <p class="cx-v">Según el Anexo 1, ítem 6</p>
+                <p class="cx-m">Por embarazo ·  Carencia: 90 días</p>                <p class="cx-i">titular o cónyuge del titular</p>                                                          </td>
+                                  <td data-plan="vida-plus"  data-f="482c7f8199b63a1bdc6eff9c7725a9d5"  >
+                              <p class="cx-v">Según el Anexo 1</p>
+                <p class="cx-m">Por embarazo ·  Carencia: 90 días</p>                <p class="cx-i">titular o cónyuge del titular</p>                                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="vida-plus" >
+          <th scope="row">Densitometría ósea, ortopantomografía digital</th>
+                                  <td data-plan="vida"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="vida-plus"  data-f="53441aec70cc8429acc80e0f96d6041f"  >
+                              <p class="cx-v">1 de cada uno</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 180 días</p>                                                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="vida-plus" >
+          <th scope="row">Resonancia magnética</th>
+                                  <td data-plan="vida"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="vida-plus"  data-f="c863504156b9ce2b92f4642c1e0854d0"  >
+                              <p class="cx-v">1</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 210 días</p>                                                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="dorado dorado-plus"  hidden >
+          <th scope="row">Laboratorio</th>
+                                  <td data-plan="vida"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="vida-plus"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado"  data-f="bd292e8da3e90eee0f6b9ea6eb04e15e"   hidden >
+                              <p class="cx-v">Ilimitado</p>
+                <p class="cx-m"> Carencia: inmediata</p>                <p class="cx-i">hemograma, glucosa, perfiles hepático, lipídico y tiroideo, cultivos, troponina y demás del anexo</p>                                                          </td>
+                                  <td data-plan="dorado-plus"  data-f="2c351b1cd8c6a711a2bf139c1d705632"   hidden >
+                              <p class="cx-v">Ilimitado</p>
+                <p class="cx-m"> Carencia: inmediata</p>                <p class="cx-i">suma Benedict, coloraciones, fósforo, gamma GT y demás del anexo</p>                <p class="cx-n">En el Sanatorio Santa Bárbara las 24 horas, los 365 días.</p>                                          </td>
+                  </tr>
+                      <tr data-has="dorado dorado-plus"  hidden >
+          <th scope="row">Ecografías</th>
+                                  <td data-plan="vida"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="vida-plus"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado"  data-f="c30a05b885ed8f4b88808d5b04973679"   hidden >
+                              <p class="cx-v">Hasta 3</p>
+                <p class="cx-m">Por año ·  Carencia: 60 días</p>                <p class="cx-i">abdominal, ginecológica, mamas, partes blandas, próstata, testicular, tiroides, transvaginal</p>                                                          </td>
+                                  <td data-plan="dorado-plus"  data-f="17f769a983ed8185848cda214ba251d2"   hidden >
+                              <p class="cx-v">Hasta 5</p>
+                <p class="cx-m">Por año ·  Carencia: 30 días</p>                <p class="cx-i">abdominal, ginecológica, mamas, partes blandas, próstata, testicular, tiroides, transvaginal</p>                                                          </td>
+                  </tr>
+                      <tr data-has="dorado dorado-plus"  hidden >
+          <th scope="row">Estudios especializados</th>
+                                  <td data-plan="vida"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="vida-plus"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado"  data-f="e97f95873dfbecdd4ee9a72375f4fff2"   hidden >
+                              <p class="cx-v">Hasta 6</p>
+                <p class="cx-m">Por año, por beneficiario ·  Carencia: 180 días</p>                <p class="cx-i">audiometría, ECG, impedanciometría, logoaudiometría, PAP y colposcopía, timpanometría, biopsias simples, colon contrastado, Holter, EEG, ecocardiograma Doppler, endoscopía nasal, ergometría, radiografías contrastadas, ma...</p>                <p class="cx-n">Cubre honorarios y uso de sala. Requiere diagnóstico presuntivo del médico tratante.</p>                                          </td>
+                                  <td data-plan="dorado-plus"  data-f="2e99db2057517c6881e423c44e9a2cf5"   hidden >
+                              <p class="cx-v">Hasta 10</p>
+                <p class="cx-m">Por año, por beneficiario ·  Carencia: 90 días</p>                <p class="cx-i">los del Plan Dorado, más colangiografía, espirometría, pielografía, histerosalpingografía y tomografía de pequeñas partes</p>                <p class="cx-n">Cubre honorarios y uso de sala. Requiere diagnóstico presuntivo del médico tratante.</p>                                          </td>
+                  </tr>
+                      <tr data-has="dorado dorado-plus"  hidden >
+          <th scope="row">Estudios complejos</th>
+                                  <td data-plan="vida"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="vida-plus"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado"  data-f="9e259fdb585ec86b0f1763b93a5aa761"   hidden >
+                              <p class="cx-v">Hasta 4</p>
+                <p class="cx-m">Por año ·  Carencia: 180 días</p>                <p class="cx-i">colonoscopía, endoscopía digestiva alta, resonancia magnética (cráneo, columna, rodilla, pelvis, abdomen), cistoscopía, densitometría, Doppler periférico (ginecológico, renal, testicular, tiroides)</p>                <p class="cx-n">Medicamentos, descartables, contrastes, equipos y anestesista a cargo del beneficiario.</p>                                          </td>
+                                  <td data-plan="dorado-plus"  data-f="db17eb0662f26ec66abc7c211b838e79"   hidden >
+                              <p class="cx-v">Hasta 6</p>
+                <p class="cx-m">Por año ·  Carencia: 90 días</p>                <p class="cx-i">colonoscopía, endoscopía alta, resonancia magnética, cistoscopía, densitometría, Doppler periférico (suma mama, abdominal, partes blandas)</p>                <p class="cx-n">Medicamentos, descartables, contrastes, equipos y anestesista a cargo del beneficiario.</p>                                          </td>
+                  </tr>
+            </tbody>
+    </table>
+    <div class="cx-solo" hidden>
+      <p class="cx-solo-t">Cada plan lo detalla de otra forma</p>
+      <div class="cx-solo-cols"></div>
+    </div>
+  </section>
+    <section class="cx-cat" data-cat="internacion" aria-labelledby="cx-internacion">
+    <h2 id="cx-internacion" class="cx-cat-t"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 18V7M3 14h18v4M21 14v-2.5A2.5 2.5 0 0018.5 9H11v5"/><circle cx="7" cy="11" r="2"/></svg>
+ Internaciones</h2>
+    <table class="cx-table">
+      <caption class="sr-only">Internaciones: comparación de los planes elegidos</caption>
+      <thead class="sr-only"><tr><th scope="col">Prestación</th><th scope="col" data-plan="vida" >Plan Vida</th><th scope="col" data-plan="vida-plus" >Plan Vida Plus</th><th scope="col" data-plan="dorado"  hidden >Plan Dorado</th><th scope="col" data-plan="dorado-plus"  hidden >Plan Dorado Plus</th></tr></thead>
+      <tbody>
+                      <tr data-has="vida vida-plus dorado dorado-plus" >
+          <th scope="row">Internación clínica</th>
+                                  <td data-plan="vida"  data-f="e4aee81b3cf92e03876c04bdd215cfe2"  >
+                              <p class="cx-v">15 días por año (hasta 5 por evento)</p>
+                <p class="cx-m">Por grupo familiar ·  Carencia: 180 días (eventos agudos)</p>                                <p class="cx-n">Honorarios del médico tratante (1 visita por día) y 1 interconsulta por evento. Medicamentos, descartables, gases y oxígeno hasta Gs. 1.000.000 por beneficiario por evento. No relacionada con patologí...</p>                                          </td>
+                                  <td data-plan="vida-plus"  data-f="cd13c41f0747b4e729cb2525d70ad731"  >
+                              <p class="cx-v">20 días por año (hasta 5 por evento)</p>
+                <p class="cx-m">Por grupo familiar ·  Carencia: 150 días (eventos agudos)</p>                                <p class="cx-n">Honorarios del médico tratante (1 visita por día) y 1 interconsulta por evento. Medicamentos, descartables, gases y oxígeno hasta Gs. 1.500.000 por beneficiario por evento. No relacionada con patologí...</p>                                          </td>
+                                  <td data-plan="dorado"  data-f="edcda0059d363cc0100ad93a136c0b38"   hidden >
+                              <p class="cx-v">10 días</p>
+                <p class="cx-m">Por año ·  Carencia: 120 días</p>                                <p class="cx-n">Pensión, médico clínico, 1 interconsulta por evento y estudios según el anexo.</p>                                          </td>
+                                  <td data-plan="dorado-plus"  data-f="e65ea61f4c199ff6f523d038ddfb5c47"   hidden >
+                              <p class="cx-v">20 días</p>
+                <p class="cx-m">Por año ·  Carencia: 60 días</p>                                <p class="cx-n">Pensión, médico clínico, 2 interconsultas por evento y transfusionista hasta 2 por evento.</p>                                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus dorado dorado-plus" >
+          <th scope="row">Internación quirúrgica</th>
+                                  <td data-plan="vida"  data-f="3eaede30784b35e30f0dc18e0e476ed9"  >
+                              <p class="cx-v">10 días por año (hasta 5 por evento)</p>
+                <p class="cx-m">Por grupo familiar ·  Carencia: 180 días agudas · 300 días programadas</p>                                <p class="cx-n">Honorarios de cirujano, ayudante, anestesista, transfusionista e instrumentador. Medicamentos, descartables, gases y oxígeno hasta Gs. 1.000.000 por beneficiario por evento.</p>                                          </td>
+                                  <td data-plan="vida-plus"  data-f="ba4d5db69770a583a0badab00c57086e"  >
+                              <p class="cx-v">15 días por año (hasta 5 por evento)</p>
+                <p class="cx-m">Por grupo familiar ·  Carencia: 180 días agudas · 300 días programadas</p>                                <p class="cx-n">Honorarios de cirujano, ayudante, anestesista, transfusionista e instrumentador. Medicamentos, descartables, gases y oxígeno hasta Gs. 1.500.000 por beneficiario por evento.</p>                                          </td>
+                                  <td data-plan="dorado"  data-f="ecf5d4ccb1c96a51e92af2306f47d6bc"   hidden >
+                              <p class="cx-v">10 días</p>
+                <p class="cx-m">Por año ·  Carencia: 90 días urgencias · 240 días programadas</p>                                <p class="cx-n">Pensión, derecho operatorio, cirujano, ayudante, instrumentador, anestesista y 1 interconsulta por evento.</p>                                          </td>
+                                  <td data-plan="dorado-plus"  data-f="d001610a4490783814791b5d015e59b2"   hidden >
+                              <p class="cx-v">20 días</p>
+                <p class="cx-m">Por año ·  Carencia: 30 días urgencias · 120 días programadas</p>                                <p class="cx-n">Pensión, derecho operatorio, cirujano, ayudante, instrumentador, anestesista, transfusionista hasta 2 y 2 interconsultas por evento.</p>                                          </td>
+                  </tr>
+            </tbody>
+    </table>
+    <div class="cx-solo" hidden>
+      <p class="cx-solo-t">Cada plan lo detalla de otra forma</p>
+      <div class="cx-solo-cols"></div>
+    </div>
+  </section>
+    <section class="cx-cat" data-cat="cirugias" aria-labelledby="cx-cirugias">
+    <h2 id="cx-cirugias" class="cx-cat-t"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 3.5l6 6-9 9H5.5v-6z"/><path d="M12 6l6 6M5.5 18.5l-2 2"/></svg>
+ Cirugías</h2>
+    <table class="cx-table">
+      <caption class="sr-only">Cirugías: comparación de los planes elegidos</caption>
+      <thead class="sr-only"><tr><th scope="col">Prestación</th><th scope="col" data-plan="vida" >Plan Vida</th><th scope="col" data-plan="vida-plus" >Plan Vida Plus</th><th scope="col" data-plan="dorado"  hidden >Plan Dorado</th><th scope="col" data-plan="dorado-plus"  hidden >Plan Dorado Plus</th></tr></thead>
+      <tbody>
+                      <tr data-has="vida vida-plus dorado dorado-plus" >
+          <th scope="row">Cirugía general</th>
+                                  <td data-plan="vida"  data-f="8bed842a5a3092b3c18728ff1ff6eb18"  >
+                              <p class="cx-v">Apendicectomía (2 días), colecistectomía (3 días), peritonitis de origen apendicular (5 días)</p>
+                <p class="cx-m"> Carencia: 180 / 300 días</p>                <p class="cx-i">adultos y pediátrica</p>                                                          </td>
+                                  <td data-plan="vida-plus"  data-f="72693a42fd8f7ccba23a95c7083a3a94"  >
+                              <p class="cx-v">Apendicectomía (2 días), colecistectomía (3 días), peritonitis de origen apendicular (5 días). Apendicectomía y colecistectomía por videolaparoscopía: 1 por año por grupo familiar.</p>
+                <p class="cx-m"> Carencia: 180 / 300 días</p>                <p class="cx-i">adultos y pediátrica</p>                                                          </td>
+                                  <td data-plan="dorado"  data-f="ae28c5f608863b66e7efaf8a3fa4e47d"   hidden >
+                              <p class="cx-v">Apendicectomía convencional, colecistectomía, hernias (epigástrica, inguinal convencional, umbilical), hemorroidectomía, laparotomía exploradora, colostomía, peritonitis, quiste pilonidal, drenajes, biopsias y suturas superficiales, y otros del listado</p>
+                <p class="cx-m"> Carencia: Según internación quirúrgica</p>                                <p class="cx-n">La diferencia por videolaparoscopía, a cargo del paciente.</p>                                          </td>
+                                  <td data-plan="dorado-plus"  data-f="dee06bdb107bf2f9911902c3a926bf54"   hidden >
+                              <p class="cx-v">Apendicectomía y colecistectomía por videolaparoscopía, colectomía, ileostomía, hernias, hemorroidectomía, laparotomía, peritonitis, quiste pilonidal, drenajes, biopsias y suturas superficiales, y otros del listado</p>
+                <p class="cx-m"> Carencia: Según internación quirúrgica</p>                                <p class="cx-n">El listado indica «diferencia por videolaparoscopía a cargo del paciente».</p>                                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus" >
+          <th scope="row">Gastroenterología</th>
+                                  <td data-plan="vida"  data-f="54cb8985b49d1f3e7b33a67ee8fa77e0"  >
+                              <p class="cx-v">Polipectomía (1 día), biopsia (hasta 12 horas)</p>
+                <p class="cx-m"> Carencia: 180 / 300 días</p>                                                                          </td>
+                                  <td data-plan="vida-plus"  data-f="54cb8985b49d1f3e7b33a67ee8fa77e0"  >
+                              <p class="cx-v">Polipectomía (1 día), biopsia (hasta 12 horas)</p>
+                <p class="cx-m"> Carencia: 180 / 300 días</p>                                                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus dorado dorado-plus" >
+          <th scope="row">Ginecología</th>
+                                  <td data-plan="vida"  data-f="1ffc06b53add00d80ff1ca40d82923a7"  >
+                              <p class="cx-v">Histerectomía total (2 días) y subtotal (3 días), ooforectomía (2 días), polipectomía, quiste de Bartholino, legrado evacuador (1 día), legrado biópsico (hasta 12 horas)</p>
+                <p class="cx-m"> Carencia: 180 / 300 días</p>                                                                          </td>
+                                  <td data-plan="vida-plus"  data-f="1ffc06b53add00d80ff1ca40d82923a7"  >
+                              <p class="cx-v">Histerectomía total (2 días) y subtotal (3 días), ooforectomía (2 días), polipectomía, quiste de Bartholino, legrado evacuador (1 día), legrado biópsico (hasta 12 horas)</p>
+                <p class="cx-m"> Carencia: 180 / 300 días</p>                                                                          </td>
+                                  <td data-plan="dorado"  data-f="05af51237e015e2ca74777565ebd7825"   hidden >
+                              <p class="cx-v">Histerectomía, miomectomía, polipectomía, quistectomía y resección de ovario, colporrafía anterior, biopsia de cuello y otros del listado</p>
+                <p class="cx-m"> Carencia: Según internación quirúrgica</p>                                <p class="cx-n">La diferencia por videolaparoscopía, a cargo del paciente.</p>                                          </td>
+                                  <td data-plan="dorado-plus"  data-f="0bb6a7bd92d53aab0c92d53d5fd534b9"   hidden >
+                              <p class="cx-v">Endometriosis, histerectomía, histeroscopía, miomectomía, ooforosalpingectomía, salpingectomía, incontinencia urinaria, colporrafía anterior y posterior, y otros del listado</p>
+                <p class="cx-m"> Carencia: Según internación quirúrgica</p>                                <p class="cx-n">La diferencia por videolaparoscopía, a cargo del paciente.</p>                                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus dorado dorado-plus" >
+          <th scope="row">Mastología</th>
+                                  <td data-plan="vida"  data-f="acb09fe6dfed113bbe0c8970f891a4c3"  >
+                              <p class="cx-v">Biopsia, drenaje de absceso, extirpación de nódulo mamario (1 día)</p>
+                <p class="cx-m"> Carencia: 180 / 300 días</p>                                                                          </td>
+                                  <td data-plan="vida-plus"  data-f="acb09fe6dfed113bbe0c8970f891a4c3"  >
+                              <p class="cx-v">Biopsia, drenaje de absceso, extirpación de nódulo mamario (1 día)</p>
+                <p class="cx-m"> Carencia: 180 / 300 días</p>                                                                          </td>
+                                  <td data-plan="dorado"  data-f="acda25e503196b9f6186f44009b3ef36"   hidden >
+                              <p class="cx-v">Biopsia de mama simple, cuadrantectomía simple, mastectomía simple</p>
+                <p class="cx-m"> Carencia: Según internación quirúrgica</p>                                                                          </td>
+                                  <td data-plan="dorado-plus"  data-f="acda25e503196b9f6186f44009b3ef36"   hidden >
+                              <p class="cx-v">Biopsia de mama simple, cuadrantectomía simple, mastectomía simple</p>
+                <p class="cx-m"> Carencia: Según internación quirúrgica</p>                                                                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus dorado dorado-plus" >
+          <th scope="row">Oftalmología</th>
+                                  <td data-plan="vida"  data-f="18a544fbf2620cbcc8fc42104ef68bcc"  >
+                              <p class="cx-v">Blefarotomía, pterigión, cataratas (ambulatorio)</p>
+                <p class="cx-m"> Carencia: 180 / 300 días</p>                                                                          </td>
+                                  <td data-plan="vida-plus"  data-f="18a544fbf2620cbcc8fc42104ef68bcc"  >
+                              <p class="cx-v">Blefarotomía, pterigión, cataratas (ambulatorio)</p>
+                <p class="cx-m"> Carencia: 180 / 300 días</p>                                                                          </td>
+                                  <td data-plan="dorado"  data-f="6d329e86c4d5718efee7a7cbbf524839"   hidden >
+                              <p class="cx-v">Absceso, chalazión, nevus, orzuelo, pterigión, cuerpo extraño corneal</p>
+                <p class="cx-m">50 % de honorarios médicos ·  Carencia: Según internación quirúrgica</p>                                                                          </td>
+                                  <td data-plan="dorado-plus"  data-f="07a43d31e9153dd930c89668eb9434f8"   hidden >
+                              <p class="cx-v">Absceso, chalazión, nevus, orzuelo, pterigión, cuerpo extraño corneal, facoemulsificación (no incluye lente intraocular)</p>
+                <p class="cx-m">50 % de honorarios médicos ·  Carencia: Según internación quirúrgica</p>                                                                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus dorado dorado-plus" >
+          <th scope="row">Otorrinolaringología</th>
+                                  <td data-plan="vida"  data-f="b1743c125ab6ea7e26bc5b55720ecb35"  >
+                              <p class="cx-v">Adenoides, amígdalas, cauterización de cornetes, turbinectomía (1 día)</p>
+                <p class="cx-m"> Carencia: 180 / 300 días</p>                                                                          </td>
+                                  <td data-plan="vida-plus"  data-f="b1743c125ab6ea7e26bc5b55720ecb35"  >
+                              <p class="cx-v">Adenoides, amígdalas, cauterización de cornetes, turbinectomía (1 día)</p>
+                <p class="cx-m"> Carencia: 180 / 300 días</p>                                                                          </td>
+                                  <td data-plan="dorado"  data-f="a79df9d32966d2c59695e728aa68c2c8"   hidden >
+                              <p class="cx-v">Biopsias de labio, lengua, faringe y ganglio cervical, cauterización de cornetes, cuerpo extraño, miringotomía, fractura nasal, turbinectomía</p>
+                <p class="cx-m"> Carencia: Según internación quirúrgica</p>                                                                          </td>
+                                  <td data-plan="dorado-plus"  data-f="0ce3b594b3b2c2d17d6b8fedca92dbc2"   hidden >
+                              <p class="cx-v">Los del Plan Dorado, más electrocauterización de várices septales</p>
+                <p class="cx-m"> Carencia: Según internación quirúrgica</p>                                                                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus dorado dorado-plus" >
+          <th scope="row">Traumatología</th>
+                                  <td data-plan="vida"  data-f="70dca33567e78ee08942e096a606fdc0"  >
+                              <p class="cx-v">Reducción abierta de fractura con osteosíntesis (3 días)</p>
+                <p class="cx-m"> Carencia: 180 / 300 días</p>                                <p class="cx-n">Material de osteosíntesis a cargo del beneficiario.</p>                                          </td>
+                                  <td data-plan="vida-plus"  data-f="70dca33567e78ee08942e096a606fdc0"  >
+                              <p class="cx-v">Reducción abierta de fractura con osteosíntesis (3 días)</p>
+                <p class="cx-m"> Carencia: 180 / 300 días</p>                                <p class="cx-n">Material de osteosíntesis a cargo del beneficiario.</p>                                          </td>
+                                  <td data-plan="dorado"  data-f="fa7b50e238c63afe558e8609d5236b6c"   hidden >
+                              <p class="cx-v">Cirugía de fracturas, yesos, extracción de osteosíntesis, luxación, reducción de fractura, quiste sinovial, tenoplastia</p>
+                <p class="cx-m">50 % de honorarios médicos ·  Carencia: Según internación quirúrgica</p>                                <p class="cx-n">Material de osteosíntesis a cargo del asegurado.</p>                                          </td>
+                                  <td data-plan="dorado-plus"  data-f="e0134c6af326e5b1ddf566dca5e0ab78"   hidden >
+                              <p class="cx-v">Los del Plan Dorado, más artrocentesis, artroscopía de rodilla y hombro, manguito rotador y túnel carpiano</p>
+                <p class="cx-m">50 % de honorarios médicos ·  Carencia: Según internación quirúrgica</p>                                <p class="cx-n">Material de osteosíntesis a cargo del asegurado.</p>                                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus dorado dorado-plus" >
+          <th scope="row">Urología</th>
+                                  <td data-plan="vida"  data-f="b4dba1f37dd70d30cc8e749f9e0ffe29"  >
+                              <p class="cx-v">Litiasis renal o ureteral por cirugía abierta (3 días), prostatectomía (3 días), drenaje de absceso escrotal (hasta 12 horas), sondaje vesical (ambulatorio)</p>
+                <p class="cx-m"> Carencia: 180 / 300 días</p>                                                                          </td>
+                                  <td data-plan="vida-plus"  data-f="b4dba1f37dd70d30cc8e749f9e0ffe29"  >
+                              <p class="cx-v">Litiasis renal o ureteral por cirugía abierta (3 días), prostatectomía (3 días), drenaje de absceso escrotal (hasta 12 horas), sondaje vesical (ambulatorio)</p>
+                <p class="cx-m"> Carencia: 180 / 300 días</p>                                                                          </td>
+                                  <td data-plan="dorado"  data-f="26fad5346372b4e6979e01d7e7f3533a"   hidden >
+                              <p class="cx-v">Adenomectomía prostática suprapúbica, biopsia prostática, cistostomía, hidrocele, RTU de próstata</p>
+                <p class="cx-m">50 % de honorarios médicos ·  Carencia: Según internación quirúrgica</p>                                                                          </td>
+                                  <td data-plan="dorado-plus"  data-f="e0fd3615d2f1c6e884675f06562b6001"   hidden >
+                              <p class="cx-v">Los del Plan Dorado, más catéter doble J, nefrectomía, postectomía no electiva, ureteroscopía, RTU de tumor vesical, uretrotomía</p>
+                <p class="cx-m">50 % de honorarios médicos ·  Carencia: Según internación quirúrgica</p>                                                                          </td>
+                  </tr>
+                      <tr data-has="dorado dorado-plus"  hidden >
+          <th scope="row">Oncología</th>
+                                  <td data-plan="vida"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="vida-plus"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado"  data-f="2a74595a0e0d85b42562b67355673688"   hidden >
+                              <p class="cx-v">Tumores sólidos: gastos sanatoriales (habitación, quirófano)</p>
+                <p class="cx-m">Primer y único evento ·  Carencia: Según internación quirúrgica</p>                                <p class="cx-n">Medicamentos y descartables a cargo del asegurado.</p>                                          </td>
+                                  <td data-plan="dorado-plus"  data-f="02c8501e6a0ed9c57eae32bc224a1baf"   hidden >
+                              <p class="cx-v">Tumores sólidos: gastos sanatoriales (habitación, quirófano, estudios complementarios)</p>
+                <p class="cx-m">Primer y único evento ·  Carencia: Según internación quirúrgica</p>                                <p class="cx-n">Honorarios médicos, medicamentos y descartables a cargo del asegurado.</p>                                          </td>
+                  </tr>
+                      <tr data-has="dorado-plus"  hidden >
+          <th scope="row">Flebología</th>
+                                  <td data-plan="vida"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="vida-plus"  >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--vida-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"  data-f="3948966f4cc950caef621db40be50ab8"   hidden >
+                              <p class="cx-v">Flebectomía y safenectomía convencionales</p>
+                <p class="cx-m">50 % de honorarios médicos ·  Carencia: Según internación quirúrgica</p>                                                                          </td>
+                  </tr>
+            </tbody>
+    </table>
+    <div class="cx-solo" hidden>
+      <p class="cx-solo-t">Cada plan lo detalla de otra forma</p>
+      <div class="cx-solo-cols"></div>
+    </div>
+  </section>
+    <section class="cx-cat" data-cat="maternidad" aria-labelledby="cx-maternidad">
+    <h2 id="cx-maternidad" class="cx-cat-t"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="2.2"/><path d="M10 9.5c-1.5 1-2 2.8-1.6 4.4l.9 3.6M14 9.5c2.6.6 4 2.6 4 4.6 0 1.8-1.4 3.2-3.2 3.2H12M10 21l.5-3.5M14 21l-.3-3.6"/></svg>
+ Maternidad</h2>
+    <table class="cx-table">
+      <caption class="sr-only">Maternidad: comparación de los planes elegidos</caption>
+      <thead class="sr-only"><tr><th scope="col">Prestación</th><th scope="col" data-plan="vida" >Plan Vida</th><th scope="col" data-plan="vida-plus" >Plan Vida Plus</th><th scope="col" data-plan="dorado"  hidden >Plan Dorado</th><th scope="col" data-plan="dorado-plus"  hidden >Plan Dorado Plus</th></tr></thead>
+      <tbody>
+                      <tr data-has="vida vida-plus" >
+          <th scope="row">Parto normal o cesárea</th>
+                                  <td data-plan="vida"  data-f="e7c4b56773a28bdda757e9ebd3b1679c"  >
+                              <p class="cx-v">Internación hasta 2 días (parto normal) o 3 días (cesárea)</p>
+                <p class="cx-m">Por evento ·  Carencia: 365 días</p>                <p class="cx-i">titular o cónyuge del titular</p>                <p class="cx-n">Luminoterapia, cuna térmica, carpa de oxígeno y nursery hasta 3 días. Derechos operatorios 100 %. Honorarios del equipo con profesionales en convenio. Medicamentos y descartables hasta Gs. 1.000.000....</p>                                          </td>
+                                  <td data-plan="vida-plus"  data-f="527c10a058bd8a43f5860f6b2fa49020"  >
+                              <p class="cx-v">Internación hasta 2 días (parto normal) o 3 días (cesárea)</p>
+                <p class="cx-m">Por evento ·  Carencia: 365 días</p>                <p class="cx-i">titular o cónyuge del titular</p>                <p class="cx-n">Luminoterapia, cuna térmica, carpa de oxígeno y nursery hasta 3 días. Derechos operatorios 100 %. Honorarios del equipo con profesionales en convenio. Medicamentos y descartables hasta Gs. 1.500.000....</p>                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+            </tbody>
+    </table>
+    <div class="cx-solo" hidden>
+      <p class="cx-solo-t">Cada plan lo detalla de otra forma</p>
+      <div class="cx-solo-cols"></div>
+    </div>
+  </section>
+    <section class="cx-cat" data-cat="terapia" aria-labelledby="cx-terapia">
+    <h2 id="cx-terapia" class="cx-cat-t"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h4l2-5 3.5 10 2.5-6 1.5 3H21"/></svg>
+ Terapia intensiva</h2>
+    <table class="cx-table">
+      <caption class="sr-only">Terapia intensiva: comparación de los planes elegidos</caption>
+      <thead class="sr-only"><tr><th scope="col">Prestación</th><th scope="col" data-plan="vida" >Plan Vida</th><th scope="col" data-plan="vida-plus" >Plan Vida Plus</th><th scope="col" data-plan="dorado"  hidden >Plan Dorado</th><th scope="col" data-plan="dorado-plus"  hidden >Plan Dorado Plus</th></tr></thead>
+      <tbody>
+                      <tr data-has="vida vida-plus dorado dorado-plus" >
+          <th scope="row">Terapia intensiva</th>
+                                  <td data-plan="vida"  data-f="512c8990e76b2482193cdf747235ed5d"  >
+                              <p class="cx-v">Hasta 5 días</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 365 días</p>                                <p class="cx-n">Honorarios del terapista y del médico de guardia, pensión, enfermería y equipos de la unidad. Medicamentos, descartables, gases y oxígeno hasta Gs. 1.000.000 por beneficiario por evento.</p>                                          </td>
+                                  <td data-plan="vida-plus"  data-f="9fa7406512674d6bbb8f5d502972d76b"  >
+                              <p class="cx-v">Hasta 7 días</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 365 días</p>                                <p class="cx-n">Honorarios del terapista y del médico de guardia, pensión, enfermería y equipos de la unidad. Medicamentos, descartables, gases y oxígeno hasta Gs. 1.500.000 por beneficiario por evento.</p>                                          </td>
+                                  <td data-plan="dorado"  data-f="4dd972e54ea7730a4beb9298f4a9eeee"   hidden >
+                              <p class="cx-v">Hasta 7 días</p>
+                <p class="cx-m">Por año ·  Carencia: 240 días</p>                                <p class="cx-n">Honorarios del terapista y de guardia, pensión, enfermería, equipos de la unidad y 1 interconsulta por internación.</p>                                          </td>
+                                  <td data-plan="dorado-plus"  data-f="e7514e289b2d0bbc12ea93e7d9c95646"   hidden >
+                              <p class="cx-v">Hasta 10 días</p>
+                <p class="cx-m">Por año ·  Carencia: 120 días</p>                                <p class="cx-n">Honorarios del terapista y de guardia, pensión, enfermería, equipos de la unidad y 2 interconsultas por internación.</p>                                          </td>
+                  </tr>
+            </tbody>
+    </table>
+    <div class="cx-solo" hidden>
+      <p class="cx-solo-t">Cada plan lo detalla de otra forma</p>
+      <div class="cx-solo-cols"></div>
+    </div>
+  </section>
+    <section class="cx-cat" data-cat="ambulancia" aria-labelledby="cx-ambulancia">
+    <h2 id="cx-ambulancia" class="cx-cat-t"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="6.5" width="17" height="12" rx="2.5"/><path d="M9 6.5V5a1.5 1.5 0 011.5-1.5h3A1.5 1.5 0 0115 5v1.5M12 10v5M9.5 12.5h5"/></svg>
+ Ambulancias</h2>
+    <table class="cx-table">
+      <caption class="sr-only">Ambulancias: comparación de los planes elegidos</caption>
+      <thead class="sr-only"><tr><th scope="col">Prestación</th><th scope="col" data-plan="vida" >Plan Vida</th><th scope="col" data-plan="vida-plus" >Plan Vida Plus</th><th scope="col" data-plan="dorado"  hidden >Plan Dorado</th><th scope="col" data-plan="dorado-plus"  hidden >Plan Dorado Plus</th></tr></thead>
+      <tbody>
+                      <tr data-has="vida vida-plus dorado dorado-plus" >
+          <th scope="row">Ambulancia</th>
+                                  <td data-plan="vida"  data-f="0371ea76d6af956f6c270267ded8878a"  >
+                              <p class="cx-v">Hasta 3</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: inmediata</p>                                <p class="cx-n">Incluye los medicamentos utilizados, un evento por día. Traslados programados con arancel preferencial.</p>                                          </td>
+                                  <td data-plan="vida-plus"  data-f="0371ea76d6af956f6c270267ded8878a"  >
+                              <p class="cx-v">Hasta 3</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: inmediata</p>                                <p class="cx-n">Incluye los medicamentos utilizados, un evento por día. Traslados programados con arancel preferencial.</p>                                          </td>
+                                  <td data-plan="dorado"  data-f="86a1dc3cffe798a92eee654913162420"   hidden >
+                              <p class="cx-v">2 servicios</p>
+                <p class="cx-m">Por año ·  Carencia: 60 días</p>                                <p class="cx-n">La atención médica a domicilio es a cargo del asegurado.</p>                                          </td>
+                                  <td data-plan="dorado-plus"  data-f="5b96d171b9fdb45b8119ff19d7d6ca9c"   hidden >
+                              <p class="cx-v">5 servicios</p>
+                <p class="cx-m">Por año ·  Carencia: 30 días</p>                                <p class="cx-n">La atención médica a domicilio es a cargo del asegurado.</p>                                          </td>
+                  </tr>
+            </tbody>
+    </table>
+    <div class="cx-solo" hidden>
+      <p class="cx-solo-t">Cada plan lo detalla de otra forma</p>
+      <div class="cx-solo-cols"></div>
+    </div>
+  </section>
+    <section class="cx-cat" data-cat="otros" aria-labelledby="cx-otros">
+    <h2 id="cx-otros" class="cx-cat-t"><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 4v5a4 4 0 008 0V4"/><path d="M11 13v2.5a4.5 4.5 0 009 0V13"/><circle cx="20" cy="11" r="2"/><path d="M5.5 4H8.5M13.5 4h3"/></svg>
+ Otros servicios</h2>
+    <table class="cx-table">
+      <caption class="sr-only">Otros servicios: comparación de los planes elegidos</caption>
+      <thead class="sr-only"><tr><th scope="col">Prestación</th><th scope="col" data-plan="vida" >Plan Vida</th><th scope="col" data-plan="vida-plus" >Plan Vida Plus</th><th scope="col" data-plan="dorado"  hidden >Plan Dorado</th><th scope="col" data-plan="dorado-plus"  hidden >Plan Dorado Plus</th></tr></thead>
+      <tbody>
+                      <tr data-has="vida vida-plus" >
+          <th scope="row">Enfermería</th>
+                                  <td data-plan="vida"  data-f="d52212c7308ac851ffdb03e36138fdf5"  >
+                              <p class="cx-v">Una vez cada 24 horas</p>
+                <p class="cx-m"> Carencia: inmediata</p>                <p class="cx-i">presión arterial, curación simple, hemoglucotest, aplicaciones (incluye sala)</p>                <p class="cx-n">Medicamentos y descartables hasta Gs. 100.000 por evento.</p>                                          </td>
+                                  <td data-plan="vida-plus"  data-f="91fd0af0b4268f62dd168252e0d01c6c"  >
+                              <p class="cx-v">Una vez cada 24 horas</p>
+                <p class="cx-m"> Carencia: inmediata</p>                <p class="cx-i">presión arterial, curación simple, hemoglucotest, aplicaciones (incluye sala)</p>                <p class="cx-n">Medicamentos y descartables hasta Gs. 150.000 por evento.</p>                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus" >
+          <th scope="row">Nebulizaciones</th>
+                                  <td data-plan="vida"  data-f="a0eee5eddd1e1eec82121910618537f4"  >
+                              <p class="cx-v">Hasta 8</p>
+                <p class="cx-m">Por año, por beneficiario ·  Carencia: inmediata</p>                <p class="cx-i">ambulatorio, internación o terapia intensiva</p>                <p class="cx-n">Incluye oxígeno hasta Gs. 50.000.</p>                                          </td>
+                                  <td data-plan="vida-plus"  data-f="a65b059a51b0121f8378bd02fc60a850"  >
+                              <p class="cx-v">Hasta 10</p>
+                <p class="cx-m">Por año, por beneficiario ·  Carencia: inmediata</p>                <p class="cx-i">ambulatorio, internación o terapia intensiva</p>                <p class="cx-n">Incluye oxígeno hasta Gs. 50.000.</p>                                          </td>
+                                  <td data-plan="dorado"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                                  <td data-plan="dorado-plus"   hidden >
+                              <p class="cx-none">No figura por separado en este plan. <a href="planes--dorado-plus.html#coberturas">Ver su cobertura</a></p>
+                          </td>
+                  </tr>
+                      <tr data-has="vida vida-plus dorado dorado-plus" >
+          <th scope="row">Fisioterapia</th>
+                                  <td data-plan="vida"  data-f="932be3b14879611b7711d1eaaee8ce62"  >
+                              <p class="cx-v">Hasta 10 sesiones</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 90 días</p>                <p class="cx-i">masaje terapéutico, onda corta, ultrasonido, rayos ultravioletas, tracción</p>                                                          </td>
+                                  <td data-plan="vida-plus"  data-f="a78a422c2407f22f0606414b8ff1e962"  >
+                              <p class="cx-v">Hasta 12 sesiones</p>
+                <p class="cx-m">Por año, por grupo familiar ·  Carencia: 90 días</p>                <p class="cx-i">masaje terapéutico, onda corta, ultrasonido, rayos ultravioletas, tracción</p>                                                          </td>
+                                  <td data-plan="dorado"  data-f="b61a3c30b833e6b5657a191d7a0fe123"   hidden >
+                              <p class="cx-v">10 sesiones</p>
+                <p class="cx-m">Por año, por beneficiario ·  Carencia: 60 días</p>                                                                          </td>
+                                  <td data-plan="dorado-plus"  data-f="e4b35313fdd7893f72b63af34898f42a"   hidden >
+                              <p class="cx-v">20 sesiones</p>
+                <p class="cx-m">Por año, por beneficiario ·  Carencia: 60 días</p>                                                                          </td>
+                  </tr>
+            </tbody>
+    </table>
+    <div class="cx-solo" hidden>
+      <p class="cx-solo-t">Cada plan lo detalla de otra forma</p>
+      <div class="cx-solo-cols"></div>
+    </div>
+  </section>
+  
+  <p class="cx-empty" id="cx-empty" hidden>Estos dos planes tienen las mismas coberturas en todo lo que se puede comparar.</p>
+
+  <div class="cx-foot">
+    <p><strong>Importante:</strong> Cuadro comparativo informativo. La cobertura efectiva se rige por las condiciones generales y particulares, carencias, topes, límites, prestadores habilitados, exclusiones y anexos vigentes de cada plan. Cuando una prestación «no figura por separado», puede estar incluida dentro de otra fila del plan: revisá su página.</p>
+    <p>El <a href="planes--azul.html">Plan Azul</a> es un plan especial de salud prostática y no se compara con los planes generales. Maternidad y Élite se suman cuando SIME entregue sus documentos.</p>
+  </div>
+</div></section>
+
+<section class="pl-help" aria-labelledby="cx-help-t"><div class="wrap">
+  <div class="pp-cta-main">
+    <h2 id="cx-help-t">¿Todavía tenés dudas?</h2>
+    <p>Un asesor te ayuda a elegir entre los dos planes.</p>
+    <div class="pl-help-actions">
+      <a class="btn btn-primary" href="cotizar.html" data-cx-quote>Solicitar cotización <svg  viewBox="0 0 20 20"  width="18" height="18"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+</a>
+      <a class="btn btn-secondary" href="planes.html">Ver todos los planes</a>
+    </div>
+  </div>
+  <div class="asesor asesor-card">
+  <img class="asesor-qr" src="img/qr/whatsapp-asesor.svg" alt="Código QR para escribir a un asesor de SIME por WhatsApp" width="104" height="104" loading="lazy" decoding="async">  <div class="asesor-txt">
+    <p class="asesor-t"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M6 6.5h14a3.5 3.5 0 013.5 3.5v6.5A3.5 3.5 0 0120 20H12l-5 4v-4h-1A3.5 3.5 0 012.5 16.5V10A3.5 3.5 0 016 6.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M26.5 12.5A3 3 0 0129.5 15.5v5.5a3 3 0 01-3 3h-.5v3.5l-4.5-3.5H15" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 11.5h10M8 15h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Hablá con un <strong>asesor SIME</strong></span></p>
+    <a class="asesor-pill" href="https://wa.me/595973929885" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.2a8.7 8.7 0 00-7.5 13.2L3.3 20.8l4.5-1.2A8.7 8.7 0 1012 3.2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.1 7.9c.2-.4.4-.4.6-.4h.5c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.4.7 1 1.4 1.7 1.9.6.4 1 .6 1.3.7.2.1.3 0 .4-.1l.6-.8c.1-.2.3-.2.5-.1l1.6.8c.2.1.3.2.3.3 0 .4-.1 1-.5 1.4-.4.4-1.2.8-2 .7-1-.1-2.4-.6-3.8-1.8-1.6-1.4-2.5-3-2.7-3.9-.2-.9.1-1.7.4-2z" fill="currentColor"/></svg><span class="sr-only">WhatsApp: </span>0973 929 885</a>
+    <small class="asesor-hint">Escaneá el código con tu celular o tocá el número.</small>  </div>
+</div>
+</div></section>
 </main>
 
 
@@ -234,7 +1234,7 @@
                   </ul>
       </nav>
       <p class="ft-copy">© 2026 SIME Medicina Prepaga. Todos los derechos reservados.</p>
-      <p class="ft-dev">Desarrollado por Vector <span class="ft-ver">· v0.9.32-sin-rutas</span></p>
+      <p class="ft-dev">Desarrollado por Vector <span class="ft-ver">· v0.9.33-cotizar-comparar</span></p>
       <span class="trace-cross"><span class="sime-tag" data-sime="SIME-31">SIME-31 diseño adaptable</span><span class="sime-tag" data-sime="SIME-32">SIME-32 accesibilidad</span><span class="sime-tag" data-sime="SIME-33">SIME-33 velocidad</span></span>
     </div>
   </div>
@@ -243,7 +1243,7 @@
 <div class="sr-only" aria-live="polite" id="live"></div>
 <div class="toast" id="toast" role="status" hidden></div>
 <script src="js/sime.js" defer></script>
-<script>
+<script src="js/comparar.js" defer></script><script>
 /* Vista previa estática: los formularios no envían datos. */
 document.addEventListener('submit', function (e) { e.preventDefault(); e.stopImmediatePropagation();
   var t = document.getElementById('toast'); if (t) { t.textContent = 'Vista previa sin envío: en esta versión los formularios no envían ni guardan datos.'; t.hidden = false; setTimeout(function () { t.hidden = true; }, 4000); } }, true);

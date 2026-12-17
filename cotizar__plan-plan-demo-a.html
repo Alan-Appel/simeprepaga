@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Solicitar cotización · SIME Medicina Prepaga</title>
   <meta name="claude:search" content="Vista previa navegable del sitio web de SIME Medicina Prepaga en desarrollo, con planes y coberturas de ejemplo marcados como DEMO. Incluye catálogo de planes, fichas, comparador y formularios sin envío.">
-      <meta name="description" content="Solicitar cotización en SIME Medicina Prepaga.">
+      <meta name="description" content="Pedí la cotización de tu plan de SIME Medicina Prepaga: completá tus datos y un asesor te responde por WhatsApp.">
   
   <meta name="robots" content="noindex, nofollow">  
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SIME Medicina Prepaga">
   <meta property="og:locale" content="es_PY">
   <meta property="og:title" content="Solicitar cotización · SIME Medicina Prepaga">
-  <meta property="og:description" content="Solicitar cotización en SIME Medicina Prepaga.">
+  <meta property="og:description" content="Pedí la cotización de tu plan de SIME Medicina Prepaga: completá tus datos y un asesor te responde por WhatsApp.">
   
   
   <meta name="twitter:card" content="summary">
@@ -43,8 +43,13 @@
     <nav class="main-nav" aria-label="Principal" data-sime="SIME-02">
       <ul>
         <li><a href="index.html" >Inicio</a></li>
-        <li><a href="planes.html" >Planes</a></li>
-        <li><a href="comparar.html" >Comparar</a></li>
+        <li class="nav-dd" data-js="nav-dd">
+          <button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="nav-dd-planes" >Planes <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub" id="nav-dd-planes">
+            <li><a href="planes.html" ><strong>Ver planes</strong><span>Todas las líneas y sus coberturas</span></a></li>
+            <li><a href="comparar.html" ><strong>Comparar planes</strong><span>Diferencias entre planes, lado a lado</span></a></li>
+          </ul>
+        </li>
         <li><a href="cartilla.html" >Cartilla</a></li>
         <li><a href="convenios.html" >Convenios</a></li>
         <li><a href="contacto.html" >Contacto</a></li>
@@ -90,7 +95,7 @@
     <ul>
       <li><a href="index.html" >Inicio</a></li>
       <li><a href="planes.html" >Planes</a></li>
-      <li><a href="comparar.html" >Comparar planes</a></li>
+      <li class="mm-sub"><a href="comparar.html" >Comparar planes</a></li>
       <li><a href="cartilla.html">Cartilla</a></li>
       <li><a href="convenios.html" >Convenios</a></li>
       <li><a href="contacto.html" >Contacto</a></li>
@@ -107,104 +112,127 @@
 </div>
 
 <main id="contenido" tabindex="-1">
-<span hidden data-track-view="form_view" data-track-form="cotizacion"></span>
-<div class="wrap">
-  <div class="page-head" data-sime="SIME-10"><span class="sime-tag">SIME-10</span>
-<h1>Solicitar cotización</h1><p class="lead">Un asesor te contacta con el precio y los requisitos. No necesitas datos médicos.</p></div>
-</div>
-<div class="wrap quote-layout">
-  <div>
-    <ol class="stepper" aria-label="Pasos de la solicitud" data-stepper hidden>
-  <li data-step-label="1" aria-current="step"><span>Paso 1: Tu plan y grupo</span></li>
-  <li data-step-label="2"><span>Paso 2: Tus datos de contacto</span></li>
-  <li data-step-label="3"><span>Paso 3: Revisar y enviar</span></li>
-</ol>
-        <form class="form-card" method="post" action="solicitudes--cotizacion.html" novalidate aria-labelledby="form-title"  data-wizard >
-      <input type="hidden" name="_token" value="BkgKWWNDdQRrgdtczQKhL3fhl6tCCF5HWZSC83Kw" autocomplete="off"><input type="hidden" name="_t" value="eyJpdiI6Iko5djlPWkxwNGlzT01NUm9FVFFIeWc9PSIsInZhbHVlIjoibnJ1L1JnZU1rbE1tRzcwTFI5SGFMZz09IiwibWFjIjoiN2M0ZGZjYWJiM2U5MzNlMDFlOWM1Zjc1ZjdkZWQ5NWYzZjg5ZmVkYmMzNmVmZjIxMzJkNjkyNTE1MWI5NGQ2MCIsInRhZyI6IiJ9">
-<div class="hp" aria-hidden="true"><label for="f-sitio">No completar</label><input type="text" id="f-sitio" name="sitio_web" tabindex="-1" autocomplete="off"></div>
-<input type="hidden" name="attr_utm_source" value="" data-attr="utm_source"><input type="hidden" name="attr_utm_medium" value="" data-attr="utm_medium"><input type="hidden" name="attr_utm_campaign" value="" data-attr="utm_campaign"><input type="hidden" name="attr_utm_content" value="" data-attr="utm_content"><input type="hidden" name="attr_utm_term" value="" data-attr="utm_term"><input type="hidden" name="attr_landing" value="" data-attr="landing">
-            <h2 id="form-title" class="sr-only">Formulario de cotización</h2>
-<fieldset data-step="1" aria-labelledby="st1">
-  <h2 id="st1" class="step-title">Paso 1 de 3: Tu plan y grupo</h2>
-  <div class="field">
-  <label for="f-plan">Plan de interés</label>
-  <select id="f-plan" name="plan"   >
-    <option value="">Todavía no lo sé, quiero asesoramiento</option>
-    <option value="plan-demo-a" selected>Plan A (ejemplo)</option><option value="plan-demo-b" >Plan B (ejemplo)</option><option value="plan-demo-c" >Plan C (ejemplo)</option><option value="plan-demo-empresas" >Plan Empresas (ejemplo)</option>  </select>
-    </div>
-    <fieldset class="field" id="f-tipo" >
-    <legend>Tipo de cobertura <span class="req" aria-hidden="true">*</span><span class="sr-only"> (obligatorio)</span></legend>
-    <div class="radio-cards">
-              <label class="radio-card"><input type="radio" name="tipo" value="individual" checked  id="f-tipo-first" ><span class="rc-title">Individual</span><span class="rc-sub">Para una persona que busca su propia cobertura.</span></label>
-              <label class="radio-card"><input type="radio" name="tipo" value="familiar"  ><span class="rc-title">Familiar</span><span class="rc-sub">Para grupos familiares que quieren un solo plan.</span></label>
-              <label class="radio-card"><input type="radio" name="tipo" value="empresas"  ><span class="rc-title">Empresas</span><span class="rc-sub">Para organizaciones que cubren a sus colaboradores.</span></label>
+
+<span hidden data-track-view="form_view" data-track-form="cotizacion_whatsapp"></span>
+<section class="cq">
+  <div class="wrap cq-grid">
+    <div class="cq-main">
+      <p class="cq-eyebrow">Cotización sin compromiso</p>
+      <h1>Solicitar cotización</h1>
+      <p class="cq-lead">Completá tus datos y enviálos por WhatsApp. Un asesor de SIME te responde con el precio y los requisitos de ingreso.</p>
+
+            <form class="cq-form" id="cq-form" data-wa="595973929885" novalidate>
+        <fieldset class="cq-plan">
+          <legend>Plan de interés</legend>
+          <div class="cq-plans" role="radiogroup">
+                        <label class="cq-chip" style="--c: #5D9CBD">
+              <input type="radio" name="plan" value="Plan Vida" data-slug="vida" >
+              <span>Plan Vida</span>
+            </label>
+                        <label class="cq-chip" style="--c: #5D9CBD">
+              <input type="radio" name="plan" value="Plan Vida Plus" data-slug="vida-plus" >
+              <span>Plan Vida Plus</span>
+            </label>
+                        <label class="cq-chip" style="--c: #D9C296">
+              <input type="radio" name="plan" value="Plan Dorado" data-slug="dorado" >
+              <span>Plan Dorado</span>
+            </label>
+                        <label class="cq-chip" style="--c: #D9C296">
+              <input type="radio" name="plan" value="Plan Dorado Plus" data-slug="dorado-plus" >
+              <span>Plan Dorado Plus</span>
+            </label>
+                        <label class="cq-chip" style="--c: #798D5E">
+              <input type="radio" name="plan" value="Plan Élite" data-slug="elite" >
+              <span>Plan Élite</span>
+            </label>
+                        <label class="cq-chip" style="--c: #D5B4FB">
+              <input type="radio" name="plan" value="Plan Maternidad" data-slug="maternidad" >
+              <span>Plan Maternidad</span>
+            </label>
+                        <label class="cq-chip" style="--c: #223A79">
+              <input type="radio" name="plan" value="Plan Azul" data-slug="azul" >
+              <span>Plan Azul</span>
+            </label>
+                        <label class="cq-chip cq-chip-none">
+              <input type="radio" name="plan" value="" checked>
+              <span>Todavía no lo sé</span>
+            </label>
           </div>
-      </fieldset>
-  <div class="row-2">
-    <div class="field">
-  <label for="f-integrantes">Personas a cubrir <span class="req" aria-hidden="true">*</span><span class="sr-only"> (obligatorio)</span></label>
-      <input type="number" id="f-integrantes" name="integrantes" value="1" autocomplete="off"  inputmode="numeric"   required    aria-describedby="hint-integrantes"  >
-    <p class="hint" id="hint-integrantes">Entre 1 y 20. No pedimos edades por ahora.</p>  </div>
-    <div class="field">
-  <label for="f-zona">Zona <span class="req" aria-hidden="true">*</span><span class="sr-only"> (obligatorio)</span></label>
-  <select id="f-zona" name="zona"  required   >
-    <option value="">Selecciona una zona</option>
-    <option value="Zona DEMO 1" >Zona DEMO 1</option><option value="Zona DEMO 2" >Zona DEMO 2</option><option value="Zona DEMO 3" >Zona DEMO 3</option><option value="Zona DEMO 4" >Zona DEMO 4</option>  </select>
-    </div>
-  </div>
-  <div class="form-actions" data-step-nav><a class="btn btn-ghost" href="planes.html"><svg  viewBox="0 0 20 20"  width="18" height="18"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M16 10H5M9 5l-5 5 5 5"/></svg>
- Ver planes</a><button type="button" class="btn btn-primary" data-next>Continuar <svg  viewBox="0 0 20 20"  width="18" height="18"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
-</button></div>
-</fieldset>
+        </fieldset>
 
-<fieldset data-step="2" aria-labelledby="st2">
-  <h2 id="st2" class="step-title">Paso 2 de 3: Tus datos de contacto</h2>
-  <div class="info-note warn"><svg  viewBox="0 0 20 20"  fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="8"/><path d="M10 9v5M10 6.2v.1"/></svg>
-<p>Versión de prueba: escribe datos ficticios, como "Ana Demo" y "0000 000 000". No ingreses tu nombre, teléfono ni correo reales.</p></div><div class="field">
-  <label for="f-nombre">Nombre y apellido <span class="req" aria-hidden="true">*</span><span class="sr-only"> (obligatorio)</span></label>
-      <input type="text" id="f-nombre" name="nombre" value="" autocomplete="off"   required     placeholder="Ej.: Ana Demo" >
-      </div>
-<div class="row-2">
-  <div class="field">
-  <label for="f-telefono">Teléfono <span class="req" aria-hidden="true">*</span><span class="sr-only"> (obligatorio)</span></label>
-      <input type="tel" id="f-telefono" name="telefono" value="" autocomplete="off"  inputmode="tel"   required    aria-describedby="hint-telefono"   placeholder="Ej.: 0000 000 000" >
-    <p class="hint" id="hint-telefono">Entre 6 y 15 dígitos.</p>  </div>
-  <div class="field">
-  <label for="f-correo">Correo electrónico <span class="req" aria-hidden="true">*</span><span class="sr-only"> (obligatorio)</span></label>
-      <input type="email" id="f-correo" name="correo" value="" autocomplete="off"   required     placeholder="Ej.: ana@ejemplo.demo" >
-      </div>
-</div>
-  <div class="field">
-  <label for="f-contacto_preferido">¿Cómo prefieres que te contacten? <span class="req" aria-hidden="true">*</span><span class="sr-only"> (obligatorio)</span></label>
-  <select id="f-contacto_preferido" name="contacto_preferido"  required   >
-    <option value="">Elige una opción</option>
-    <option value="telefono" >Llamada</option><option value="whatsapp" >WhatsApp</option><option value="correo" >Correo</option>  </select>
-    </div>
-  <div class="field" data-sime="SIME-30"><span class="sime-tag">SIME-30</span>
-  <div class="consent">
-    <input type="checkbox" id="f-consentimiento" name="consentimiento" value="1"  >
-    <label for="f-consentimiento">Acepto que SIME use estos datos solo para responder esta solicitud, según el <a href="legales.html" target="_blank" rel="noopener">texto de privacidad<span class="sr-only"> (se abre en otra pestaña)</span></a> (texto pendiente). <span class="req" aria-hidden="true">*</span><span class="sr-only"> (obligatorio)</span></label>
-  </div>
-  </div>
-  <div class="form-actions" data-step-nav><button type="button" class="btn btn-ghost" data-prev><svg  viewBox="0 0 20 20"  width="18" height="18"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M16 10H5M9 5l-5 5 5 5"/></svg>
- Volver</button><button type="button" class="btn btn-primary" data-next>Revisar solicitud <svg  viewBox="0 0 20 20"  width="18" height="18"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
-</button></div>
-</fieldset>
+        <div class="cq-fields">
+          <div class="field cq-full">
+            <label for="cq-nombre">Nombres y apellidos completos <span class="req" aria-hidden="true">*</span></label>
+            <input id="cq-nombre" name="nombre" type="text" autocomplete="name" required maxlength="120" data-label="Nombres y apellidos">
+            <p class="field-error" hidden>Escribí tus nombres y apellidos.</p>
+          </div>
+          <div class="field">
+            <label for="cq-cedula">Cédula de identidad <span class="req" aria-hidden="true">*</span></label>
+            <input id="cq-cedula" name="cedula" type="text" inputmode="numeric" autocomplete="off" required maxlength="12" pattern="[0-9.]{5,12}" data-label="Cédula">
+            <p class="field-error" hidden>Escribí tu número de cédula, solo con números.</p>
+          </div>
+          <div class="field">
+            <label for="cq-nac">Fecha de nacimiento <span class="req" aria-hidden="true">*</span></label>
+            <input id="cq-nac" name="nacimiento" type="date" autocomplete="bday" required min="1920-01-01" max="2026-12-16" data-label="Fecha de nacimiento">
+            <p class="field-error" hidden>Elegí tu fecha de nacimiento.</p>
+          </div>
+          <div class="field">
+            <label for="cq-tel">Teléfono <span class="req" aria-hidden="true">*</span></label>
+            <input id="cq-tel" name="telefono" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20" pattern="[0-9 +()\-]{6,20}" placeholder="0981 123 456" data-label="Teléfono">
+            <p class="field-error" hidden>Escribí un teléfono de contacto.</p>
+          </div>
+          <div class="field">
+            <label for="cq-mail">Correo electrónico <span class="req" aria-hidden="true">*</span></label>
+            <input id="cq-mail" name="correo" type="email" autocomplete="email" required maxlength="120" data-label="Correo">
+            <p class="field-error" hidden>Escribí un correo válido, por ejemplo nombre@correo.com.</p>
+          </div>
+          <div class="field cq-full">
+            <label for="cq-dir">Dirección <span class="req" aria-hidden="true">*</span></label>
+            <input id="cq-dir" name="direccion" type="text" autocomplete="street-address" required maxlength="160" placeholder="Calle, número y ciudad" data-label="Dirección">
+            <p class="field-error" hidden>Escribí tu dirección.</p>
+          </div>
+        </div>
 
-<fieldset data-step="3" aria-labelledby="st3">
-  <h2 id="st3" class="step-title">Paso 3 de 3: Revisa tu solicitud</h2>
-  <dl class="summary-list" data-review hidden></dl>
-  <p class="small muted">Al enviar, un asesor revisa tu solicitud. Enviar una solicitud no implica afiliación ni precio confirmado.</p>
-  <div class="form-actions"><button type="button" class="btn btn-ghost" data-prev hidden><svg  viewBox="0 0 20 20"  width="18" height="18"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M16 10H5M9 5l-5 5 5 5"/></svg>
- Volver</button><button type="submit" class="btn btn-primary">Enviar solicitud</button></div>
-</fieldset>
-    </form>
-  </div>
-  <aside class="quote-aside" aria-label="Información de la solicitud">
-    <div class="info-note warn"><svg  viewBox="0 0 20 20"  fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="8"/><path d="M10 9v5M10 6.2v.1"/></svg>
-<p><strong>Versión de prueba.</strong> Usa datos ficticios. Las solicitudes se guardan cifradas y se borran solas a los 90 días.</p></div>      <div class="aside-card"><h2>Plan de interés</h2><p style="font-weight:700;color:var(--sime-blue);font-size:1.25rem">Plan A</p><p class="small muted">Individual · Plan de ejemplo</p><a class="small" href="planes--plan-demo-a.html">Ver ficha del plan</a></div>    <div class="aside-card"><h2>Qué pasa después</h2><ol class="small muted" style="margin:0;padding-left:1.2em;display:grid;gap:6px"><li>Recibimos tu solicitud.</li><li>Un asesor la revisa.</li><li>Te contacta por el medio que elijas.</li></ol><p class="small muted">Enviar una solicitud no implica afiliación.</p></div>
-  </aside>
+        <label class="cq-consent">
+          <input type="checkbox" name="acepto" required>
+          <span>Acepto compartir estos datos con SIME por WhatsApp para recibir mi cotización.</span>
+        </label>
+        <p class="field-error cq-consent-err" hidden>Para continuar, marcá la casilla.</p>
+
+        <div class="cq-actions">
+          <button type="submit" class="btn btn-primary cq-send">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3.2a8.7 8.7 0 00-7.5 13.2L3.3 20.8l4.5-1.2A8.7 8.7 0 1012 3.2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.1 7.9c.2-.4.4-.4.6-.4h.5c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.4.7 1 1.4 1.7 1.9.6.4 1 .6 1.3.7.2.1.3 0 .4-.1l.6-.8c.1-.2.3-.2.5-.1l1.6.8c.2.1.3.2.3.3 0 .4-.1 1-.5 1.4-.4.4-1.2.8-2 .7-1-.1-2.4-.6-3.8-1.8-1.6-1.4-2.5-3-2.7-3.9-.2-.9.1-1.7.4-2z" fill="currentColor"/></svg>
+            Enviar por WhatsApp
+          </button>
+          <p class="cq-note">Se abre WhatsApp con tu mensaje listo. Lo enviás vos; esta página no guarda tus datos.</p>
+        </div>
+        <noscript><p class="cq-note">Para armar el mensaje hace falta JavaScript. También podés escribirnos directo a <a href="https://wa.me/595973929885" rel="noopener">WhatsApp</a>.</p></noscript>
+      </form>
+          </div>
+
+    <aside class="cq-aside" aria-label="Sobre la cotización">
+      <div class="cq-plan-card" id="cq-plan-card"  hidden >
+        <p class="cq-aside-k">Plan elegido</p>
+        <p class="cq-aside-plan" id="cq-plan-name"></p>
+        <a class="cq-aside-link" data-plan-link="vida" href="planes--vida.html"  hidden >Ver el plan y sus coberturas</a><a class="cq-aside-link" data-plan-link="vida-plus" href="planes--vida-plus.html"  hidden >Ver el plan y sus coberturas</a><a class="cq-aside-link" data-plan-link="dorado" href="planes--dorado.html"  hidden >Ver el plan y sus coberturas</a><a class="cq-aside-link" data-plan-link="dorado-plus" href="planes--dorado-plus.html"  hidden >Ver el plan y sus coberturas</a><a class="cq-aside-link" data-plan-link="elite" href="planes--elite.html"  hidden >Ver el plan y sus coberturas</a><a class="cq-aside-link" data-plan-link="maternidad" href="planes--maternidad.html"  hidden >Ver el plan y sus coberturas</a><a class="cq-aside-link" data-plan-link="azul" href="planes--azul.html"  hidden >Ver el plan y sus coberturas</a>      </div>
+      <div class="cq-steps">
+        <p class="cq-aside-k">Qué pasa después</p>
+        <ol>
+          <li>Enviás el mensaje desde tu WhatsApp.</li>
+          <li>Un asesor de SIME lo recibe y revisa tus datos.</li>
+          <li>Te responde con el precio, la vigencia y los requisitos.</li>
+        </ol>
+        <p class="cq-small">Pedir una cotización no implica afiliación.</p>
+      </div>
+      <div class="asesor asesor-card cq-asesor">
+  <img class="asesor-qr" src="img/qr/whatsapp-asesor.svg" alt="Código QR para escribir a un asesor de SIME por WhatsApp" width="104" height="104" loading="lazy" decoding="async">  <div class="asesor-txt">
+    <p class="asesor-t"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M6 6.5h14a3.5 3.5 0 013.5 3.5v6.5A3.5 3.5 0 0120 20H12l-5 4v-4h-1A3.5 3.5 0 012.5 16.5V10A3.5 3.5 0 016 6.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M26.5 12.5A3 3 0 0129.5 15.5v5.5a3 3 0 01-3 3h-.5v3.5l-4.5-3.5H15" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 11.5h10M8 15h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Hablá con un <strong>asesor SIME</strong></span></p>
+    <a class="asesor-pill" href="https://wa.me/595973929885" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.2a8.7 8.7 0 00-7.5 13.2L3.3 20.8l4.5-1.2A8.7 8.7 0 1012 3.2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.1 7.9c.2-.4.4-.4.6-.4h.5c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.4.7 1 1.4 1.7 1.9.6.4 1 .6 1.3.7.2.1.3 0 .4-.1l.6-.8c.1-.2.3-.2.5-.1l1.6.8c.2.1.3.2.3.3 0 .4-.1 1-.5 1.4-.4.4-1.2.8-2 .7-1-.1-2.4-.6-3.8-1.8-1.6-1.4-2.5-3-2.7-3.9-.2-.9.1-1.7.4-2z" fill="currentColor"/></svg><span class="sr-only">WhatsApp: </span>0973 929 885</a>
+    <small class="asesor-hint">Escaneá el código con tu celular o tocá el número.</small>  </div>
 </div>
+    </aside>
+  </div>
+</section>
 </main>
 
 
@@ -317,7 +345,7 @@
                   </ul>
       </nav>
       <p class="ft-copy">© 2026 SIME Medicina Prepaga. Todos los derechos reservados.</p>
-      <p class="ft-dev">Desarrollado por Vector <span class="ft-ver">· v0.9.32-sin-rutas</span></p>
+      <p class="ft-dev">Desarrollado por Vector <span class="ft-ver">· v0.9.33-cotizar-comparar</span></p>
       <span class="trace-cross"><span class="sime-tag" data-sime="SIME-31">SIME-31 diseño adaptable</span><span class="sime-tag" data-sime="SIME-32">SIME-32 accesibilidad</span><span class="sime-tag" data-sime="SIME-33">SIME-33 velocidad</span></span>
     </div>
   </div>
@@ -326,7 +354,7 @@
 <div class="sr-only" aria-live="polite" id="live"></div>
 <div class="toast" id="toast" role="status" hidden></div>
 <script src="js/sime.js" defer></script>
-<script>
+<script src="js/cotizar-wa.js" defer></script><script>
 /* Vista previa estática: los formularios no envían datos. */
 document.addEventListener('submit', function (e) { e.preventDefault(); e.stopImmediatePropagation();
   var t = document.getElementById('toast'); if (t) { t.textContent = 'Vista previa sin envío: en esta versión los formularios no envían ni guardan datos.'; t.hidden = false; setTimeout(function () { t.hidden = true; }, 4000); } }, true);

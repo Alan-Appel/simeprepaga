@@ -363,3 +363,16 @@
   sync();
   if (mq.addEventListener) mq.addEventListener('change', sync); else if (mq.addListener) mq.addListener(sync);
 })();
+
+/* v0.9.33 · Menú «Planes» desplegable: botón con aria-expanded; se cierra con Escape, al hacer clic afuera o al salir con el foco. */
+(function () {
+  document.querySelectorAll('[data-js="nav-dd"]').forEach(function (dd) {
+    var btn = dd.querySelector('.nav-dd-btn');
+    if (!btn) return;
+    function set(open) { btn.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+    btn.addEventListener('click', function () { set(btn.getAttribute('aria-expanded') !== 'true'); });
+    dd.addEventListener('keydown', function (e) { if (e.key === 'Escape') { set(false); btn.focus(); } });
+    dd.addEventListener('focusout', function (e) { if (!dd.contains(e.relatedTarget)) set(false); });
+    document.addEventListener('click', function (e) { if (!dd.contains(e.target)) set(false); });
+  });
+})();

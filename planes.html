@@ -43,8 +43,13 @@
     <nav class="main-nav" aria-label="Principal" data-sime="SIME-02">
       <ul>
         <li><a href="index.html" >Inicio</a></li>
-        <li><a href="planes.html"  aria-current="page" >Planes</a></li>
-        <li><a href="comparar.html" >Comparar</a></li>
+        <li class="nav-dd" data-js="nav-dd">
+          <button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="nav-dd-planes"  data-current >Planes <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub" id="nav-dd-planes">
+            <li><a href="planes.html"  aria-current="page" ><strong>Ver planes</strong><span>Todas las líneas y sus coberturas</span></a></li>
+            <li><a href="comparar.html" ><strong>Comparar planes</strong><span>Diferencias entre planes, lado a lado</span></a></li>
+          </ul>
+        </li>
         <li><a href="cartilla.html" >Cartilla</a></li>
         <li><a href="convenios.html" >Convenios</a></li>
         <li><a href="contacto.html" >Contacto</a></li>
@@ -90,7 +95,7 @@
     <ul>
       <li><a href="index.html" >Inicio</a></li>
       <li><a href="planes.html"  aria-current="page" >Planes</a></li>
-      <li><a href="comparar.html" >Comparar planes</a></li>
+      <li class="mm-sub"><a href="comparar.html" >Comparar planes</a></li>
       <li><a href="cartilla.html">Cartilla</a></li>
       <li><a href="convenios.html" >Convenios</a></li>
       <li><a href="contacto.html" >Contacto</a></li>
@@ -262,18 +267,24 @@
   <p class="cl-note">Coberturas sujetas a las condiciones y topes del contrato de cada plan. Precios y vigencia los informa un asesor de SIME.</p>
 </div></section>
 
-<section class="cf-why" aria-labelledby="cf-why-t"><div class="wrap cl-wrap">
-  <h2 id="cf-why-t">¿Por qué contar con medicina prepaga?</h2>
-  <ul role="list">
-    <li><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 18V7M3 14h18v4M21 14v-2.5A2.5 2.5 0 0018.5 9H11v5"/><circle cx="7" cy="11" r="2"/></svg>
-<h3>Respaldo</h3><p>Respaldo en lo cotidiano y en lo imprevisto.</p></li>
-    <li><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="6.5" width="17" height="12" rx="2.5"/><path d="M9 6.5V5a1.5 1.5 0 011.5-1.5h3A1.5 1.5 0 0115 5v1.5M12 10v5M9.5 12.5h5"/></svg>
-<h3>Tranquilidad</h3><p>Saber qué hacer y a quién llamar cuando lo necesitás.</p></li>
-    <li><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6.5L5.2 18a2 2 0 001.8 3h10a2 2 0 001.8-3L14 9.5V3"/><path d="M7.5 15h9"/></svg>
-<h3>Acceso</h3><p>Consultas, estudios y urgencias cuando los necesitás.</p></li>
-    <li><svg  viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 4v5a4 4 0 008 0V4"/><path d="M11 13v2.5a4.5 4.5 0 009 0V13"/><circle cx="20" cy="11" r="2"/><path d="M5.5 4H8.5M13.5 4h3"/></svg>
-<h3>Acompañamiento</h3><p>Una cobertura que crece con cada etapa.</p></li>
-  </ul>
+<section class="bn" aria-labelledby="bn-t"><div class="wrap cl-wrap">
+  <div class="bn-head">
+    <h2 id="bn-t">Beneficios SIME</h2>
+    <p>Según el plan contratado, SIME ofrece acceso a:</p>
+  </div>
+  <ul class="bn-grid" role="list">
+        <li><span class="bn-ico"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M32 30c-6-4.5-11-8.6-11-13.4A6 6 0 0132 13a6 6 0 0111 3.6C43 21.4 38 25.5 32 30z"/><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M32 16.5v8M28 20.5h8"/><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M10 40h7l9 3.5h9a3 3 0 010 6h-9M35 49.5l13-5.5a3.2 3.2 0 012.7 5.8L37 56.5H20l-6-3.5h-4"/></svg></span><span class="bn-lbl">Consultas médicas</span></li>
+        <li><span class="bn-ico"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M21 46V34a11 11 0 0122 0v12z" fill="currentColor"/><path d="M27 35a5 5 0 015-5" stroke="#fff" stroke-width="2.6" stroke-linecap="round" fill="none"/><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M15 46h34v6H15zM32 15v-5M18 20l-3.5-3.5M46 20l3.5-3.5M12 31H8M56 31h-4"/></svg></span><span class="bn-lbl">Urgencias y emergencias</span></li>
+        <li><span class="bn-ico"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M14 28L32 12l18 16"/><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M20 26v26h24V26"/><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M26 34h12M26 40h12M26 46h8"/></svg></span><span class="bn-lbl">Laboratorio y estudios</span></li>
+        <li><span class="bn-ico"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" x="16" y="12" width="38" height="30" rx="3"/><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M10 20v28a3 3 0 003 3h33"/><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M20 37l9-9 6 6 5-4 10 7"/><circle fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" cx="43" cy="21" r="3.5"/></svg></span><span class="bn-lbl">Diagnóstico por imágenes</span></li>
+        <li><span class="bn-ico"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M8 50V36h40v14M8 44h40M48 38h4v12"/><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M12 36v-4h10v4"/><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M50 10v30M46 10h8"/><rect fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" x="27" y="14" width="12" height="14" rx="6"/><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M33 18v6M30 21h6M50 18h-8"/></svg></span><span class="bn-lbl">Internaciones</span></li>
+        <li><span class="bn-ico"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M33 31L50 12c4.5 0 6 2 6 6.5L37 35z"/><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M31 33l4 4-19 19a2.8 2.8 0 01-4 0l-.2-.2a2.8 2.8 0 010-4z"/><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M42 26l3 3"/></svg></span><span class="bn-lbl">Cirugías</span></li>
+        <li><span class="bn-ico"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" cx="30" cy="12" r="5.5"/><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M27 19c-4 7-5 16-4 24l1 11M33 19.5c2 3 2 6 1 9 8 2 12 8 11 14-1 6-6 10-12 11h-7"/><path fill="currentColor" d="M35 46.5c-2.2-1.6-4.3-3.2-4.3-5.2a2.4 2.4 0 014.3-1.4 2.4 2.4 0 014.3 1.4c0 2-2.1 3.6-4.3 5.2z"/></svg></span><span class="bn-lbl">Maternidad</span></li>
+        <li><span class="bn-ico"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M24 20v-6h10v6"/><rect x="15" y="20" width="28" height="32" rx="7" fill="currentColor"/><path d="M29 29v14M22 36h14" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M43 30h4a6 6 0 016 6v12a6 6 0 01-6 6h-2"/></svg></span><span class="bn-lbl">Terapia intensiva</span></li>
+        <li><span class="bn-ico"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M8 44h48M14 44v9M50 44v9"/><circle fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" cx="15" cy="37" r="3.5"/><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M20 39h26"/><circle fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" cx="38" cy="12" r="4.5"/><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M37 17l-3 11M35 21l-7 8M35 21l4 9M34 28l-4 8M34 28l6 8"/></svg></span><span class="bn-lbl">Fisioterapia</span></li>
+        <li><span class="bn-ico"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M8 20h30v26H8zM38 28h9l7 9v9H38"/><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M23 26v14M16 33h14"/><circle fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" cx="17" cy="47" r="4.5"/><circle fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" cx="46" cy="47" r="4.5"/><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M42 28v9h12"/></svg></span><span class="bn-lbl">Ambulancia</span></li>
+      </ul>
+  <p class="bn-note">Acceso al <strong>Sanatorio Santa Bárbara</strong> y prestadores <strong>habilitados por SIME</strong>, según el plan contratado.</p>
 </div></section>
 
 <section class="pl-help" aria-labelledby="pl-help-t"><div class="wrap">
@@ -1162,7 +1173,7 @@
                   </ul>
       </nav>
       <p class="ft-copy">© 2026 SIME Medicina Prepaga. Todos los derechos reservados.</p>
-      <p class="ft-dev">Desarrollado por Vector <span class="ft-ver">· v0.9.32-sin-rutas</span></p>
+      <p class="ft-dev">Desarrollado por Vector <span class="ft-ver">· v0.9.33-cotizar-comparar</span></p>
       <span class="trace-cross"><span class="sime-tag" data-sime="SIME-31">SIME-31 diseño adaptable</span><span class="sime-tag" data-sime="SIME-32">SIME-32 accesibilidad</span><span class="sime-tag" data-sime="SIME-33">SIME-33 velocidad</span></span>
     </div>
   </div>
