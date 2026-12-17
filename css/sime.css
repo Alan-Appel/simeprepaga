@@ -1440,3 +1440,39 @@ a.ft-backing-logo:hover { opacity: 1; }
 .mobile-menu nav li.mm-sub a { padding-left: var(--s-24); font-size: var(--fs-16); color: var(--ink-2); }
 .mobile-menu nav li.mm-sub a::before { content: ""; width: 10px; height: 10px; margin-right: 10px; border-left: 2px solid var(--line-strong); border-bottom: 2px solid var(--line-strong); border-bottom-left-radius: 3px; transform: translateY(-3px); }
 .mobile-menu nav li.mm-sub a { justify-content: flex-start; }
+
+/* v0.9.36 · Botón flotante de WhatsApp con el isotipo de SIME. */
+.wa-float { position: fixed; right: max(20px, env(safe-area-inset-right)); bottom: max(20px, env(safe-area-inset-bottom)); z-index: 70; display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.wa-float-btn { position: relative; display: block; width: 60px; height: 60px; border-radius: 50%; background: #25D366; color: #fff; box-shadow: 0 14px 30px -10px rgba(18,94,55,.65), 0 0 0 4px rgba(255,255,255,.9); perspective: 400px; }
+.wa-float-btn::after { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid #25D366; animation: wa-ring 2.8s ease-out infinite; pointer-events: none; }
+.wa-float-face { position: absolute; inset: 0; display: grid; place-items: center; border-radius: 50%; backface-visibility: hidden; transition: transform .5s cubic-bezier(.2,.8,.2,1); }
+.wa-float-face svg { width: 32px; height: 32px; }
+.wa-float-face.is-sime { background: #fff; transform: rotateY(180deg); }
+.wa-float-face.is-sime img { width: 36px; height: 36px; object-fit: contain; }
+.wa-float:hover .wa-float-face.is-wa, .wa-float:focus-visible .wa-float-face.is-wa { transform: rotateY(-180deg); }
+.wa-float:hover .wa-float-face.is-sime, .wa-float:focus-visible .wa-float-face.is-sime { transform: rotateY(0); }
+.wa-float-badge { position: absolute; right: -2px; top: -4px; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: #fff; box-shadow: 0 4px 10px -4px rgba(34,58,121,.5); transition: opacity .3s; }
+.wa-float-badge img { width: 17px; height: 17px; object-fit: contain; }
+.wa-float:hover .wa-float-badge { opacity: 0; }
+.wa-float-tip { display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 999px; background: #fff; color: var(--sime-blue); font-size: 14.5px; white-space: nowrap; box-shadow: 0 14px 32px -16px rgba(34,58,121,.55); border: 1px solid #E7E7ED; opacity: 0; transform: translateX(10px); pointer-events: none; transition: opacity .3s, transform .3s; animation: wa-tip 6s 1.6s ease both; }
+.wa-float-tip img { width: 22px; height: 22px; object-fit: contain; }
+.wa-float:hover .wa-float-tip, .wa-float:focus-visible .wa-float-tip { opacity: 1; transform: none; animation: none; }
+.wa-float:focus-visible { outline: none; }
+.wa-float:focus-visible .wa-float-btn { outline: 3px solid var(--focus); outline-offset: 4px; }
+.wa-float-face.is-wa { animation: wa-flip-a 9s 4s ease-in-out infinite; }
+.wa-float-face.is-sime { animation: wa-flip-b 9s 4s ease-in-out infinite; }
+.wa-float:hover .wa-float-face, .wa-float:focus-visible .wa-float-face { animation: none; }
+@keyframes wa-flip-a { 0%, 70%, 100% { transform: rotateY(0); } 76%, 94% { transform: rotateY(-180deg); } }
+@keyframes wa-flip-b { 0%, 70%, 100% { transform: rotateY(180deg); } 76%, 94% { transform: rotateY(0); } }
+@keyframes wa-ring { 0% { transform: scale(1); opacity: .7; } 80%, 100% { transform: scale(1.45); opacity: 0; } }
+@keyframes wa-tip { 0% { opacity: 0; transform: translateX(10px); } 8%, 85% { opacity: 1; transform: none; } 100% { opacity: 0; transform: translateX(10px); } }
+@media (max-width: 620px) {
+  .wa-float { right: 14px; bottom: 14px; }
+  .wa-float-btn { width: 54px; height: 54px; }
+  .wa-float-tip { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wa-float-btn::after, .wa-float-tip, .wa-float-face { animation: none !important; }
+  .wa-float-face { transition: none; }
+}
+@media print { .wa-float { display: none; } }
