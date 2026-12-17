@@ -2,9 +2,9 @@
    Tema único claro, elegido a propósito: el sitio institucional final será claro y el prototipo evalúa esa identidad. */
 /* Respaldo con métricas ajustadas: evita que el texto salte al cargar la fuente (CLS). */
 @font-face { font-family: 'Source Sans 3 fallback'; src: local('Arial'), local('Liberation Sans'), local('Helvetica'); size-adjust: 90%; ascent-override: 109%; descent-override: 30%; line-gap-override: 0%; }
-@font-face { font-family: 'Source Sans 3'; font-style: normal; font-weight: 400; font-display: swap; src: url('../fonts/source-sans-3-latin-400-normal.woff2') format('woff2'); }
-@font-face { font-family: 'Source Sans 3'; font-style: normal; font-weight: 600; font-display: swap; src: url('../fonts/source-sans-3-latin-600-normal.woff2') format('woff2'); }
-@font-face { font-family: 'Source Sans 3'; font-style: normal; font-weight: 700; font-display: swap; src: url('../fonts/source-sans-3-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Source Sans 3'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/source-sans-3-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Source Sans 3'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/source-sans-3-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Source Sans 3'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/source-sans-3-latin-700-normal.woff2') format('woff2'); }
 
 :root {
   color-scheme: light;
@@ -579,7 +579,7 @@ textarea:focus-visible, input[type="number"]:focus-visible { outline: 3px solid 
    oficial de SIME (paleta, arcos, tarjetas redondeadas, etiquetas, íconos
    en círculo). Solo capa visual: no cambia estructura ni flujos.
    ===================================================================== */
-@font-face { font-family: 'Manrope'; font-style: normal; font-weight: 200 800; font-display: swap; src: url('../fonts/manrope-latin-wght-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Manrope'; font-style: normal; font-weight: 200 800; font-display: swap; src: url('/fonts/manrope-latin-wght-normal.woff2') format('woff2'); }
 :root {
   /* Paleta secundaria oficial (muestrario de la campaña "Si me importa, lo cuido") */
   --sime-olive: #798D5E;   /* línea Elite */
@@ -1516,3 +1516,47 @@ a.ft-backing-logo:hover { opacity: 1; }
   .cer-doc { grid-template-columns: 88px minmax(0, 1fr); gap: 18px; padding: 22px 20px; }
   .cer-doc-photo { width: 88px; height: 88px; }
 }
+
+/* v0.9.39 · Campaña flotante con video (partials/campania-flotante) */
+.camp { position: fixed; left: 24px; bottom: 24px; z-index: 60; transform: translateY(calc(100% + 40px)); opacity: 0; transition: transform .6s cubic-bezier(.2,.8,.2,1), opacity .45s ease; }
+.camp.is-in { transform: none; opacity: 1; }
+.camp.is-out { transform: translateY(calc(100% + 40px)); opacity: 0; transition-duration: .3s; }
+.camp-card { position: relative; width: 160px; height: 240px; border-radius: 18px; overflow: hidden; background: #1E3976; box-shadow: 0 18px 40px -12px rgba(16, 32, 72, .55), 0 0 0 1px rgba(255,255,255,.08) inset; }
+.camp-poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.camp-card::after { content: ""; position: absolute; inset: 40% 0 0; background: linear-gradient(180deg, rgba(30,57,118,0) 0%, rgba(30,57,118,.85) 55%, #1E3976 100%); pointer-events: none; }
+.camp-play { position: absolute; left: 50%; top: 38%; z-index: 2; width: 48px; height: 48px; margin: -24px 0 0 -24px; display: grid; place-items: center; border: 2px solid rgba(255,255,255,.9); border-radius: 50%; background: rgba(15, 30, 70, .35); color: #fff; cursor: pointer; backdrop-filter: blur(2px); transition: transform .2s ease, background .2s ease; }
+.camp-play svg { width: 22px; height: 22px; margin-left: 2px; }
+.camp-play:hover, .camp-play:focus-visible { transform: scale(1.08); background: rgba(15, 30, 70, .6); }
+.camp-foot { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 2px 6px; padding: 0 12px 16px; color: #fff; text-decoration: none; }
+.camp-eyebrow { grid-column: 1 / -1; display: flex; align-items: center; gap: 6px; font: 800 .625rem/1 var(--font-display); letter-spacing: .14em; text-transform: uppercase; color: #BFE7DA; }
+.camp-eyebrow::after { content: ""; width: 18px; height: 1.5px; background: currentColor; }
+.camp-title { font: 800 1rem/1.12 var(--font-display); letter-spacing: -.01em; }
+.camp-arrow { width: 30px; height: 30px; display: grid; place-items: center; border: 1.5px solid rgba(255,255,255,.85); border-radius: 50%; transition: background .2s ease, color .2s ease; }
+.camp-arrow svg { width: 15px; height: 15px; }
+.camp-foot:hover .camp-arrow, .camp-foot:focus-visible .camp-arrow { background: #fff; color: #1E3976; }
+.camp-wave { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1; width: 100%; height: 26px; pointer-events: none; }
+.camp-close { position: absolute; top: -10px; right: -10px; z-index: 3; width: 28px; height: 28px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; background: #fff; color: #1E3976; box-shadow: 0 4px 12px rgba(16, 32, 72, .3); cursor: pointer; }
+.camp-close svg { width: 14px; height: 14px; }
+.camp-close::before { content: ""; position: absolute; inset: -8px; } /* área táctil de 44 px */
+.camp-mini { display: none; }
+.camp-dlg { width: min(400px, 92vw); max-height: 94vh; padding: 0; border: 0; border-radius: 22px; background: #0F1E46; color: #fff; overflow: visible; }
+.camp-dlg::backdrop { background: rgba(8, 16, 40, .72); backdrop-filter: blur(3px); }
+.camp-dlg-box { position: relative; display: grid; gap: 14px; padding: 14px; }
+.camp-video { display: block; width: 100%; height: auto; max-height: calc(94vh - 110px); aspect-ratio: 9 / 16; border-radius: 14px; background: #000; object-fit: contain; }
+.camp-dlg-close { position: absolute; top: -14px; right: -14px; z-index: 2; width: 40px; height: 40px; display: grid; place-items: center; border: 0; border-radius: 50%; background: #fff; color: #1E3976; box-shadow: 0 6px 18px rgba(0,0,0,.35); cursor: pointer; }
+.camp-dlg-close svg { width: 18px; height: 18px; }
+.camp-dlg-cta { justify-content: center; }
+@media (max-width: 720px) {
+  .camp { left: 12px; bottom: 16px; }
+  .camp-card { display: none; }
+  .camp-mini { display: flex; align-items: center; gap: 10px; max-width: 210px; padding: 5px 16px 5px 5px; border: 0; border-radius: 999px; background: #1E3976; color: #fff; text-align: left; box-shadow: 0 12px 28px -10px rgba(16, 32, 72, .6); cursor: pointer; }
+  .camp-mini-img { position: relative; flex: none; width: 46px; height: 46px; border-radius: 50%; overflow: hidden; }
+  .camp-mini-img img { width: 100%; height: 100%; object-fit: cover; }
+  .camp-mini-img svg { position: absolute; inset: 0; margin: auto; width: 22px; height: 22px; color: #fff; filter: drop-shadow(0 1px 3px rgba(0,0,0,.6)); }
+  .camp-mini-txt { display: grid; font: 800 .8125rem/1.15 var(--font-display); white-space: nowrap; }
+  .camp-mini-txt small { font-size: .625rem; letter-spacing: .14em; text-transform: uppercase; color: #BFE7DA; }
+  .camp-close { top: -8px; right: -8px; width: 24px; height: 24px; }
+  .camp-dlg-close { top: 8px; right: 8px; }
+}
+@media (prefers-reduced-motion: reduce) { .camp, .camp.is-in, .camp.is-out { transition: opacity .2s linear; transform: none; } }
+@media print { .camp, .camp-dlg { display: none !important; } }

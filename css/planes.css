@@ -1027,3 +1027,14 @@ a.cl-cover:focus-visible { outline: 3px solid var(--sime-green, #57BC9F); outlin
 .cx-solo-item { padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: #FBFAFC; }
 .cx-solo-k { margin: 0 0 6px; font-size: 14.5px; font-weight: 700; color: var(--ink); }
 @media (max-width: 760px) { .cx-solo { display: block; } .cx-solo-t { margin-top: 0; } .cx-solo-cols { gap: 10px; } .cx-solo-col { padding: 0; } .cx-solo-item { padding: 12px; } }
+
+/* v0.9.39 · Video fijo de campaña en la página del plan */
+.camp-plan-grid { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: clamp(28px, 5vw, 72px); align-items: center; max-width: 920px; }
+.camp-plan-video { margin: 0; }
+.camp-plan-video video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 22px; background: #0F1E46; object-fit: cover; box-shadow: 0 24px 50px -24px rgba(16, 32, 72, .55); }
+.camp-plan-copy h2 { margin: 0 0 14px; }
+.camp-plan-copy p { color: var(--ink-2); line-height: 1.65; max-width: 46ch; }
+@media (max-width: 760px) {
+  .camp-plan-grid { grid-template-columns: minmax(0, 1fr); }
+  .camp-plan-video { max-width: 300px; margin-inline: auto; }
+}
