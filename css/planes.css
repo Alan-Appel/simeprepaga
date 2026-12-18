@@ -1053,3 +1053,8 @@ a.cl-cover:focus-visible { outline: 3px solid var(--sime-green, #57BC9F); outlin
   .bn-ico svg { width: 66%; }
   .bn-lbl { min-height: 44px; border-radius: 9px; }
 }
+
+/* v0.9.43 · Mini portada del folleto: al pasar el puntero el nombre del plan se pinta de verde (antes heredaba el azul oscuro de a:hover y no se veía) */
+a.cl-cover:hover, a.cl-cover:focus-visible { color: #fff; }
+.cl-cover-name { color: #fff; transition: color .2s ease; }
+a.cl-cover:hover .cl-cover-name, a.cl-cover:focus-visible .cl-cover-name { color: #7FD8BE; }
