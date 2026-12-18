@@ -1566,3 +1566,7 @@ a.ft-backing-logo:hover { opacity: 1; }
 .brand img { height: 58px; }
 @media (max-width: 640px) { .site-header .wrap { min-height: 68px; } .brand img { height: 44px; } }
 @media (max-width: 359px) { .brand img { width: 112px; height: auto; } }
+
+/* v0.9.41 · Logo claro oficial del Sanatorio Santa Bárbara en el pie (pasado por Alan, 18/12/2026) */
+.ft-backing-logo, .ft-backing-logo img { height: 44px; }
+a.ft-backing-logo { opacity: 1; }
