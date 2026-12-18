@@ -1038,3 +1038,18 @@ a.cl-cover:focus-visible { outline: 3px solid var(--sime-green, #57BC9F); outlin
   .camp-plan-grid { grid-template-columns: minmax(0, 1fr); }
   .camp-plan-video { max-width: 300px; margin-inline: auto; }
 }
+
+/* v0.9.42 · Beneficios SIME más fieles al folleto impreso: íconos grandes de línea azul en recuadros claros casi cuadrados, rótulo en recuadro lila */
+.bn { --bn-tile: #F1F1F5; }
+.bn-grid { gap: 22px 18px; }
+.bn-grid li { gap: 12px; }
+.bn-ico { aspect-ratio: 1.12; background: var(--bn-tile); border: 0; border-radius: 16px; box-shadow: none; color: #27346E; }
+.bn-ico svg { width: 62%; max-width: 132px; height: auto; aspect-ratio: 1; }
+.bn-grid li:hover .bn-ico { transform: translateY(-3px); box-shadow: 0 14px 28px -20px rgba(34,58,121,.45); }
+.bn-lbl { min-height: 58px; border-radius: 12px; background: #D9DDF0; color: #27346E; font-weight: 700; }
+@media (max-width: 640px) {
+  .bn-grid { gap: 12px 10px; }
+  .bn-ico { aspect-ratio: 1; border-radius: 12px; }
+  .bn-ico svg { width: 66%; }
+  .bn-lbl { min-height: 44px; border-radius: 9px; }
+}
