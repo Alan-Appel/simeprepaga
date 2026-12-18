@@ -2,9 +2,9 @@
    Tema único claro, elegido a propósito: el sitio institucional final será claro y el prototipo evalúa esa identidad. */
 /* Respaldo con métricas ajustadas: evita que el texto salte al cargar la fuente (CLS). */
 @font-face { font-family: 'Source Sans 3 fallback'; src: local('Arial'), local('Liberation Sans'), local('Helvetica'); size-adjust: 90%; ascent-override: 109%; descent-override: 30%; line-gap-override: 0%; }
-@font-face { font-family: 'Source Sans 3'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/source-sans-3-latin-400-normal.woff2') format('woff2'); }
-@font-face { font-family: 'Source Sans 3'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/source-sans-3-latin-600-normal.woff2') format('woff2'); }
-@font-face { font-family: 'Source Sans 3'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/source-sans-3-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Source Sans 3'; font-style: normal; font-weight: 400; font-display: swap; src: url('../fonts/source-sans-3-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Source Sans 3'; font-style: normal; font-weight: 600; font-display: swap; src: url('../fonts/source-sans-3-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Source Sans 3'; font-style: normal; font-weight: 700; font-display: swap; src: url('../fonts/source-sans-3-latin-700-normal.woff2') format('woff2'); }
 
 :root {
   color-scheme: light;
@@ -579,7 +579,7 @@ textarea:focus-visible, input[type="number"]:focus-visible { outline: 3px solid 
    oficial de SIME (paleta, arcos, tarjetas redondeadas, etiquetas, íconos
    en círculo). Solo capa visual: no cambia estructura ni flujos.
    ===================================================================== */
-@font-face { font-family: 'Manrope'; font-style: normal; font-weight: 200 800; font-display: swap; src: url('/fonts/manrope-latin-wght-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Manrope'; font-style: normal; font-weight: 200 800; font-display: swap; src: url('../fonts/manrope-latin-wght-normal.woff2') format('woff2'); }
 :root {
   /* Paleta secundaria oficial (muestrario de la campaña "Si me importa, lo cuido") */
   --sime-olive: #798D5E;   /* línea Elite */
@@ -1560,3 +1560,9 @@ a.ft-backing-logo:hover { opacity: 1; }
 }
 @media (prefers-reduced-motion: reduce) { .camp, .camp.is-in, .camp.is-out { transition: opacity .2s linear; transform: none; } }
 @media print { .camp, .camp-dlg { display: none !important; } }
+
+/* v0.9.40 · Logo de SIME más grande en el encabezado (pedido de Alan, 18/12/2026) */
+.site-header .wrap { min-height: 84px; }
+.brand img { height: 58px; }
+@media (max-width: 640px) { .site-header .wrap { min-height: 68px; } .brand img { height: 44px; } }
+@media (max-width: 359px) { .brand img { width: 112px; height: auto; } }
