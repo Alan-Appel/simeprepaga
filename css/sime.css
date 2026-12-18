@@ -1570,3 +1570,61 @@ a.ft-backing-logo:hover { opacity: 1; }
 /* v0.9.41 · Logo claro oficial del Sanatorio Santa Bárbara en el pie (pasado por Alan, 18/12/2026) */
 .ft-backing-logo, .ft-backing-logo img { height: 44px; }
 a.ft-backing-logo { opacity: 1; }
+
+/* v0.9.46 · CER: secciones más limpias y coherentes con el resto del sitio; contenido acotado al ancho del sitio a cualquier zoom */
+.cer-eyebrow { color: var(--ok-ink); letter-spacing: .12em; }
+.cer-doc-role, .cer-doc-profile h4 { color: var(--ok-ink); }
+.cer-sec h2, .cer-uro h2, .cer-cover h2 { font-weight: 800; font-size: clamp(1.75rem, 1.2rem + 1.5vw, 2.5rem); letter-spacing: -.025em; color: var(--sime-blue); }
+.cer-ico { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border-radius: 12px; background: #E8F5F0; color: var(--ok-ink); }
+.cer-ico svg { width: 24px; height: 24px; }
+/* Portada: tarjeta dentro del ancho del sitio, alto acotado */
+.cer-hero.is-studio { background: transparent; padding: clamp(16px, 2vw, 28px) 0 0; overflow: visible; }
+.cer-hero.is-studio .cer-hero-grid { position: relative; overflow: hidden; border-radius: 28px; background: radial-gradient(120% 140% at 85% 30%, #8A9094 0%, #6E7479 45%, #50565B 100%); min-height: 0; height: clamp(360px, 32vw, 460px); }
+.cer-hero.is-studio .cer-hero-copy { min-height: 0; height: 100%; max-width: 46%; padding: 0 clamp(24px, 3vw, 40px); }
+.cer-hero.is-studio .cer-hero-logo { width: clamp(200px, 18vw, 260px); }
+.cer-hero-photo.is-robot { width: 60%; }
+/* Qué es CER */
+.cer-intro { padding-bottom: clamp(56px, 6vw, 88px); }
+.cer-intro-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(24px, 5vw, 72px); }
+.cer-pillars { list-style: none; margin: clamp(36px, 4vw, 52px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.cer-pillars li { display: grid; gap: 6px; align-content: start; padding: 22px; border: 1px solid var(--line, #E4E8F0); border-radius: 18px; background: #fff; }
+.cer-pillars .cer-ico { margin-bottom: 8px; }
+.cer-pillars strong { font: 800 1.0625rem/1.25 var(--font-display); color: var(--sime-blue); }
+.cer-pillars li > span:last-child { font-size: .9375rem; line-height: 1.5; color: var(--ink-2); }
+/* Urología: tarjeta con foto contenida y servicios en dos columnas */
+.cer-uro { background: var(--surface-2); padding: clamp(56px, 6vw, 88px) 0; }
+.cer-uro-card { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(24px, 4vw, 56px); align-items: center; padding: clamp(16px, 2vw, 24px); border-radius: 28px; background: #fff; box-shadow: 0 24px 50px -36px rgba(16, 32, 72, .35); }
+.cer-uro-photo { aspect-ratio: 4 / 4.4; max-height: 520px; border-radius: 20px; }
+.cer-uro-body { padding: clamp(8px, 1.5vw, 20px) clamp(4px, 1.5vw, 24px) clamp(8px, 1.5vw, 20px) 0; }
+.cer-services { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.cer-services li { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 10px; align-items: start; padding: 12px 14px; border-radius: 14px; background: var(--surface-2); font-size: .9375rem; line-height: 1.4; color: var(--ink-2); }
+.cer-services strong { color: var(--ink); }
+.cer-services svg { width: 22px; height: 22px; padding: 3px; border-radius: 50%; background: #DDF1E9; color: var(--ok-ink); }
+/* Red asistencial: tarjeta con logo y servicios del sanatorio */
+.cer-integ-card { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(24px, 4vw, 56px); align-items: center; padding: clamp(28px, 3.5vw, 48px); border: 1px solid var(--line, #E4E8F0); border-radius: 28px; background: linear-gradient(160deg, #fff 0%, #F5F7FB 100%); }
+.cer-integ-logo { display: block; height: 52px; width: auto; margin-bottom: 22px; }
+.cer-integ-text { margin: 14px 0 0; font-size: 1rem; line-height: 1.65; color: var(--ink-2); }
+.cer-integ .cer-links { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; }
+.cer-integ-kicker { margin: 0 0 14px; font-weight: 700; color: var(--ink); }
+.cer-tiles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.cer-tiles li { display: flex; gap: 14px; align-items: center; padding: 16px; border-radius: 16px; background: #fff; border: 1px solid var(--line, #E4E8F0); font-size: .9375rem; line-height: 1.4; font-weight: 600; color: var(--ink); }
+@media (max-width: 1100px) {
+  .cer-pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 900px) {
+  .cer-hero.is-studio .cer-hero-grid { height: auto; }
+  .cer-hero.is-studio .cer-hero-copy { max-width: none; height: auto; padding: 48px 24px 8px; }
+  .cer-hero-photo.is-robot { width: auto; }
+  .cer-intro-grid, .cer-uro-card, .cer-integ-card { grid-template-columns: minmax(0, 1fr); }
+  .cer-uro-photo { aspect-ratio: 16 / 10; }
+  .cer-uro-body { padding: 4px 8px 12px; }
+}
+@media (max-width: 640px) {
+  .cer-pillars, .cer-services, .cer-tiles { grid-template-columns: minmax(0, 1fr); }
+  .cer-pillars li { grid-template-columns: 44px minmax(0, 1fr); column-gap: 14px; padding: 16px; }
+  .cer-pillars .cer-ico { grid-row: span 2; margin: 0; }
+  .cer-integ-card { padding: 24px 20px; }
+}
+.cer-hero.is-studio .cer-hero-grid { max-width: 1280px; width: calc(100% - var(--gutter-l) - var(--gutter-r)); padding-left: 0; padding-right: 0; }
+.cer-ico svg { width: 26px; height: 26px; }
+@media (max-width: 900px) { .cer-hero.is-studio .cer-hero-grid { border-radius: 22px; } }
