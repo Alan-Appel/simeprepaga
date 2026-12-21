@@ -523,7 +523,7 @@
 .i2-laptop-tiles svg { width: 18px; height: 18px; color: #223A79; }
 .i2-laptop-base { height: 14px; margin: 0 -9%; border-radius: 0 0 14px 14px; background: linear-gradient(180deg, #D9DCE2 0%, #B7BBC3 100%); box-shadow: 0 16px 24px -14px rgba(24,33,58,.5); position: relative; }
 .i2-laptop-base::before { content: ""; position: absolute; left: 50%; top: 0; width: 18%; height: 5px; margin-left: -9%; border-radius: 0 0 6px 6px; background: #A8ACB4; }
-@media (max-width: 1240px) {
+@media (max-width: 1000px) {
   .i2-tool { grid-template-columns: minmax(0, 1fr); padding: 36px; min-height: 0; }
   .i2-fan { height: 300px; margin-top: 8px; }
   .i2-fan-card { left: calc(50% - 160px); }
@@ -560,7 +560,7 @@
 .i2-fan-card.c1 em { font-size: .5rem; }
 .i2-laptop { margin-right: -12px; }
 .i2-contact { padding-bottom: 48px; }
-@media (max-width: 1240px) { .i2-fan-card { left: calc(50% - 150px); } }
+@media (max-width: 1000px) { .i2-fan-card { left: calc(50% - 150px); } }
 @media (max-width: 760px) {
   .i2-fan-card { left: calc(50% - 140px); width: 122px; height: 186px; }
   .i2-fan-card.c1 { width: 140px; height: 214px; }
@@ -568,7 +568,7 @@
   .i2-fan-card.c3 { transform: translateX(96px) rotate(11deg); }
   .i2-fan-card.c4 { transform: translateX(138px) rotate(17deg); }
 }
-@media (min-width: 1241px) {
+@media (min-width: 1001px) {
   .i2-tool { grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr); }
   .i2-tool--cartilla { padding-right: 28px; }
   .i2-laptop { margin-right: 0; }
@@ -632,7 +632,7 @@
 .i2-asesor .asesor-qr { width: 84px; height: 84px; padding: 7px; }
 .i2-asesor .asesor-t { font-size: 1rem; }
 .i2-asesor .asesor-t svg { width: 28px; height: 28px; }
-@media (max-width: 1180px) { .i2-asesor { display: none; } }
+@media (max-width: 1000px) { .i2-asesor { display: none; } }
 
 /* v0.9.47 · Atención móvil (reemplaza «Explorá nuestros planes») */
 .i2-tool--movil { background: linear-gradient(145deg, #F1F4FB 0%, #EEF2FA 55%, #EAF1F7 100%); }
@@ -650,7 +650,7 @@
 .i2-movil-floor { position: absolute; left: -10%; right: -10%; bottom: 4%; height: 22%; background: radial-gradient(ellipse at 50% 50%, rgba(34,58,121,.10), transparent 70%); }
 .i2-tool--movil:hover .i2-movil-gema { transform: translateX(-6px); }
 .i2-tool--movil:hover .i2-movil-sb { transform: translateX(6px); }
-@media (max-width: 1240px) {
+@media (max-width: 1000px) {
   .i2-movil { min-height: 0; aspect-ratio: 16 / 9; margin-top: 18px; }
   .i2-movil-sb { right: 2%; top: 0; width: 70%; }
   .i2-movil-gema { left: 2%; bottom: 2%; width: 40%; }
@@ -681,13 +681,35 @@
 .i2-phone-btn { position: relative; z-index: 1; margin-top: 2px; padding: 9px; border-radius: 999px; background: #57BC9F; color: #fff; text-align: center; font: 800 .625rem/1 var(--font-display); }
 .i2-tool--cartilla:hover .i2-phone { transform: perspective(1200px) rotateY(-6deg) rotateX(2deg) rotate(1deg) translateY(-4px); }
 .i2-phone { transition: transform .35s ease; }
-@media (min-width: 1241px) { .i2-tool--cartilla { grid-template-columns: minmax(0, 1fr) auto; padding-right: 48px; } }
-@media (max-width: 1240px) { .i2-phone { margin-top: 16px; } }
+@media (min-width: 1001px) { .i2-tool--cartilla { grid-template-columns: minmax(0, 1fr) auto; padding-right: 48px; } }
+@media (max-width: 1000px) { .i2-phone { margin-top: 16px; } }
 @media (max-width: 640px) { .i2-phone { width: 196px; } }
 @media (prefers-reduced-motion: reduce) { .i2-phone { transition: none; } }
 .i2-phone { width: 200px; }
 .i2-phone-screen { aspect-ratio: 9 / 16.6; }
 .i2-movil-gema { width: 58%; }
-@media (max-width: 1240px) { .i2-movil-gema { width: 44%; } }
+@media (max-width: 1000px) { .i2-movil-gema { width: 44%; } }
 @media (max-width: 640px) { .i2-phone { width: 190px; } .i2-movil-gema { width: 54%; } }
-@media (max-width: 1240px) { .i2-movil { align-self: start; width: 100%; } }
+@media (max-width: 1000px) { .i2-movil { align-self: start; width: 100%; } }
+
+/* v0.9.50 · Anchos intermedios (notebooks con escala 125 %: ~1000-1240 px) conservan el diseño de escritorio */
+@media (min-width: 1001px) and (max-width: 1240px) {
+  .i2-contact-card { gap: 24px; padding: 22px 28px; }
+  .i2-contact-logo { width: 120px; }
+  .i2-contact-list { gap: 26px; }
+  .i2-contact-list li + li { padding-left: 26px; }
+  .i2-contact-list .num { font-size: clamp(1.25rem, .6rem + 1.1vw, 1.5rem); }
+  .i2-asesor { padding-left: 24px; gap: 12px; }
+  .i2-asesor .asesor-qr { width: 72px; height: 72px; padding: 6px; }
+  .i2-asesor .asesor-t { font-size: .875rem; }
+  .i2-tool { padding: 32px 0 32px 32px; gap: 8px; min-height: 400px; }
+  .i2-tool h3 { font-size: clamp(1.5rem, .9rem + 1.1vw, 2rem); }
+  .i2-tool-copy p { font-size: 1rem; }
+  .i2-tool--cartilla { padding-right: 28px; }
+  .i2-movil { min-height: 280px; }
+}
+@media (min-width: 1001px) and (max-width: 1240px) {
+  .i2-tool { min-height: 0; }
+  .i2-tool--cartilla { padding-right: 40px; }
+  .i2-phone { width: 200px; zoom: .8; }
+}
