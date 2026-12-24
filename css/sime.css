@@ -1799,8 +1799,6 @@ a.ft-backing-logo { opacity: 1; }
 .gm-c.is-dia.is-on { color: #145c49; font-weight: 800; }
 .gm-row:not(.gm-head):hover { background: #FAFBFD; }
 .gm-row:not(.gm-head):hover .gm-c.is-dia { background: #E8F6F0; }
-.gm-group { margin: 0; padding: 10px 24px; border-top: 1px solid #eef1f6; background: #fff; font: 800 .75rem/1 var(--font-display); letter-spacing: .1em; text-transform: uppercase; color: #1f7a62; }
-.gm-group span::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 8px; border-radius: 50%; background: #57BC9F; vertical-align: 1px; }
 .gm-grid.has-dia .gm-c:not(.is-dia) { opacity: .55; }
 
 @media (max-width: 760px) {
@@ -1813,5 +1811,28 @@ a.ft-backing-logo { opacity: 1; }
   .gm-c:not(.is-on) { display: none; }
   .gm-grid.has-dia .gm-c.is-dia { background: #E4F4EE; }
   .gm-grid.has-dia .gm-c:not(.is-dia) { opacity: .6; }
-  .gm-group { padding: 10px 2px 0; border: 0; background: transparent; }
+  .gm-group { display: block; padding: 14px 2px 2px; border: 0; background: transparent; }
+  .gm-group .gm-c { display: none; }
+  .gm-group-t { padding: 0; border: 0; }
+}
+
+/* v0.9.56 · separador mañana/tarde con el lenguaje de la marca */
+.gm-group { border-top: 1px solid #e3e8f0; }
+.gm-group .gm-c { padding: 0; }
+.gm-group-t { display: flex; align-items: baseline; gap: 12px; padding: 22px 12px 12px 24px; border-left: 4px solid #57BC9F; }
+.gm-group-t strong { font: 800 1.1875rem/1.2 var(--font-display); letter-spacing: -.02em; color: var(--sime-blue); }
+.gm-group-t span { font-size: .875rem; color: var(--ink-2); }
+.gm-grid.has-dia .gm-group .gm-c:not(.is-dia) { opacity: 1; }
+.gm-row.gm-group:hover { background: transparent; }
+.gm-row.gm-group:hover .gm-c.is-dia { background: #F1FAF6; }
+@media (max-width: 760px) {
+  .gm-group { border: 0; }
+  .gm-group-t { padding: 16px 2px 2px 12px; border-left-width: 3px; }
+  .gm-group-t strong { font-size: 1.0625rem; }
+}
+@media (min-width: 761px) {
+  .gm-group > * { grid-row: 1; }
+  .gm-group .gm-c:nth-child(2) { grid-column: 2; } .gm-group .gm-c:nth-child(3) { grid-column: 3; } .gm-group .gm-c:nth-child(4) { grid-column: 4; }
+  .gm-group .gm-c:nth-child(5) { grid-column: 5; } .gm-group .gm-c:nth-child(6) { grid-column: 6; } .gm-group .gm-c:nth-child(7) { grid-column: 7; }
+  .gm-group-t { grid-column: 1 / -1; position: relative; z-index: 1; white-space: nowrap; }
 }

@@ -138,15 +138,20 @@
     });
     n = vis.length;
     var order = rows.slice().sort(dia ? function (a, b) { return start(a) - start(b) || a.dataset.i - b.dataset.i; } : function (a, b) { return a.dataset.i - b.dataset.i; });
-    var tramo = null;
+    var tramo = null, cuenta = {};
+    if (dia) vis.forEach(function (r) { var k = start(r) < 12 * 60 ? 'm' : 't'; cuenta[k] = (cuenta[k] || 0) + 1; });
+    var dias = ['Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
     grid.appendChild(grid.querySelector('.gm-head'));
     order.forEach(function (r) {
       if (dia && !r.hidden) {
-        var tr = start(r) < 12 * 60 ? 'Mañana' : 'Tarde';
-        if (tr !== tramo) {
-          tramo = tr;
-          var g = document.createElement('p'); g.className = 'gm-group'; g.setAttribute('role', 'row');
-          g.innerHTML = '<span role="cell">' + dia + ' · ' + tr.toLowerCase() + '</span>';
+        var k = start(r) < 12 * 60 ? 'm' : 't';
+        if (k !== tramo) {
+          tramo = k;
+          var g = document.createElement('div'); g.className = 'gm-row gm-group'; g.setAttribute('role', 'row');
+          var c = cuenta[k];
+          var h = '<div class="gm-group-t" role="cell"><strong>' + dia + (k === 'm' ? ' por la mañana' : ' por la tarde') + '</strong><span>' + c + (c === 1 ? ' profesional' : ' profesionales') + '</span></div>';
+          dias.forEach(function (d) { h += '<div class="gm-c' + (d === dia ? ' is-dia' : '') + '" role="cell" aria-hidden="true"></div>'; });
+          g.innerHTML = h;
           grid.appendChild(g);
         }
       }
