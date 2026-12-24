@@ -1776,3 +1776,42 @@ a.ft-backing-logo { opacity: 1; }
 @media (max-width: 1000px) { .gb { --pw: min(460px, calc(100vw - 2 * var(--gutter, 16px) - 120px), calc((100svh - 230px) * .718)); } }
 @media (max-width: 640px) { .gb { --pw: calc(100vw - 32px); } }
 @media (prefers-reduced-motion: reduce) { .gb-book, .gb-leaf { transition: none; } }
+
+/* v0.9.55 · Guía Médica: resultados como grilla semanal (un profesional por fila) */
+.gm-results { max-width: 1120px; margin: 28px auto 0; }
+.gm-grid { border: 1px solid #e3e8f0; border-radius: 20px; background: #fff; clip-path: inset(0 round 20px); }
+.gm-row { display: grid; grid-template-columns: minmax(220px, 1.6fr) repeat(6, minmax(0, 1fr)); align-items: center; border-top: 1px solid #eef1f6; }
+.gm-row[hidden] { display: none; }
+.gm-head { border-top: 0; background: #F6F8FB; }
+.gm-head span { padding: 14px 12px; font: 800 .75rem/1 var(--font-display); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); text-align: center; }
+.gm-head span:first-child { padding-left: 24px; text-align: left; }
+.gm-head span.is-dia { color: var(--sime-blue); background: #E4F4EE; }
+.gm-who { padding: 14px 12px 14px 24px; min-width: 0; }
+.gm-who h3 { margin: 0; font: 800 1rem/1.25 var(--font-display); color: var(--sime-blue); }
+.gm-who p { margin: 3px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: .8125rem; }
+.gm-who a { color: #1f7a62; font-weight: 700; text-decoration: none; }
+.gm-who a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.gm-who .gm-nota { margin: 0; padding: 2px 8px; font-size: .6875rem; }
+.gm-c { align-self: stretch; display: flex; align-items: center; justify-content: center; padding: 10px 8px; text-align: center; font-size: .875rem; line-height: 1.3; color: var(--ink, #18213A); font-variant-numeric: tabular-nums; }
+.gm-c:not(.is-on) { color: #c3cad6; }
+.gm-c.is-on { font-weight: 600; }
+.gm-c.is-dia { background: #F1FAF6; }
+.gm-c.is-dia.is-on { color: #145c49; font-weight: 800; }
+.gm-row:not(.gm-head):hover { background: #FAFBFD; }
+.gm-row:not(.gm-head):hover .gm-c.is-dia { background: #E8F6F0; }
+.gm-group { margin: 0; padding: 10px 24px; border-top: 1px solid #eef1f6; background: #fff; font: 800 .75rem/1 var(--font-display); letter-spacing: .1em; text-transform: uppercase; color: #1f7a62; }
+.gm-group span::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 8px; border-radius: 50%; background: #57BC9F; vertical-align: 1px; }
+.gm-grid.has-dia .gm-c:not(.is-dia) { opacity: .55; }
+
+@media (max-width: 760px) {
+  .gm-grid { border: 0; border-radius: 0; background: transparent; clip-path: none; display: grid; gap: 10px; }
+  .gm-head { display: none; }
+  .gm-row { grid-template-columns: minmax(0, 1fr); gap: 4px; padding: 14px 16px; border: 1px solid #e3e8f0; border-radius: 16px; background: #fff; }
+  .gm-who { padding: 0 0 6px; }
+  .gm-c { justify-content: flex-start; gap: 14px; padding: 6px 10px; border-radius: 10px; font-size: .9375rem; text-align: left; background: #F6F8FB; }
+  .gm-c::before { content: attr(data-c); flex: none; width: 34px; font: 800 .8125rem/1 var(--font-display); color: #1f7a62; }
+  .gm-c:not(.is-on) { display: none; }
+  .gm-grid.has-dia .gm-c.is-dia { background: #E4F4EE; }
+  .gm-grid.has-dia .gm-c:not(.is-dia) { opacity: .6; }
+  .gm-group { padding: 10px 2px 0; border: 0; background: transparent; }
+}

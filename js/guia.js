@@ -87,9 +87,12 @@
     prevB.addEventListener('click', function () { step(-1); });
     nextB.addEventListener('click', function () { step(1); });
     sel.addEventListener('change', function () { go(+sel.value); });
-    gb.addEventListener('click', function (e) {
+    document.addEventListener('click', function (e) {
       var a = e.target.closest('[data-gb-go]');
-      if (a) { e.preventDefault(); go(+a.dataset.gbGo); }
+      if (!a) return;
+      e.preventDefault();
+      if (!gb.contains(a)) { gb.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' }); show(+a.dataset.gbGo); return; }
+      go(+a.dataset.gbGo);
     });
     gb.addEventListener('keydown', function (e) {
       if (e.target.tagName === 'SELECT') return;
@@ -115,28 +118,42 @@
   var q = document.getElementById('gm-q');
   if (!q) return;
   var days = document.querySelectorAll('.gm-day');
-  var secs = document.querySelectorAll('.gm-esp');
+  var grid = document.querySelector('.gm-grid');
+  var rows = [].slice.call(grid.querySelectorAll('.gm-row:not(.gm-head)'));
   var status = document.querySelector('.gm-status');
   var empty = document.querySelector('.gm-empty');
   var results = document.querySelector('[data-gm-results]');
   var dia = '';
   var norm = function (s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim(); };
+  var start = function (r) { var c = r.querySelector('.gm-c[data-d="' + dia + '"]'); var m = c && /(\d{1,2}):(\d{2})/.exec(c.textContent); return m ? +m[1] * 60 + +m[2] : 9999; };
   function apply() {
-    var t = norm(q.value), total = 0, filtering = t.length >= 2 || dia !== '';
+    var t = norm(q.value), n = 0, filtering = t.length >= 2 || dia !== '';
     results.hidden = !filtering;
-    secs.forEach(function (sec) {
-      var n = 0;
-      sec.querySelectorAll('.gm-doc').forEach(function (doc) {
-        var ok = (t.length < 2 || doc.dataset.texto.indexOf(t) !== -1) && (!dia || doc.dataset.dias.split('|').indexOf(dia) !== -1);
-        doc.hidden = !ok; if (ok) n++;
-        doc.querySelectorAll('[data-dia]').forEach(function (r) { r.classList.toggle('is-dia', !!dia && r.dataset.dia === dia); });
-      });
-      sec.hidden = n === 0; total += n;
-      var c = sec.querySelector('.gm-esp-head span');
-      if (c) c.textContent = n + (n === 1 ? ' profesional' : ' profesionales');
+    grid.classList.toggle('has-dia', !!dia);
+    grid.querySelectorAll('.gm-group').forEach(function (g) { g.remove(); });
+    grid.querySelectorAll('[data-d]').forEach(function (c) { c.classList.toggle('is-dia', !!dia && c.dataset.d === dia); });
+    var vis = rows.filter(function (r) {
+      var ok = (t.length < 2 || r.dataset.texto.indexOf(t) !== -1) && (!dia || r.dataset.dias.split('|').indexOf(dia) !== -1);
+      r.hidden = !ok; return ok;
     });
-    empty.hidden = !filtering || total !== 0;
-    status.textContent = filtering ? (total === 1 ? '1 profesional encontrado.' : total + ' profesionales encontrados.') : '';
+    n = vis.length;
+    var order = rows.slice().sort(dia ? function (a, b) { return start(a) - start(b) || a.dataset.i - b.dataset.i; } : function (a, b) { return a.dataset.i - b.dataset.i; });
+    var tramo = null;
+    grid.appendChild(grid.querySelector('.gm-head'));
+    order.forEach(function (r) {
+      if (dia && !r.hidden) {
+        var tr = start(r) < 12 * 60 ? 'Mañana' : 'Tarde';
+        if (tr !== tramo) {
+          tramo = tr;
+          var g = document.createElement('p'); g.className = 'gm-group'; g.setAttribute('role', 'row');
+          g.innerHTML = '<span role="cell">' + dia + ' · ' + tr.toLowerCase() + '</span>';
+          grid.appendChild(g);
+        }
+      }
+      grid.appendChild(r);
+    });
+    empty.hidden = !filtering || n !== 0;
+    status.textContent = filtering ? (n === 1 ? '1 profesional' : n + ' profesionales') + (dia ? ' atienden el ' + dia.toLowerCase() : '') + '.' : '';
   }
   q.addEventListener('input', apply);
   days.forEach(function (b) {
