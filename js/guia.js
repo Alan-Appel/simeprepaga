@@ -123,12 +123,12 @@
   var status = document.querySelector('.gm-status');
   var empty = document.querySelector('.gm-empty');
   var results = document.querySelector('[data-gm-results]');
-  var dia = '';
+  var more = document.querySelector('[data-gm-more]');
+  var dia = '', abierto = false, PRIMEROS = 12;
   var norm = function (s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim(); };
   var start = function (r) { var c = r.querySelector('.gm-c[data-d="' + dia + '"]'); var m = c && /(\d{1,2}):(\d{2})/.exec(c.textContent); return m ? +m[1] * 60 + +m[2] : 9999; };
   function apply() {
     var t = norm(q.value), n = 0, filtering = t.length >= 2 || dia !== '';
-    results.hidden = !filtering;
     grid.classList.toggle('has-dia', !!dia);
     grid.querySelectorAll('.gm-group').forEach(function (g) { g.remove(); });
     grid.querySelectorAll('[data-d]').forEach(function (c) { c.classList.toggle('is-dia', !!dia && c.dataset.d === dia); });
@@ -137,6 +137,10 @@
       r.hidden = !ok; return ok;
     });
     n = vis.length;
+    var corto = !filtering && !abierto && n > PRIMEROS;
+    if (corto) vis.slice(PRIMEROS).forEach(function (r) { r.hidden = true; });
+    more.hidden = !corto;
+    more.textContent = 'Ver los ' + n + ' profesionales';
     var order = rows.slice().sort(dia ? function (a, b) { return start(a) - start(b) || a.dataset.i - b.dataset.i; } : function (a, b) { return a.dataset.i - b.dataset.i; });
     var tramo = null, cuenta = {};
     if (dia) vis.forEach(function (r) { var k = start(r) < 12 * 60 ? 'm' : 't'; cuenta[k] = (cuenta[k] || 0) + 1; });
@@ -147,20 +151,19 @@
         var k = start(r) < 12 * 60 ? 'm' : 't';
         if (k !== tramo) {
           tramo = k;
-          var g = document.createElement('div'); g.className = 'gm-row gm-group'; g.setAttribute('role', 'row');
+          var g = document.createElement('div'); g.className = 'gm-group'; g.setAttribute('role', 'row');
           var c = cuenta[k];
-          var h = '<div class="gm-group-t" role="cell"><strong>' + dia + (k === 'm' ? ' por la mañana' : ' por la tarde') + '</strong><span>' + c + (c === 1 ? ' profesional' : ' profesionales') + '</span></div>';
-          dias.forEach(function (d) { h += '<div class="gm-c' + (d === dia ? ' is-dia' : '') + '" role="cell" aria-hidden="true"></div>'; });
-          g.innerHTML = h;
+          g.innerHTML = '<div role="cell"><strong>' + (k === 'm' ? 'Por la mañana' : 'Por la tarde') + '</strong><span>' + dia + ' · ' + c + (c === 1 ? ' profesional' : ' profesionales') + '</span></div>';
           grid.appendChild(g);
         }
       }
       grid.appendChild(r);
     });
-    empty.hidden = !filtering || n !== 0;
-    status.textContent = filtering ? (n === 1 ? '1 profesional' : n + ' profesionales') + (dia ? ' atienden el ' + dia.toLowerCase() : '') + '.' : '';
+    empty.hidden = n !== 0;
+    status.textContent = !filtering ? 'Los ' + n + ' profesionales de la guía, por especialidad.' : (n === 1 ? '1 profesional' : n + ' profesionales') + (dia ? (n === 1 ? ' atiende el ' : ' atienden el ') + dia.toLowerCase() + ', ordenados por hora.' : '.');
   }
   q.addEventListener('input', apply);
+  more.addEventListener('click', function () { abierto = true; apply(); });
   days.forEach(function (b) {
     b.addEventListener('click', function () {
       dia = b.dataset.dia;
@@ -168,4 +171,5 @@
       apply();
     });
   });
+  apply();
 })();

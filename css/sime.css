@@ -1836,3 +1836,50 @@ a.ft-backing-logo { opacity: 1; }
   .gm-group .gm-c:nth-child(5) { grid-column: 5; } .gm-group .gm-c:nth-child(6) { grid-column: 6; } .gm-group .gm-c:nth-child(7) { grid-column: 7; }
   .gm-group-t { grid-column: 1 / -1; position: relative; z-index: 1; white-space: nowrap; }
 }
+
+/* v0.9.57 · Cartilla: barra de filtros unificada, separador en banda, todos los profesionales, tarjeta de turnos */
+.gm-find { max-width: 1120px; }
+.gm-find h2 { margin-bottom: 16px; }
+.gm-bar { display: flex; align-items: center; gap: 8px; padding: 6px; border: 1px solid #d9e0ea; border-radius: 20px; background: #fff; box-shadow: 0 10px 30px rgba(24, 33, 58, .05); }
+.gm-bar:focus-within { border-color: #b9c4d6; }
+.gm-bar .gm-search { flex: 1 1 auto; height: 48px; border: 0; border-radius: 14px; box-shadow: none; padding: 0 14px; }
+.gm-bar .gm-search:focus-within { box-shadow: none; background: #F6F8FB; }
+.gm-seg { display: flex; flex: none; gap: 2px; padding: 4px; border-radius: 14px; background: #F2F4F9; }
+.gm-seg .gm-day { height: 40px; min-width: 0; padding: 0 14px; border: 0; border-radius: 10px; background: transparent; font: 700 .875rem/1 var(--font-display); color: var(--ink-2); transition: background .15s, color .15s; }
+.gm-seg .gm-day:hover { color: var(--sime-blue); background: rgba(255,255,255,.7); }
+.gm-seg .gm-day.is-on { background: var(--sime-blue); color: #fff; box-shadow: 0 4px 10px rgba(34, 58, 121, .25); }
+.gm-seg .gm-day:focus-visible { outline: 2px solid var(--sime-blue); outline-offset: 1px; border-radius: 10px; }
+.gm-find .gm-status { margin: 16px 0 0; text-align: left; font-size: .9375rem; color: var(--ink-2); }
+.gm-results { margin-top: 12px; }
+
+.gm-group { display: block; padding: 0; border-top: 1px solid #e3e8f0; background: linear-gradient(90deg, #EAF0F8 0%, #F6F8FB 60%, #fff 100%); }
+.gm-group > div { display: flex; align-items: baseline; gap: 14px; padding: 16px 24px 14px; border-left: 4px solid #57BC9F; }
+.gm-group strong { font: 800 1.25rem/1.2 var(--font-display); letter-spacing: -.02em; color: var(--sime-blue); }
+.gm-group span { font-size: .875rem; font-weight: 600; color: #1f7a62; }
+
+.gm-more { display: block; margin: 16px auto 0; height: 46px; padding: 0 26px; border: 1px solid var(--sime-blue); border-radius: 999px; background: #fff; font: 800 .9375rem/1 var(--font-display); color: var(--sime-blue); cursor: pointer; }
+.gm-more:hover { background: var(--sime-blue); color: #fff; }
+.gm-more[hidden] { display: none; }
+
+.gm-cta { max-width: 1120px; margin: 40px auto 0; display: flex; align-items: center; justify-content: space-between; gap: 24px 40px; flex-wrap: wrap; padding: 28px 32px; border-radius: 24px; background: var(--sime-blue); color: #fff; position: relative; overflow: hidden; }
+.gm-cta::after { content: ""; position: absolute; right: -60px; bottom: -110px; width: 320px; height: 220px; border-radius: 50%; border: 28px solid rgba(87, 188, 159, .22); pointer-events: none; }
+.gm-cta h2 { margin: 0; font: 800 1.5rem/1.15 var(--font-display); letter-spacing: -.02em; color: #fff; }
+.gm-cta p { margin: 6px 0 0; color: rgba(255,255,255,.78); }
+.gm-cta-links { display: flex; gap: 12px; flex-wrap: wrap; position: relative; z-index: 1; }
+.gm-cta-a { display: flex; align-items: center; gap: 14px; padding: 12px 22px 12px 12px; border-radius: 16px; background: #fff; color: var(--sime-blue); text-decoration: none; transition: transform .15s, box-shadow .15s; }
+.gm-cta-a:hover { transform: translateY(-2px); box-shadow: 0 12px 24px rgba(0, 0, 0, .18); }
+.gm-cta-a small { display: block; font-size: .75rem; font-weight: 700; color: var(--ink-2); }
+.gm-cta-a strong { display: block; margin-top: 2px; font: 800 1.1875rem/1.1 var(--font-display); font-variant-numeric: tabular-nums; }
+.gm-cta-ic { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: #EAF0F8; color: var(--sime-blue); }
+.gm-cta-a.is-wa .gm-cta-ic { background: #E4F4EE; color: #1f7a62; }
+
+@media (max-width: 760px) {
+  .gm-bar { flex-direction: column; align-items: stretch; gap: 6px; border-radius: 18px; }
+  .gm-seg { overflow-x: auto; }
+  .gm-seg .gm-day { flex: 1 0 auto; padding: 0 10px; }
+  .gm-group { border: 0; background: none; padding-top: 10px; }
+  .gm-group > div { padding: 8px 0 2px 12px; border-left-width: 3px; flex-wrap: wrap; gap: 2px 10px; }
+  .gm-group strong { font-size: 1.125rem; }
+  .gm-cta { padding: 24px 20px; }
+  .gm-cta-links, .gm-cta-a { width: 100%; }
+}
