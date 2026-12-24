@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Cartilla médica · SIME Medicina Prepaga</title>
+  <title>Guía médica · SIME Medicina Prepaga</title>
   <meta name="claude:search" content="Vista previa navegable del sitio web de SIME Medicina Prepaga en desarrollo, con planes y coberturas de ejemplo marcados como DEMO. Incluye catálogo de planes, fichas, comparador y formularios sin envío.">
-      <meta name="description" content="Cartilla de SIME Medicina Prepaga: profesionales, sanatorios, laboratorios y centros por especialidad, zona y plan.">
+      <meta name="description" content="Guía Médica 2027 de SIME: profesionales por especialidad con sus días y horarios de atención.">
   
   <meta name="robots" content="noindex, nofollow">  
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SIME Medicina Prepaga">
   <meta property="og:locale" content="es_PY">
-  <meta property="og:title" content="Cartilla médica · SIME Medicina Prepaga">
-  <meta property="og:description" content="Cartilla de SIME Medicina Prepaga: profesionales, sanatorios, laboratorios y centros por especialidad, zona y plan.">
+  <meta property="og:title" content="Guía médica · SIME Medicina Prepaga">
+  <meta property="og:description" content="Guía Médica 2027 de SIME: profesionales por especialidad con sus días y horarios de atención.">
   
   
   <meta name="twitter:card" content="summary">
@@ -101,87 +101,524 @@
 </div>
 
 <main id="contenido" tabindex="-1">
-<div class="wrap" data-sime="SIME-14">
-    <div class="page-head"><span class="sime-tag">SIME-14</span>
-<h1>Cartilla médica</h1>
-    <p class="lead">Busca profesionales, sanatorios, laboratorios y centros por especialidad, zona o plan. <span class="demo-text">Prestadores de ejemplo</span></p>
-    <p><a class="inline-link" href="cartilla--cobertura.html">Ver cobertura por zona y ciudad</a></p>
+<section class="gm-hero"><div class="wrap gm-hero-in">
+  <div class="gm-hero-copy">
+    <p class="cv-eyebrow">Cartilla médica</p>
+    <h1>Guía Médica <span>2027</span></h1>
+    <p class="gm-lead">67 profesionales en 29 especialidades, con sus días y horarios de atención.</p>
+  </div>
+  <div class="gm-hero-side">
+    <a class="btn btn-primary gm-pdf" href="docs--guia-medica-sime-2027.pdf.html" download><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Descargar la guía (PDF)</a>
+    <div class="gm-turnos">
+      <span class="gm-turnos-t">Turnos y consultas</span>
+      <a href="tel:+595213797200">021 37 97 200</a>
+      <a href="https://wa.me/595973929885" target="_blank" rel="noopener noreferrer">0973 929 885 <small>WhatsApp</small></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="gm-body" aria-labelledby="gm-buscar-t"><div class="wrap">
+  <div class="gm-tools" role="search">
+    <h2 id="gm-buscar-t" class="sr-only">Buscar en la guía</h2>
+    <label class="gm-search"><span class="sr-only">Buscar por profesional o especialidad</span>
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>
+      <input type="search" id="gm-q" placeholder="Buscá un profesional o una especialidad" autocomplete="off">
+    </label>
+    <div class="gm-days" role="group" aria-label="Filtrar por día">
+      <button type="button" class="gm-day is-on" data-dia="" aria-pressed="true">Todos</button>
+      <button type="button" class="gm-day" data-dia="Lunes" aria-pressed="false"><span aria-hidden="true">Lun</span><span class="sr-only">Lunes</span></button><button type="button" class="gm-day" data-dia="Martes" aria-pressed="false"><span aria-hidden="true">Mar</span><span class="sr-only">Martes</span></button><button type="button" class="gm-day" data-dia="Miércoles" aria-pressed="false"><span aria-hidden="true">Mié</span><span class="sr-only">Miércoles</span></button><button type="button" class="gm-day" data-dia="Jueves" aria-pressed="false"><span aria-hidden="true">Jue</span><span class="sr-only">Jueves</span></button><button type="button" class="gm-day" data-dia="Viernes" aria-pressed="false"><span aria-hidden="true">Vie</span><span class="sr-only">Viernes</span></button><button type="button" class="gm-day" data-dia="Sábado" aria-pressed="false"><span aria-hidden="true">Sáb</span><span class="sr-only">Sábado</span></button>    </div>
   </div>
 
-  <form class="form-card cartilla-filters" action="cartilla.html" method="get" role="search" aria-labelledby="cf-title" data-sime="SIME-15"><span class="sime-tag">SIME-15</span>
-    <h2 id="cf-title" class="cf-title">Filtrar la cartilla</h2>
-    <div class="cf-grid">
-      <div class="field cf-wide"><label for="c-q">Nombre</label><input type="search" id="c-q" name="q" value="" maxlength="80" aria-describedby="c-q-hint"><p class="hint" id="c-q-hint">Al menos 2 letras.</p></div>
-            <div class="field"><label for="c-especialidad">Especialidad</label><select id="c-especialidad" name="especialidad"><option value="">Todas</option><option value="analisis-clinicos" >Análisis clínicos</option><option value="cardiologia" >Cardiología</option><option value="clinica-medica" >Clínica médica</option><option value="diagnostico-por-imagenes" >Diagnóstico por imágenes</option><option value="ginecologia-y-obstetricia" >Ginecología y obstetricia</option><option value="guardia-y-urgencias" >Guardia y urgencias</option><option value="odontologia" >Odontología</option><option value="pediatria" >Pediatría</option><option value="traumatologia" >Traumatología</option></select></div>
-                  <div class="field"><label for="c-tipo">Tipo de prestador</label><select id="c-tipo" name="tipo"><option value="">Todos</option><option value="profesional" >Profesional</option><option value="sanatorio" >Sanatorio</option><option value="clinica" >Clínica o consultorio</option><option value="laboratorio" >Laboratorio</option><option value="diagnostico" >Diagnóstico por imágenes</option><option value="centro" >Centro adherido</option></select></div>
-                  <div class="field"><label for="c-zona">Zona</label><select id="c-zona" name="zona"><option value="">Todas</option><option value="zona-demo-1" >Zona DEMO 1</option><option value="zona-demo-2" >Zona DEMO 2</option><option value="zona-demo-3" >Zona DEMO 3</option></select></div>
-                  <div class="field"><label for="c-ciudad">Ciudad</label><select id="c-ciudad" name="ciudad"><option value="">Todas</option><option value="ciudad-demo-este" >Ciudad DEMO Este (Zona DEMO 2)</option><option value="ciudad-demo-norte" >Ciudad DEMO Norte (Zona DEMO 1)</option><option value="ciudad-demo-oeste" >Ciudad DEMO Oeste (Zona DEMO 3)</option><option value="ciudad-demo-sur" >Ciudad DEMO Sur (Zona DEMO 1)</option></select></div>
-                  <div class="field"><label for="c-plan">Plan</label><select id="c-plan" name="plan" aria-describedby="c-plan-hint"><option value="">Todos</option><option value="plan-demo-a" selected>Plan A</option><option value="plan-demo-b" >Plan B</option><option value="plan-demo-c" >Plan C</option></select><p class="hint" id="c-plan-hint">Solo prestadores con relación de planes confirmada.</p></div>
-          </div>
-    <div class="form-actions"><button type="submit" class="btn btn-primary">Buscar en la cartilla</button><a class="btn btn-ghost" href="cartilla.html">Limpiar filtros</a></div>
-  </form>
+  <nav class="gm-index" aria-label="Especialidades">
+    <a href="#alergologia" data-esp="alergologia">Alergología</a><a href="#cardiologia" data-esp="cardiologia">Cardiología</a><a href="#cirugia-general" data-esp="cirugia-general">Cirugía General</a><a href="#cirugia-pediatrica" data-esp="cirugia-pediatrica">Cirugía Pediátrica</a><a href="#clinica-de-familia" data-esp="clinica-de-familia">Clínica de Familia</a><a href="#clinica-medica" data-esp="clinica-medica">Clínica Médica</a><a href="#coloproctologia" data-esp="coloproctologia">Coloproctología</a><a href="#dermatologia" data-esp="dermatologia">Dermatología</a><a href="#endocrinologia" data-esp="endocrinologia">Endocrinología</a><a href="#flebologia" data-esp="flebologia">Flebología</a><a href="#fonoaudiologia" data-esp="fonoaudiologia">Fonoaudiología</a><a href="#gastroenterologia" data-esp="gastroenterologia">Gastroenterología</a><a href="#ginecologia" data-esp="ginecologia">Ginecología</a><a href="#hematologia" data-esp="hematologia">Hematología</a><a href="#mastologia" data-esp="mastologia">Mastología</a><a href="#nefrologia" data-esp="nefrologia">Nefrología</a><a href="#neumologia" data-esp="neumologia">Neumología</a><a href="#neurocirugia" data-esp="neurocirugia">Neurocirugía</a><a href="#neurologia" data-esp="neurologia">Neurología</a><a href="#nutricion" data-esp="nutricion">Nutrición</a><a href="#oftalmologia" data-esp="oftalmologia">Oftalmología</a><a href="#otorrinolaringologia" data-esp="otorrinolaringologia">Otorrinolaringología</a><a href="#pediatria" data-esp="pediatria">Pediatría</a><a href="#psicologia" data-esp="psicologia">Psicología</a><a href="#reumatologia" data-esp="reumatologia">Reumatología</a><a href="#traumatologia" data-esp="traumatologia">Traumatología</a><a href="#traumatologia-pediatrica" data-esp="traumatologia-pediatrica">Traumatología Pediátrica</a><a href="#urologia" data-esp="urologia">Urología</a><a href="#urologia-2-o-piso" data-esp="urologia-2-o-piso">Urología · 2.º piso</a>  </nav>
 
-    <div class="cf-active" aria-label="Filtros aplicados">
-    <span class="small muted">Filtros aplicados:</span>
-          <a class="chip" href="cartilla.html">Plan: Plan A <svg  viewBox="0 0 20 20"  width="16" height="16"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5L5 15"/></svg>
-<span class="sr-only"> (quitar filtro)</span></a>
-      </div>
+  <p class="gm-status" role="status" aria-live="polite"></p>
+
+    <section class="gm-esp" id="alergologia" aria-labelledby="t-alergologia">
+    <header class="gm-esp-head"><h2 id="t-alergologia">Alergología</h2><span>2 profesionales</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Martes" data-texto="dr. giovanni ojeda alergologia">
+        <h3>Dr. Giovanni Ojeda</h3>
+                <dl>
+          <div data-dia="Martes"><dt>Martes</dt><dd>10:00 a 12:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Miércoles" data-texto="dra. leticia villalba alergologia">
+        <h3>Dra. Leticia Villalba</h3>
+                <dl>
+          <div data-dia="Miércoles"><dt>Miércoles</dt><dd>18:00 a 20:00 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="cardiologia" aria-labelledby="t-cardiologia">
+    <header class="gm-esp-head"><h2 id="t-cardiologia">Cardiología</h2><span>2 profesionales</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Martes|Jueves" data-texto="dr. ruben servian cardiologia">
+        <h3>Dr. Ruben Servian</h3>
+                <dl>
+          <div data-dia="Martes"><dt>Martes</dt><dd>10:30 a 16:30 Hs.</dd></div><div data-dia="Jueves"><dt>Jueves</dt><dd>10:30 a 16:30 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Lunes" data-texto="dra. romina lezcano cardiologia">
+        <h3>Dra. Romina Lezcano</h3>
+                <dl>
+          <div data-dia="Lunes"><dt>Lunes</dt><dd>14:30 a 16:00 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="cirugia-general" aria-labelledby="t-cirugia-general">
+    <header class="gm-esp-head"><h2 id="t-cirugia-general">Cirugía General</h2><span>6 profesionales</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Miércoles|Viernes" data-texto="dr. arnaldo montiel cirugia general">
+        <h3>Dr. Arnaldo Montiel</h3>
+                <dl>
+          <div data-dia="Miércoles"><dt>Miércoles</dt><dd>16:00 a 18:30 Hs.</dd></div><div data-dia="Viernes"><dt>Viernes</dt><dd>18:00 a 19:30 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Jueves" data-texto="dr. flaminio torres cirugia general">
+        <h3>Dr. Flaminio Torres</h3>
+                <dl>
+          <div data-dia="Jueves"><dt>Jueves</dt><dd>14:00 a 16:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Viernes" data-texto="dr. jose meza cirugia general">
+        <h3>Dr. Jose Meza</h3>
+                <dl>
+          <div data-dia="Viernes"><dt>Viernes</dt><dd>10:00 a 12:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Martes|Sábado" data-texto="dr. diego de isasa cirugia general">
+        <h3>Dr. Diego de Isasa</h3>
+                <dl>
+          <div data-dia="Martes"><dt>Martes</dt><dd>14:00 a 16:00 Hs.</dd></div><div data-dia="Sábado"><dt>Sábado</dt><dd>08:00 a 10:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Viernes" data-texto="dra. roun kim cirugia general">
+        <h3>Dra. Roun Kim</h3>
+                <dl>
+          <div data-dia="Viernes"><dt>Viernes</dt><dd>13:00 a 15:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Jueves" data-texto="dr. oscar llanes cirugia general">
+        <h3>Dr. Oscar Llanes</h3>
+                <dl>
+          <div data-dia="Jueves"><dt>Jueves</dt><dd>15:00 a 17:00 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="cirugia-pediatrica" aria-labelledby="t-cirugia-pediatrica">
+    <header class="gm-esp-head"><h2 id="t-cirugia-pediatrica">Cirugía Pediátrica</h2><span>1 profesional</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Miércoles" data-texto="dr. carlos schaerer cirugia pediatrica">
+        <h3>Dr. Carlos Schaerer</h3>
+                <dl>
+          <div data-dia="Miércoles"><dt>Miércoles</dt><dd>16:00 a 17:00 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="clinica-de-familia" aria-labelledby="t-clinica-de-familia">
+    <header class="gm-esp-head"><h2 id="t-clinica-de-familia">Clínica de Familia</h2><span>1 profesional</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Lunes" data-texto="dra. isabel nel clinica de familia">
+        <h3>Dra. Isabel Nel</h3>
+        <p class="gm-nota">Desde diciembre</p>        <dl>
+          <div data-dia="Lunes"><dt>Lunes</dt><dd>16:00 a 19:00 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="clinica-medica" aria-labelledby="t-clinica-medica">
+    <header class="gm-esp-head"><h2 id="t-clinica-medica">Clínica Médica</h2><span>2 profesionales</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Jueves|Viernes" data-texto="dr. antonio ruiz diaz clinica medica">
+        <h3>Dr. Antonio Ruiz Diaz</h3>
+                <dl>
+          <div data-dia="Jueves"><dt>Jueves</dt><dd>16:00 a 19:00 Hs.</dd></div><div data-dia="Viernes"><dt>Viernes</dt><dd>16:00 a 19:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Martes|Miércoles" data-texto="dra. cintia zelaya clinica medica">
+        <h3>Dra. Cintia Zelaya</h3>
+                <dl>
+          <div data-dia="Martes"><dt>Martes</dt><dd>17:00 a 19:00 Hs.</dd></div><div data-dia="Miércoles"><dt>Miércoles</dt><dd>17:00 a 19:00 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="coloproctologia" aria-labelledby="t-coloproctologia">
+    <header class="gm-esp-head"><h2 id="t-coloproctologia">Coloproctología</h2><span>2 profesionales</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Martes|Sábado" data-texto="dr. cesar sisa coloproctologia">
+        <h3>Dr. Cesar Sisa</h3>
+                <dl>
+          <div data-dia="Martes"><dt>Martes</dt><dd>16:00 a 18:00 Hs.</dd></div><div data-dia="Sábado"><dt>Sábado</dt><dd>08:00 a 10:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Martes|Jueves" data-texto="dr. aldo martinez coloproctologia">
+        <h3>Dr. Aldo Martinez</h3>
+                <dl>
+          <div data-dia="Martes"><dt>Martes</dt><dd>18:30 a 20:00 Hs.</dd></div><div data-dia="Jueves"><dt>Jueves</dt><dd>18:30 a 20:00 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="dermatologia" aria-labelledby="t-dermatologia">
+    <header class="gm-esp-head"><h2 id="t-dermatologia">Dermatología</h2><span>2 profesionales</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Jueves" data-texto="dra. patricia escauriza dermatologia">
+        <h3>Dra. Patricia Escauriza</h3>
+                <dl>
+          <div data-dia="Jueves"><dt>Jueves</dt><dd>14:00 a 17:30 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Miércoles|Jueves" data-texto="dra. mariam estigarribia dermatologia">
+        <h3>Dra. Mariam Estigarribia</h3>
+                <dl>
+          <div data-dia="Miércoles"><dt>Miércoles</dt><dd>14:00 a 19:00 Hs.</dd></div><div data-dia="Jueves"><dt>Jueves</dt><dd>09:00 a 12:00 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="endocrinologia" aria-labelledby="t-endocrinologia">
+    <header class="gm-esp-head"><h2 id="t-endocrinologia">Endocrinología</h2><span>2 profesionales</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Lunes|Martes|Miércoles|Viernes" data-texto="dra. alicia gomez endocrinologia">
+        <h3>Dra. Alicia Gomez</h3>
+                <dl>
+          <div data-dia="Lunes"><dt>Lunes</dt><dd>13:30 a 15:30 Hs.</dd></div><div data-dia="Martes"><dt>Martes</dt><dd>13:00 a 15:00 Hs.</dd></div><div data-dia="Miércoles"><dt>Miércoles</dt><dd>13:30 a 15:30 Hs.</dd></div><div data-dia="Viernes"><dt>Viernes</dt><dd>13:30 a 15:30 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Jueves" data-texto="dra. sady arzamendia endocrinologia">
+        <h3>Dra. Sady Arzamendia</h3>
+                <dl>
+          <div data-dia="Jueves"><dt>Jueves</dt><dd>14:20 a 16:30 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="flebologia" aria-labelledby="t-flebologia">
+    <header class="gm-esp-head"><h2 id="t-flebologia">Flebología</h2><span>2 profesionales</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Martes" data-texto="dr. guido cabral flebologia">
+        <h3>Dr. Guido Cabral</h3>
+                <dl>
+          <div data-dia="Martes"><dt>Martes</dt><dd>09:30 a 12:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Martes|Sábado" data-texto="dr. raul martinez flebologia">
+        <h3>Dr. Raul Martinez</h3>
+                <dl>
+          <div data-dia="Martes"><dt>Martes</dt><dd>16:00 a 18:00 Hs.</dd></div><div data-dia="Sábado"><dt>Sábado</dt><dd>09:00 a 12:00 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="fonoaudiologia" aria-labelledby="t-fonoaudiologia">
+    <header class="gm-esp-head"><h2 id="t-fonoaudiologia">Fonoaudiología</h2><span>1 profesional</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Lunes" data-texto="lic. silvia morinigo fonoaudiologia">
+        <h3>Lic. Silvia Morinigo</h3>
+                <dl>
+          <div data-dia="Lunes"><dt>Lunes</dt><dd>10:30 a 12:00 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="gastroenterologia" aria-labelledby="t-gastroenterologia">
+    <header class="gm-esp-head"><h2 id="t-gastroenterologia">Gastroenterología</h2><span>4 profesionales</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Lunes|Jueves" data-texto="dr. edilberto rivarola gastroenterologia">
+        <h3>Dr. Edilberto Rivarola</h3>
+                <dl>
+          <div data-dia="Lunes"><dt>Lunes</dt><dd>18:00 a 19:30 Hs.</dd></div><div data-dia="Jueves"><dt>Jueves</dt><dd>18:30 a 20:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Viernes" data-texto="dr. luis miranda gastroenterologia">
+        <h3>Dr. Luis Miranda</h3>
+                <dl>
+          <div data-dia="Viernes"><dt>Viernes</dt><dd>15:30 a 17:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Viernes" data-texto="dr. rodrigo perez gastroenterologia">
+        <h3>Dr. Rodrigo Perez</h3>
+                <dl>
+          <div data-dia="Viernes"><dt>Viernes</dt><dd>18:00 a 20:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Martes" data-texto="dr. ibrahim el ibrahim gastroenterologia">
+        <h3>Dr. Ibrahim El Ibrahim</h3>
+                <dl>
+          <div data-dia="Martes"><dt>Martes</dt><dd>18:00 a 20:00 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="ginecologia" aria-labelledby="t-ginecologia">
+    <header class="gm-esp-head"><h2 id="t-ginecologia">Ginecología</h2><span>6 profesionales</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Martes|Viernes|Sábado" data-texto="dra. bernarda gonzalez ginecologia">
+        <h3>Dra. Bernarda Gonzalez</h3>
+                <dl>
+          <div data-dia="Martes"><dt>Martes</dt><dd>16:00 a 17:00 Hs.</dd></div><div data-dia="Viernes"><dt>Viernes</dt><dd>09:00 a 10:00 y 16:00 a 17:00 Hs.</dd></div><div data-dia="Sábado"><dt>Sábado</dt><dd>08:00 a 09:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Miércoles" data-texto="dr. jaime figari ginecologia">
+        <h3>Dr. Jaime Figari</h3>
+                <dl>
+          <div data-dia="Miércoles"><dt>Miércoles</dt><dd>17:30 a 19:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Lunes|Jueves" data-texto="dra. fatima sanchez ginecologia">
+        <h3>Dra. Fatima Sanchez</h3>
+                <dl>
+          <div data-dia="Lunes"><dt>Lunes</dt><dd>10:00 a 12:00 Hs.</dd></div><div data-dia="Jueves"><dt>Jueves</dt><dd>16:00 a 17:45 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Martes|Jueves" data-texto="dr. elias sanchez ginecologia">
+        <h3>Dr. Elias Sanchez</h3>
+                <dl>
+          <div data-dia="Martes"><dt>Martes</dt><dd>10:30 a 12:00 Hs.</dd></div><div data-dia="Jueves"><dt>Jueves</dt><dd>10:30 a 12:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Miércoles" data-texto="dr. ulises nicora ginecologia">
+        <h3>Dr. Ulises Nicora</h3>
+                <dl>
+          <div data-dia="Miércoles"><dt>Miércoles</dt><dd>08:00 a 11:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Lunes|Viernes" data-texto="dr. rogelio sosa ginecologia">
+        <h3>Dr. Rogelio Sosa</h3>
+                <dl>
+          <div data-dia="Lunes"><dt>Lunes</dt><dd>18:00 a 19:30 Hs.</dd></div><div data-dia="Viernes"><dt>Viernes</dt><dd>18:00 a 19:30 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="hematologia" aria-labelledby="t-hematologia">
+    <header class="gm-esp-head"><h2 id="t-hematologia">Hematología</h2><span>1 profesional</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Lunes|Miércoles|Viernes" data-texto="dr. victor salinas hematologia">
+        <h3>Dr. Victor Salinas</h3>
+                <dl>
+          <div data-dia="Lunes"><dt>Lunes</dt><dd>19:00 a 20:00 Hs.</dd></div><div data-dia="Miércoles"><dt>Miércoles</dt><dd>19:00 a 20:00 Hs.</dd></div><div data-dia="Viernes"><dt>Viernes</dt><dd>19:00 a 20:00 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="mastologia" aria-labelledby="t-mastologia">
+    <header class="gm-esp-head"><h2 id="t-mastologia">Mastología</h2><span>2 profesionales</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Lunes" data-texto="dra. ross duarte mastologia">
+        <h3>Dra. Ross Duarte</h3>
+                <dl>
+          <div data-dia="Lunes"><dt>Lunes</dt><dd>18:00 a 20:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Viernes" data-texto="dra. sandra cataldi mastologia">
+        <h3>Dra. Sandra Cataldi</h3>
+                <dl>
+          <div data-dia="Viernes"><dt>Viernes</dt><dd>09:00 a 11:00 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="nefrologia" aria-labelledby="t-nefrologia">
+    <header class="gm-esp-head"><h2 id="t-nefrologia">Nefrología</h2><span>1 profesional</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Miércoles" data-texto="dra. adriana martinez nefrologia">
+        <h3>Dra. Adriana Martinez</h3>
+                <dl>
+          <div data-dia="Miércoles"><dt>Miércoles</dt><dd>13:00 a 15:00 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="neumologia" aria-labelledby="t-neumologia">
+    <header class="gm-esp-head"><h2 id="t-neumologia">Neumología</h2><span>2 profesionales</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Lunes|Martes|Jueves" data-texto="dr. victoriano vera neumologia">
+        <h3>Dr. Victoriano Vera</h3>
+                <dl>
+          <div data-dia="Lunes"><dt>Lunes</dt><dd>16:30 a 17:30 Hs.</dd></div><div data-dia="Martes"><dt>Martes</dt><dd>10:00 a 11:30 Hs.</dd></div><div data-dia="Jueves"><dt>Jueves</dt><dd>10:00 a 11:30 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Miércoles|Viernes" data-texto="dra. rocio araujo neumologia">
+        <h3>Dra. Rocio Araujo</h3>
+                <dl>
+          <div data-dia="Miércoles"><dt>Miércoles</dt><dd>11:00 a 13:00 Hs.</dd></div><div data-dia="Viernes"><dt>Viernes</dt><dd>08:00 a 11:00 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="neurocirugia" aria-labelledby="t-neurocirugia">
+    <header class="gm-esp-head"><h2 id="t-neurocirugia">Neurocirugía</h2><span>2 profesionales</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Lunes|Miércoles" data-texto="dr. jaime quevedo neurocirugia">
+        <h3>Dr. Jaime Quevedo</h3>
+                <dl>
+          <div data-dia="Lunes"><dt>Lunes</dt><dd>16:00 a 19:00 Hs.</dd></div><div data-dia="Miércoles"><dt>Miércoles</dt><dd>16:00 a 18:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Viernes" data-texto="dr. fernando caldas neurocirugia">
+        <h3>Dr. Fernando Caldas</h3>
+                <dl>
+          <div data-dia="Viernes"><dt>Viernes</dt><dd>08:00 a 12:00 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="neurologia" aria-labelledby="t-neurologia">
+    <header class="gm-esp-head"><h2 id="t-neurologia">Neurología</h2><span>1 profesional</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Viernes" data-texto="dra. natalia gonzalez neurologia">
+        <h3>Dra. Natalia Gonzalez</h3>
+                <dl>
+          <div data-dia="Viernes"><dt>Viernes</dt><dd>07:30 a 09:30 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="nutricion" aria-labelledby="t-nutricion">
+    <header class="gm-esp-head"><h2 id="t-nutricion">Nutrición</h2><span>2 profesionales</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Lunes|Viernes" data-texto="lic. maria franco nutricion">
+        <h3>Lic. Maria Franco</h3>
+                <dl>
+          <div data-dia="Lunes"><dt>Lunes</dt><dd>18:00 a 20:00 Hs.</dd></div><div data-dia="Viernes"><dt>Viernes</dt><dd>13:00 a 15:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Martes|Sábado" data-texto="lic. florencia huerta nutricion">
+        <h3>Lic. Florencia Huerta</h3>
+                <dl>
+          <div data-dia="Martes"><dt>Martes</dt><dd>13:00 a 15:00 Hs.</dd></div><div data-dia="Sábado"><dt>Sábado</dt><dd>10:00 a 12:00 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="oftalmologia" aria-labelledby="t-oftalmologia">
+    <header class="gm-esp-head"><h2 id="t-oftalmologia">Oftalmología</h2><span>2 profesionales</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Lunes" data-texto="dr. carlos duarte oftalmologia">
+        <h3>Dr. Carlos Duarte</h3>
+                <dl>
+          <div data-dia="Lunes"><dt>Lunes</dt><dd>16:30 a 18:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Jueves" data-texto="dr. ricardo peran oftalmologia">
+        <h3>Dr. Ricardo Peran</h3>
+                <dl>
+          <div data-dia="Jueves"><dt>Jueves</dt><dd>13:30 a 14:30 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="otorrinolaringologia" aria-labelledby="t-otorrinolaringologia">
+    <header class="gm-esp-head"><h2 id="t-otorrinolaringologia">Otorrinolaringología</h2><span>4 profesionales</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Lunes|Martes" data-texto="dra. leticia farina otorrinolaringologia">
+        <h3>Dra. Leticia Fariña</h3>
+                <dl>
+          <div data-dia="Lunes"><dt>Lunes</dt><dd>14:30 a 15:30 Hs.</dd></div><div data-dia="Martes"><dt>Martes</dt><dd>16:00 a 18:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Miércoles" data-texto="dr. michel balmaceda otorrinolaringologia">
+        <h3>Dr. Michel Balmaceda</h3>
+                <dl>
+          <div data-dia="Miércoles"><dt>Miércoles</dt><dd>16:30 a 18:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Martes|Jueves" data-texto="dr. oscar ruiz diaz otorrinolaringologia">
+        <h3>Dr. Oscar Ruiz Diaz</h3>
+                <dl>
+          <div data-dia="Martes"><dt>Martes</dt><dd>10:00 a 12:00 Hs.</dd></div><div data-dia="Jueves"><dt>Jueves</dt><dd>17:30 a 20:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Viernes" data-texto="dr. sebastian benitez otorrinolaringologia">
+        <h3>Dr. Sebastian Benitez</h3>
+                <dl>
+          <div data-dia="Viernes"><dt>Viernes</dt><dd>16:30 a 18:00 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="pediatria" aria-labelledby="t-pediatria">
+    <header class="gm-esp-head"><h2 id="t-pediatria">Pediatría</h2><span>3 profesionales</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Lunes|Miércoles|Viernes" data-texto="dr. omar flam pediatria">
+        <h3>Dr. Omar Flam</h3>
+                <dl>
+          <div data-dia="Lunes"><dt>Lunes</dt><dd>16:00 a 19:00 Hs.</dd></div><div data-dia="Miércoles"><dt>Miércoles</dt><dd>16:00 a 19:00 Hs.</dd></div><div data-dia="Viernes"><dt>Viernes</dt><dd>16:00 a 19:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Martes|Jueves" data-texto="dr. herminio davalos pediatria">
+        <h3>Dr. Herminio Davalos</h3>
+                <dl>
+          <div data-dia="Martes"><dt>Martes</dt><dd>09:00 a 12:00 Hs.</dd></div><div data-dia="Jueves"><dt>Jueves</dt><dd>09:00 a 12:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Martes|Jueves|Sábado" data-texto="dra. alejandra benitez pediatria">
+        <h3>Dra. Alejandra Benitez</h3>
+                <dl>
+          <div data-dia="Martes"><dt>Martes</dt><dd>17:30 a 19:30 Hs.</dd></div><div data-dia="Jueves"><dt>Jueves</dt><dd>17:30 a 19:30 Hs.</dd></div><div data-dia="Sábado"><dt>Sábado</dt><dd>09:00 a 11:00 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="psicologia" aria-labelledby="t-psicologia">
+    <header class="gm-esp-head"><h2 id="t-psicologia">Psicología</h2><span>2 profesionales</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Martes|Jueves" data-texto="lic. soledad casco psicologia">
+        <h3>Lic. Soledad Casco</h3>
+                <dl>
+          <div data-dia="Martes"><dt>Martes</dt><dd>08:00 a 11:00 Hs.</dd></div><div data-dia="Jueves"><dt>Jueves</dt><dd>14:00 a 17:30 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Martes|Viernes" data-texto="lic. nury llanes psicologia">
+        <h3>Lic. Nury Llanes</h3>
+                <dl>
+          <div data-dia="Martes"><dt>Martes</dt><dd>16:30 Hs.</dd></div><div data-dia="Viernes"><dt>Viernes</dt><dd>16:30 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="reumatologia" aria-labelledby="t-reumatologia">
+    <header class="gm-esp-head"><h2 id="t-reumatologia">Reumatología</h2><span>1 profesional</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Lunes" data-texto="dra. romina glizt reumatologia">
+        <h3>Dra. Romina Glizt</h3>
+                <dl>
+          <div data-dia="Lunes"><dt>Lunes</dt><dd>18:00 a 21:00 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="traumatologia" aria-labelledby="t-traumatologia">
+    <header class="gm-esp-head"><h2 id="t-traumatologia">Traumatología</h2><span>6 profesionales</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Lunes|Viernes" data-texto="dr. luis villagra traumatologia">
+        <h3>Dr. Luis Villagra</h3>
+                <dl>
+          <div data-dia="Lunes"><dt>Lunes</dt><dd>14:00 a 16:00 Hs.</dd></div><div data-dia="Viernes"><dt>Viernes</dt><dd>15:00 a 16:30 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Martes|Jueves|Sábado" data-texto="dr. daniel escalada traumatologia">
+        <h3>Dr. Daniel Escalada</h3>
+                <dl>
+          <div data-dia="Martes"><dt>Martes</dt><dd>16:00 a 19:00 Hs.</dd></div><div data-dia="Jueves"><dt>Jueves</dt><dd>15:00 a 17:00 Hs.</dd></div><div data-dia="Sábado"><dt>Sábado</dt><dd>07:30 a 10:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Miércoles" data-texto="dr. christian chamorro traumatologia">
+        <h3>Dr. Christian Chamorro</h3>
+                <dl>
+          <div data-dia="Miércoles"><dt>Miércoles</dt><dd>10:30 a 12:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Jueves" data-texto="dr. celso mereles traumatologia">
+        <h3>Dr. Celso Mereles</h3>
+                <dl>
+          <div data-dia="Jueves"><dt>Jueves</dt><dd>18:00 a 20:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Miércoles" data-texto="dr. jose mazo traumatologia">
+        <h3>Dr. Jose Mazo</h3>
+                <dl>
+          <div data-dia="Miércoles"><dt>Miércoles</dt><dd>07:30 a 09:30 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Lunes" data-texto="dr. ruben morel traumatologia">
+        <h3>Dr. Ruben Morel</h3>
+                <dl>
+          <div data-dia="Lunes"><dt>Lunes</dt><dd>10:00 a 12:00 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="traumatologia-pediatrica" aria-labelledby="t-traumatologia-pediatrica">
+    <header class="gm-esp-head"><h2 id="t-traumatologia-pediatrica">Traumatología Pediátrica</h2><span>1 profesional</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Viernes|Sábado" data-texto="dr. ernesto caballero traumatologia pediatrica">
+        <h3>Dr. Ernesto Caballero</h3>
+                <dl>
+          <div data-dia="Viernes"><dt>Viernes</dt><dd>14:00 a 16:00 Hs.</dd></div><div data-dia="Sábado"><dt>Sábado</dt><dd>09:00 a 11:00 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="urologia" aria-labelledby="t-urologia">
+    <header class="gm-esp-head"><h2 id="t-urologia">Urología</h2><span>2 profesionales</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Lunes|Jueves" data-texto="dr. jorge gamarra urologia">
+        <h3>Dr. Jorge Gamarra</h3>
+                <dl>
+          <div data-dia="Lunes"><dt>Lunes</dt><dd>14:00 a 15:30 Hs.</dd></div><div data-dia="Jueves"><dt>Jueves</dt><dd>18:30 a 20:00 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Miércoles|Viernes" data-texto="dr. oscar schupp urologia">
+        <h3>Dr. Oscar Schupp</h3>
+                <dl>
+          <div data-dia="Miércoles"><dt>Miércoles</dt><dd>10:00 a 12:00 Hs.</dd></div><div data-dia="Viernes"><dt>Viernes</dt><dd>16:00 a 17:30 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
+    <section class="gm-esp" id="urologia-2-o-piso" aria-labelledby="t-urologia-2-o-piso">
+    <header class="gm-esp-head"><h2 id="t-urologia-2-o-piso">Urología · 2.º piso</h2><span>2 profesionales</span></header>
+    <ul class="gm-docs" role="list">
+            <li class="gm-doc" data-dias="Lunes|Martes|Miércoles|Jueves|Viernes" data-texto="dr. percio franco urologia  2.o piso">
+        <h3>Dr. Percio Franco</h3>
+                <dl>
+          <div data-dia="Lunes"><dt>Lunes</dt><dd>08:30 y 14:30 Hs.</dd></div><div data-dia="Martes"><dt>Martes</dt><dd>14:30 a 18:00 Hs.</dd></div><div data-dia="Miércoles"><dt>Miércoles</dt><dd>08:30 y 14:30 Hs.</dd></div><div data-dia="Jueves"><dt>Jueves</dt><dd>08:30 a 11:00 Hs.</dd></div><div data-dia="Viernes"><dt>Viernes</dt><dd>10:00 a 12:30 Hs.</dd></div>        </dl>
+      </li>
+            <li class="gm-doc" data-dias="Martes|Jueves" data-texto="dr. samuel mendez urologia  2.o piso">
+        <h3>Dr. Samuel Mendez</h3>
+                <dl>
+          <div data-dia="Martes"><dt>Martes</dt><dd>14:00 a 17:00 Hs.</dd></div><div data-dia="Jueves"><dt>Jueves</dt><dd>14:00 a 17:00 Hs.</dd></div>        </dl>
+      </li>
+          </ul>
+  </section>
   
-  <div role="status" class="cf-status">
-          <p><strong>5</strong> prestadores encontrados.</p>
-      </div>
-  
-      <h2 class="sr-only">Resultados</h2>
-    <div class="plan-grid"><article class="plan-card prov-card" aria-labelledby="pv-laboratorio-demo-analisis">
-  <div class="plan-card-top"><span class="type-pill">Laboratorio</span><span class="demo-text">Ejemplo</span></div>
-  <h3 id="pv-laboratorio-demo-analisis"><a href="cartilla--laboratorio-demo-analisis.html">Laboratorio DEMO Análisis</a></h3>
-  <dl class="prov-facts">
-    <div><dt>Especialidades</dt><dd>Análisis clínicos</dd></div>    <div><dt>Ubicación</dt><dd>Ciudad DEMO Sur · Zona DEMO 1</dd></div>
-    <div><dt>Teléfono</dt><dd>0000 000 002</dd></div>  </dl>
-  <div class="plan-card-actions"><span></span><a class="btn btn-secondary btn-sm" href="cartilla--laboratorio-demo-analisis.html" tabindex="-1" aria-hidden="true">Ver ficha <svg  viewBox="0 0 20 20"  width="18" height="18"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
-</a></div>
-</article>
-<article class="plan-card prov-card" aria-labelledby="pv-profesional-demo-cinco">
-  <div class="plan-card-top"><span class="type-pill">Profesional</span><span class="demo-text">Ejemplo</span></div>
-  <h3 id="pv-profesional-demo-cinco"><a href="cartilla--profesional-demo-cinco.html">Profesional DEMO Cinco</a></h3>
-  <dl class="prov-facts">
-    <div><dt>Especialidades</dt><dd>Clínica médica</dd></div>    <div><dt>Ubicación</dt><dd>Ciudad DEMO Norte · Zona DEMO 1</dd></div>
-    <div><dt>Teléfono</dt><dd>0000 000 009</dd></div>  </dl>
-  <div class="plan-card-actions"><span></span><a class="btn btn-secondary btn-sm" href="cartilla--profesional-demo-cinco.html" tabindex="-1" aria-hidden="true">Ver ficha <svg  viewBox="0 0 20 20"  width="18" height="18"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
-</a></div>
-</article>
-<article class="plan-card prov-card" aria-labelledby="pv-profesional-demo-cuatro">
-  <div class="plan-card-top"><span class="type-pill">Profesional</span><span class="demo-text">Ejemplo</span></div>
-  <h3 id="pv-profesional-demo-cuatro"><a href="cartilla--profesional-demo-cuatro.html">Profesional DEMO Cuatro</a></h3>
-  <dl class="prov-facts">
-    <div><dt>Especialidades</dt><dd>Ginecología y obstetricia</dd></div>    <div><dt>Ubicación</dt><dd>Ciudad DEMO Oeste · Zona DEMO 3</dd></div>
-    <div><dt>Teléfono</dt><dd>0000 000 007</dd></div>  </dl>
-  <div class="plan-card-actions"><span></span><a class="btn btn-secondary btn-sm" href="cartilla--profesional-demo-cuatro.html" tabindex="-1" aria-hidden="true">Ver ficha <svg  viewBox="0 0 20 20"  width="18" height="18"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
-</a></div>
-</article>
-<article class="plan-card prov-card" aria-labelledby="pv-profesional-demo-uno">
-  <div class="plan-card-top"><span class="type-pill">Profesional</span><span class="demo-text">Ejemplo</span></div>
-  <h3 id="pv-profesional-demo-uno"><a href="cartilla--profesional-demo-uno.html">Profesional DEMO Uno</a></h3>
-  <dl class="prov-facts">
-    <div><dt>Especialidades</dt><dd>Pediatría</dd></div>    <div><dt>Ubicación</dt><dd>Ciudad DEMO Norte · Zona DEMO 1</dd></div>
-    <div><dt>Teléfono</dt><dd>0000 000 004</dd></div>  </dl>
-  <div class="plan-card-actions"><span></span><a class="btn btn-secondary btn-sm" href="cartilla--profesional-demo-uno.html" tabindex="-1" aria-hidden="true">Ver ficha <svg  viewBox="0 0 20 20"  width="18" height="18"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
-</a></div>
-</article>
-<article class="plan-card prov-card" aria-labelledby="pv-sanatorio-demo-central">
-  <div class="plan-card-top"><span class="type-pill">Sanatorio</span><span class="demo-text">Ejemplo</span></div>
-  <h3 id="pv-sanatorio-demo-central"><a href="cartilla--sanatorio-demo-central.html">Sanatorio DEMO Central</a></h3>
-  <dl class="prov-facts">
-    <div><dt>Especialidades</dt><dd>Clínica médica, Ginecología y obstetricia, Guardia y urgencias, Pediatría</dd></div>    <div><dt>Ubicación</dt><dd>Ciudad DEMO Norte · Zona DEMO 1</dd></div>
-    <div><dt>Teléfono</dt><dd>0000 000 000</dd></div>  </dl>
-  <div class="plan-card-actions"><span></span><a class="btn btn-secondary btn-sm" href="cartilla--sanatorio-demo-central.html" tabindex="-1" aria-hidden="true">Ver ficha <svg  viewBox="0 0 20 20"  width="18" height="18"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
-</a></div>
-</article>
-</div>
-      
-  <div class="info-note catalog-note"><svg  viewBox="0 0 20 20"  fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="8"/><path d="M10 9v5M10 6.2v.1"/></svg>
-<p>La cartilla puede cambiar. Antes de tu atención, confirma con el prestador o con SIME que la cobertura sigue vigente.</p></div>
-</div>
+  <p class="gm-empty" hidden>No encontramos profesionales con esa búsqueda. Probá con otra especialidad o con otro día.</p>
+  <p class="gm-fuente">Fuente: Guía Médica 2027 · SIME Medicina Prepaga (PDF oficial). Los días y horarios pueden cambiar: confirmá tu turno antes de asistir.</p>
+</div></section>
+<script src="js/guia.js" defer></script>
 </main>
 
 
@@ -294,7 +731,7 @@
                   </ul>
       </nav>
       <p class="ft-copy">© 2026 SIME Medicina Prepaga. Todos los derechos reservados.</p>
-      <p class="ft-dev">Desarrollado por Vector <span class="ft-ver">· v0.9.52-logos-licitaciones</span></p>
+      <p class="ft-dev">Desarrollado por Vector <span class="ft-ver">· v0.9.53-guia-medica</span></p>
       <span class="trace-cross"><span class="sime-tag" data-sime="SIME-31">SIME-31 diseño adaptable</span><span class="sime-tag" data-sime="SIME-32">SIME-32 accesibilidad</span><span class="sime-tag" data-sime="SIME-33">SIME-33 velocidad</span></span>
     </div>
   </div>
