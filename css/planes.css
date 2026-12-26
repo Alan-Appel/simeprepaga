@@ -1017,3 +1017,5 @@ a.cl-cover:hover, a.cl-cover:focus-visible { color: #fff; }
 a.cl-cover:hover .cl-cover-name, a.cl-cover:focus-visible .cl-cover-name { color: #7FD8BE; }
 
 .fb-sb.is-logo img { width: auto; height: 2.9em; display: block; filter: drop-shadow(0 1px 6px rgba(0, 0, 0, .25)); }
+
+.cl-cover-sb { position: absolute; left: 9%; bottom: 5%; z-index: 2; width: 36%; height: auto; filter: drop-shadow(0 1px 4px rgba(0, 0, 0, .3)); }
