@@ -1,4 +1,3 @@
-/* Comparador de planes oficiales (16/12/2026): cambia el par sin recargar, filtra «solo diferencias» y mantiene la URL. */
 (function () {
   var root = document.getElementById('cmp');
   if (!root) return;
@@ -23,7 +22,6 @@
       }
       tr.hidden = !show;
     });
-    // Filas que solo tiene uno de los dos planes: se muestran aparte, en dos columnas, tal como las detalla cada plan.
     root.querySelectorAll('.cx-cat').forEach(function (c) {
       var solo = c.querySelector('.cx-solo'), cols = solo && solo.querySelector('.cx-solo-cols'), n = 0;
       if (cols) {
@@ -39,7 +37,9 @@
           var who = inA ? a : b, td = tr.querySelector('td[data-plan="' + who + '"]');
           var item = document.createElement('div'); item.className = 'cx-solo-item';
           var h = document.createElement('p'); h.className = 'cx-solo-k'; h.textContent = tr.querySelector('th').textContent;
-          item.appendChild(h); item.insertAdjacentHTML('beforeend', td.innerHTML);
+          item.appendChild(h);
+          
+          [].forEach.call(td.childNodes, function (nd) { item.appendChild(nd.cloneNode(true)); });
           boxes[who].appendChild(item); tr.hidden = true; n++;
         });
         ordered.forEach(function (s) {

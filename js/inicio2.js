@@ -1,4 +1,3 @@
-/* Maqueta Inicio v2: portada con imagen por línea (el texto no cambia) y riel de líneas. */
 (function () {
   var KV = {
     azul: { foto: 'azul.webp', logo: 'azul-logo.png', n: 'Azul', alt: 'Un hombre de barba canosa y camisa azul mira hacia adelante.' },
@@ -8,12 +7,14 @@
     elite: { foto: 'elite.webp', logo: 'elite-logo.png', n: 'Elite', alt: 'Una pareja adulta sonríe abrazada.' }
   };
   var ORDER = ['azul', 'vida', 'dorado', 'maternidad', 'elite'];
+  
+  function own(k) { return Object.prototype.hasOwnProperty.call(KV, k); }
   var kv = document.getElementById('kv'), pe = document.getElementById('kv-person'), bd = document.getElementById('kv-badge'), wd = document.getElementById('kv-word');
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, timer = null, DUR = 6000;
   ORDER.forEach(function (k) { var im = new Image(); im.src = 'img/kv/' + KV[k].foto; });
   function tabs(k) { kv.querySelectorAll('.kv-tabs button').forEach(function (b) { b.setAttribute('aria-selected', b.dataset.go === k ? 'true' : 'false'); var i = b.querySelector('i'); i.style.animation = 'none'; i.offsetWidth; i.style.animation = ''; }); }
   function show(k, instant) {
-    if (!KV[k]) return;
+    if (!own(k)) return;
     var set = function () { kv.dataset.plan = k; pe.src = 'img/kv/' + KV[k].foto; pe.alt = KV[k].alt; bd.src = 'img/planes/' + KV[k].logo; bd.alt = 'Plan ' + KV[k].n; wd.textContent = KV[k].n; tabs(k); };
     if (instant) { set(); return; }
     kv.classList.add('is-out'); setTimeout(function () { set(); requestAnimationFrame(function () { kv.classList.remove('is-out'); }); }, 320);
@@ -25,7 +26,7 @@
   kv.addEventListener('mouseenter', function () { kv.classList.add('is-paused'); });
   kv.addEventListener('mouseleave', function () { kv.classList.remove('is-paused'); });
   kv.addEventListener('pointermove', function (e) { var r = kv.getBoundingClientRect(); kv.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100) + '%'); kv.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100) + '%'); });
-  var h0 = (location.hash || '').slice(1); show(KV[h0] ? h0 : 'azul', true); play();
+  var h0 = (location.hash || '').slice(1); show(own(h0) ? h0 : 'azul', true); play();
 
   var L = [
     { n: 'Vida', v: 'Vida · Vida Plus', c: '#5B9BBD', s: '#EAF3F8', w: ['#2F6F92', '#A9D3E6'], foto: 'vida-foto.webp', logo: 'vida-logo.png' },
@@ -59,7 +60,6 @@ document.querySelectorAll('[data-rail]').forEach(function (b) { b.addEventListen
   });
 })();
 
-/* Contacto bajo la portada: la tarjeta baja al entrar en pantalla (sin animación con «reducir movimiento»). */
 (function () {
   var c = document.querySelector('.i2-contact.is-top');
   if (!c || !('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;

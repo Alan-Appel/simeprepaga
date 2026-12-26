@@ -1,6 +1,3 @@
-/* Folleto digital del plan (14/12/2026): visor con efecto de pasar página.
-   Escritorio: doble página (1-2, 3-4…). Celular (< 760 px): una página a la vez.
-   Teclado: ← → (páginas), Inicio/Fin, Esc (cerrar). Con «reducir movimiento» cambia de página sin animación. */
 (function () {
   'use strict';
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -48,7 +45,6 @@
       dotsBox.innerHTML = html;
     }
 
-    // Hoja que gira: frente = página que se va; dorso = página que llega.
     function leaf(frontN, backN, dir) {
       var l = document.createElement('div');
       l.className = 'fb-leaf ' + (dir > 0 ? 'is-fwd' : 'is-back') + (single() ? ' is-solo' : '');
@@ -79,7 +75,6 @@
         cur = n; paint();
         if (dir < 0) { l = leaf(neu[0], null, -1); l.classList.add('is-in'); }
       } else if (dir > 0) {
-        // Gira la página derecha actual; debajo ya está la derecha nueva; el dorso muestra la izquierda nueva.
         l = leaf(old[1] || old[0], neu[0], 1);
         pages.forEach(function (pg) { pg.hidden = true; pg.classList.remove('is-left', 'is-right'); });
         show(old[0], 'is-left'); if (neu[1]) show(neu[1], 'is-right');
@@ -123,7 +118,6 @@
     next.addEventListener('click', function () { go(cur + step()); });
     dotsBox.addEventListener('click', function (e) { var b = e.target.closest('[data-fb-dot]'); if (b) go(+b.dataset.fbDot); });
     dlg.querySelector('[data-fb-close]').addEventListener('click', close);
-    // Clic fuera del libro (en el fondo) cierra.
     dlg.addEventListener('click', function (e) { if (e.target === dlg) close(); });
     dlg.addEventListener('keydown', function (e) {
       if (e.target.closest('input, textarea')) return;
@@ -142,7 +136,6 @@
       var b = e.target.closest('[data-fb-go]'); if (!b) return;
       toggleIdx(false); go(+b.dataset.fbGo, idxBtn);
     });
-    // Enlaces al explorador: en la misma página se cierra el folleto y se va a la categoría.
     dlg.addEventListener('click', function (e) {
       var a = e.target.closest('a[href]'); if (!a) return;
       var u = new URL(a.href, location.href);
@@ -160,7 +153,6 @@
       });
     }
     narrow.addEventListener('change', function () { if (dlg.open) { cur = first(cur); paint(); } });
-    // Deslizar en celular.
     var x0 = null;
     book.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
     book.addEventListener('touchend', function (e) {

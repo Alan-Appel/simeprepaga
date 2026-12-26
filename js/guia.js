@@ -1,6 +1,5 @@
-/* Guía Médica 2027: folleto con efecto de pasar página + búsqueda rápida. */
 (function () {
-  /* ---------- Folleto ---------- */
+  
   var gb = document.querySelector('[data-gb]');
   if (gb) {
     var book = gb.querySelector('[data-gb-book]');
@@ -14,7 +13,6 @@
     var mq = window.matchMedia('(min-width: 1001px)');
     var spread = mq.matches, cur = 1, busy = false;
     var page = function (n) { return pages[n - 1]; };
-    // En doble página: tapa sola a la derecha, luego pares 2-3, 4-5, …
     var leftOf = function (n) { return n <= 1 ? 0 : (n % 2 ? n - 1 : n); };
     var view = function (n) { if (!spread) return [n]; var l = leftOf(n); return l === 0 ? [0, 1] : [l, Math.min(l + 1, total + 1)]; };
 
@@ -39,7 +37,6 @@
         if (v <= shown[0]) last = o.value;
       });
       sel.value = best || last;
-      // precarga de las páginas vecinas
       [shown[0] - 2, shown[0] - 1, shown[shown.length - 1] + 1, shown[shown.length - 1] + 2].forEach(function (k) { var p = page(k); if (p) p.querySelector('img').loading = 'eager'; });
     }
 
@@ -62,7 +59,6 @@
       if (reduce) { show(n); return; }
       busy = true;
       if (spread) {
-        // la hoja que gira: de la derecha a la izquierda (avanzar) o al revés (volver)
         var front = dir > 0 ? page(a[1]) : page(a[0]);
         var back = dir > 0 ? page(b[0]) : page(b[1]);
         var keepL = dir > 0 ? a[0] : b[0], keepR = dir > 0 ? b[1] : a[1];
@@ -114,7 +110,7 @@
     show(h ? Math.min(total, +h[1]) : 1);
   }
 
-  /* ---------- Búsqueda rápida ---------- */
+  
   var q = document.getElementById('gm-q');
   if (!q) return;
   var days = document.querySelectorAll('.gm-day');
@@ -153,7 +149,11 @@
           tramo = k;
           var g = document.createElement('div'); g.className = 'gm-group'; g.setAttribute('role', 'row');
           var c = cuenta[k];
-          g.innerHTML = '<div role="cell"><strong>' + (k === 'm' ? 'Por la mañana' : 'Por la tarde') + '</strong><span>' + dia + ' · ' + c + (c === 1 ? ' profesional' : ' profesionales') + '</span></div>';
+          
+          var cell = document.createElement('div'), st = document.createElement('strong'), sp = document.createElement('span');
+          cell.setAttribute('role', 'cell'); st.textContent = k === 'm' ? 'Por la mañana' : 'Por la tarde';
+          sp.textContent = dia + ' · ' + c + (c === 1 ? ' profesional' : ' profesionales');
+          cell.appendChild(st); cell.appendChild(sp); g.appendChild(cell);
           grid.appendChild(g);
         }
       }

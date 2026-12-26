@@ -1,5 +1,10 @@
-/* SIME web · comportamiento progresivo. Todo funciona sin JavaScript; esto solo mejora la experiencia.
-   No usa cookies, almacenamiento ni servicios externos. */
+window.dataLayer = window.dataLayer || [];
+if (!window.SIME_ANALYTICS) {
+  (function () {
+    var c = document.getElementById('sime-analytics-config');
+    try { window.SIME_ANALYTICS = c && c.type === 'application/json' ? JSON.parse(c.textContent) : {}; } catch (e) { window.SIME_ANALYTICS = {}; }
+  })();
+}
 (function () {
   'use strict';
   var doc = document.documentElement;
@@ -11,7 +16,7 @@
   var toastTimer;
   function toast(msg) { var t = $('#toast'); if (!t) return; t.textContent = msg; t.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(function () { t.hidden = true; }, 3200); }
 
-  /* Aviso de vista previa: altura para el encabezado fijo + botón "Ver IDs SIME" */
+  
   var strip = $('#demo-strip');
   function measureStrip() { var fixed = strip && getComputedStyle(strip).position === 'sticky'; doc.style.setProperty('--strip-h', (fixed ? strip.offsetHeight : 0) + 'px'); }
   window.addEventListener('resize', measureStrip); measureStrip();
@@ -22,14 +27,14 @@
     ids.textContent = on ? 'Ocultar IDs SIME' : 'Ver IDs SIME';
   });
 
-  /* Buscador */
+  
   var sBtn = $('[data-js="toggle-search"]'), sPanel = $('#search-panel');
   if (sBtn && sPanel) sBtn.addEventListener('click', function () {
     var open = sPanel.hidden; sPanel.hidden = !open; sBtn.setAttribute('aria-expanded', String(open));
     if (open) $('#q').focus();
   });
 
-  /* Menú móvil (SIME-03) con foco atrapado y Escape */
+  
   var menu = $('#mobile-menu'), openBtn = $('[data-js="open-menu"]'), lastFocus = null;
   function openMenu() { lastFocus = document.activeElement; menu.hidden = false; document.body.style.overflow = 'hidden'; openBtn.setAttribute('aria-expanded', 'true'); $('[data-js="close-menu"]').focus(); }
   function closeMenu() { if (menu.hidden) return; menu.hidden = true; document.body.style.overflow = ''; openBtn.setAttribute('aria-expanded', 'false'); if (lastFocus) lastFocus.focus(); }
@@ -47,16 +52,16 @@
     });
   }
 
-  /* Botones desactivados por datos pendientes (WhatsApp) */
+  
   document.addEventListener('click', function (ev) {
     var el = ev.target.closest('[aria-disabled="true"]');
     if (el && el.tagName === 'BUTTON') { ev.preventDefault(); toast('El WhatsApp de ventas se habilita cuando SIME apruebe el número.'); }
   });
 
-  /* Comparador: interruptor "solo diferencias" se aplica al cambiar */
+  
   $all('[data-autosubmit]').forEach(function (el) { el.addEventListener('change', function () { el.form.submit(); }); });
 
-  /* Catálogo: barra inferior con planes marcados (máximo configurable) */
+  
   var form = $('#compare-form');
   if (form) {
     var max = Number(form.getAttribute('data-max')) || 3;
@@ -94,20 +99,19 @@
     refresh();
   }
 
-  /* SIME-27: atribución de campaña. Los UTM de la página de entrada se conservan solo durante la visita
-     (sessionStorage, sin cookies) y viajan en campos ocultos del formulario. */
+  
   try {
     var qs = new URLSearchParams(location.search), keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
     var stored = JSON.parse(sessionStorage.getItem('sime_attr') || 'null');
     if (!stored) { stored = { landing: location.pathname }; keys.forEach(function (k) { if (qs.get(k)) stored[k] = qs.get(k).slice(0, 100); }); sessionStorage.setItem('sime_attr', JSON.stringify(stored)); }
     $all('input[data-attr]').forEach(function (i) { var k = i.getAttribute('data-attr'); if (!i.value && stored[k]) i.value = stored[k]; });
-  } catch (e) { /* sin almacenamiento: se envía "sin atribución" */ }
+  } catch (e) {  }
 
-  /* Foco en el resumen de errores tras un envío con errores */
+  
   var summary = $('#error-summary');
   if (summary) summary.focus();
 
-  /* Cotización en 3 pasos (SIME-10). Sin JavaScript se ve todo en una página y el servidor valida igual. */
+  
   var wiz = $('form[data-wizard]');
   if (wiz) {
     var steps = $all('fieldset[data-step]', wiz), stepper = $('[data-stepper]'), current = 1;
@@ -176,16 +180,15 @@
       for (var s = 1; s <= 2; s++) { if (Object.keys(check(s)).length) { ev.preventDefault(); go(s, false); showErrors(s, check(s)); return; } }
       var btn = $('button[type=submit]', wiz); btn.setAttribute('aria-disabled', 'true'); btn.textContent = 'Enviando…';
     });
-    // Tras un error del servidor, abrir el primer paso con errores (o el 1).
     var firstErr = wiz.querySelector('[aria-invalid="true"]'), start = firstErr ? Number(firstErr.closest('fieldset[data-step]').getAttribute('data-step')) : 1;
     go(start, false);
     if (summary && start) { var fsS = steps[start - 1]; fsS.insertBefore(summary, fsS.children[1]); summary.focus(); }
   }
 
-  /* Evita doble envío en el resto de formularios */
+  
   $all('form.form-card:not([data-wizard])').forEach(function (f) { f.addEventListener('submit', function () { var b = $('button[type=submit]', f); if (b) { b.setAttribute('aria-disabled', 'true'); } }); });
 
-  /* Planes destacados en celular: desplazamiento lateral con botones, contador y teclado */
+  
   var fpList = $('#fp-list'), fpNav = $('[data-js="fp-nav"]');
   if (fpList && fpNav) {
     var fpItems = $all('.fp', fpList), fpPrev = $('[data-js="fp-prev"]', fpNav), fpNext = $('[data-js="fp-next"]', fpNav), fpCount = $('[data-js="fp-count"]', fpNav);
@@ -210,13 +213,13 @@
     fpPrev.addEventListener('click', function () { fpGo(fpIndex() - 1); });
     fpNext.addEventListener('click', function () { fpGo(fpIndex() + 1); });
     var fpT; fpList.addEventListener('scroll', function () { clearTimeout(fpT); fpT = setTimeout(fpUpdate, 60); }, { passive: true });
-    /* Al llegar con Tab a una tarjeta, se la muestra entera */
+    
     fpList.addEventListener('focusin', function (e) { var it = e.target.closest('.fp'); if (it && fpMq.matches) fpGo(fpItems.indexOf(it)); });
     if (fpMq.addEventListener) fpMq.addEventListener('change', fpSetup);
     window.addEventListener('resize', fpSetup); fpSetup();
   }
 
-  /* SIME-09 · Orientador: hasta 3 prioridades; al llegar el resultado, el foco va al título */
+  
   var needs = $('[data-js="adv-needs"]');
   if (needs) {
     var max = parseInt(needs.getAttribute('data-max'), 10) || 3, boxes = $all('input[type="checkbox"]', needs), note = $('[data-js="adv-limit"]', needs);
@@ -230,9 +233,7 @@
   var advRes = $('#resultado');
   if (advRes && location.hash === '#resultado') { advRes.focus({ preventScroll: true }); }
 
-  /* SIME-37 · Medición sin datos personales. Los eventos van a window.dataLayer (no sale del navegador);
-     solo si la analítica está autorizada y la persona aceptó, GA4 / Tag Manager los leen.
-     Lista cerrada de campos; se descarta cualquier valor que parezca correo, teléfono o documento. */
+  
   var AN = window.SIME_ANALYTICS || {}, ALLOWED = ['plan', 'plans_count', 'form', 'cta', 'location', 'step', 'document', 'category', 'para', 'needs_count', 'offer', 'result_count', 'page_type', 'link_type'];
   function clean(v) {
     if (typeof v === 'number') return isFinite(v) ? v : undefined;
@@ -269,7 +270,7 @@
     f.addEventListener('submit', function () { track('form_submit_attempt', { form: type }); });
   });
 
-  /* Preferencias de cookies (solo existe si la analítica está autorizada y configurada) */
+  
   var cb = $('#cookie-banner');
   if (cb && AN.enabled) {
     function setConsent(v) {
@@ -285,8 +286,7 @@
     $all('[data-js="cookies-open"]').forEach(function (b) { b.addEventListener('click', function () { cb.hidden = false; $('[data-js="cookies-deny"]', cb).focus(); }); });
   }
 
-  /* Catálogo (SIME-06): cambiar de categoría, de plan o la selección para comparar sin recargar
-     toda la página. Sin JavaScript (o si algo falla) los enlaces navegan de forma normal. */
+  
   var cat = $('#catalogo');
   var stickyIO = null;
   function watchCta() {
@@ -299,7 +299,7 @@
         if (e.target === cta) past = !e.isIntersecting && e.boundingClientRect.top < 0;
         else footer = e.isIntersecting;
       });
-      /* Solo en celular, cuando el botón principal ya no se ve y sin tapar el pie */
+      
       bar.hidden = !window.matchMedia('(max-width: 760px)').matches || !past || footer;
     });
     stickyIO.observe(cta); if (foot) stickyIO.observe(foot);
@@ -308,6 +308,9 @@
   if (cat && window.fetch && window.DOMParser && history.pushState) {
     var busy = false;
     var swap = function (url, push, from) {
+      
+      var dest; try { dest = new URL(url, location.href); } catch (e) { dest = null; }
+      if (!dest || dest.origin !== location.origin) { location.href = url; return; }
       if (busy) return; busy = true; cat.setAttribute('aria-busy', 'true');
       fetch(url, { headers: { Accept: 'text/html' }, credentials: 'same-origin' })
         .then(function (r) { if (!r.ok) throw new Error('http'); return r.text(); })
@@ -345,7 +348,6 @@
   }
 })();
 
-/* Pie (12/12/2026): en celular los grupos de enlaces son acordeones; en escritorio quedan abiertos y fijos. Sin JS, abiertos. */
 (function () {
   var acc = [].slice.call(document.querySelectorAll('.ft-acc'));
   if (!acc.length || !window.matchMedia) return;
@@ -364,7 +366,6 @@
   if (mq.addEventListener) mq.addEventListener('change', sync); else if (mq.addListener) mq.addListener(sync);
 })();
 
-/* v0.9.33 · Menú «Planes» desplegable: botón con aria-expanded; se cierra con Escape, al hacer clic afuera o al salir con el foco. */
 (function () {
   document.querySelectorAll('[data-js="nav-dd"]').forEach(function (dd) {
     var btn = dd.querySelector('.nav-dd-btn');

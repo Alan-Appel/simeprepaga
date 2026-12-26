@@ -1,11 +1,7 @@
-/* Inicio con identidad de SIME (v0.8.3). Solo se carga en la portada.
-   Lenguaje tomado de las campañas: fotografía humana en marcos redondeados, curva azul-verde,
-   tarjeta blanca sobre fondo niebla, títulos Manrope que combinan fino y negrita. */
 .is-home main { overflow-x: clip; }
 .hx-eyebrow { margin: 0; font-family: var(--font-display); font-size: .8125rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--ok-ink); }
 .hx-green { color: var(--ok-ink); }
 
-/* ---------- 1. Portada ---------- */
 .hx { position: relative; isolation: isolate; padding: var(--s-48) 0 var(--s-64); background: linear-gradient(180deg, #F2F0F3 0%, #F2F0F3 72%, var(--surface) 100%); }
 .hx-swoosh { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
 .hx-grid { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); gap: var(--s-48); align-items: center; }
@@ -25,13 +21,11 @@
 .hx-badge { position: absolute; left: 9%; bottom: 10%; width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; background: var(--sime-blue); color: #fff; box-shadow: 0 10px 24px -8px rgba(26, 45, 94, .6); }
 .hx-badge svg { width: 30px; height: 30px; }
 
-/* Composición de marca cuando no hay foto autorizada: mismo marco, sin parecer un vacío. */
 .ph-brand { display: block; width: 100%; height: 100%; color: #fff; background: linear-gradient(135deg, var(--sime-blue) 0%, #2E6E95 55%, var(--sime-green) 100%); }
 .ph-brand svg { width: 100%; height: 100%; display: block; }
 .hx-sm-1 .ph-brand { background: linear-gradient(160deg, var(--sime-green) 0%, #2E6E95 100%); }
 .hx-sm-2 .ph-brand { background: linear-gradient(200deg, #2E6E95 0%, var(--sime-blue) 100%); }
 
-/* Selector por tipo: la tarjeta blanca de la campaña, apoyada sobre la portada. */
 .hx-finder { position: relative; margin-top: var(--s-48); display: grid; gap: var(--s-16); padding: var(--s-24) var(--s-32) var(--s-32); background: var(--surface); border-radius: 28px; box-shadow: 0 1px 2px rgba(24, 33, 58, .06), 0 24px 48px -24px rgba(24, 33, 58, .22); }
 .hf-head { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s-8) var(--s-16); flex-wrap: wrap; }
 .hf-head h2 { font-size: clamp(1.25rem, 1.1rem + .6vw, 1.5rem); }
@@ -47,7 +41,6 @@
 .ac-arrow { color: var(--sime-blue); }
 .hx-note { margin-top: var(--s-12); font-size: .8125rem; color: var(--ink-2); }
 
-/* ---------- 3. Planes destacados ---------- */
 .fx { display: block; padding-top: var(--s-48); }
 .fx .wrap { width: 100%; }
 .fx .featured-list .fp { padding: 0; gap: 0; grid-template-rows: auto 1fr; border-radius: 24px; overflow: hidden; }
@@ -63,7 +56,6 @@
 .fx-body { display: grid; grid-template-rows: auto auto 1fr auto; gap: var(--s-12); padding: var(--s-24); }
 .fx .fp-name { font-size: 1.5rem; letter-spacing: -.02em; }
 
-/* ---------- 4. Cotización ---------- */
 .qx-band { padding-block: var(--s-48); }
 .qx { position: relative; overflow: hidden; isolation: isolate; display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: var(--s-48); align-items: center; padding: var(--s-48) var(--s-48); border-radius: 32px; background: linear-gradient(120deg, var(--sime-blue-deep) 0%, var(--sime-blue) 60%, #2E6E95 100%); color: #fff; }
 .qx-curve { position: absolute; right: 0; top: 0; width: 60%; height: 100%; z-index: -1; }
@@ -76,7 +68,6 @@
 .qx-steps h3 { color: #fff; font-size: 1.0625rem; }
 .qx-steps p { color: #DCE6F5; font-size: var(--fs-14); }
 
-/* ---------- 5. Respaldo ---------- */
 .bx-band { padding-top: var(--s-32); }
 .bx { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: var(--s-64); align-items: center; }
 .bx-art { position: relative; padding-bottom: var(--s-32); }
@@ -91,7 +82,6 @@
 .bx-copy h2 { font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.5rem); }
 .bx-lead { font-size: 1.0625rem; color: var(--ink-2); max-width: 44ch; }
 
-/* ---------- Adaptación ---------- */
 @media (max-width: 1020px) {
   .hx-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s-32); }
   .qx { grid-template-columns: minmax(0, 1fr); padding: var(--s-32); gap: var(--s-24); }

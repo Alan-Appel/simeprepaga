@@ -1,5 +1,3 @@
-/* Campaña flotante de SIME. Aparece a los 5 s; la portada se pide recién al aparecer y el video solo al reproducir.
-   Cerrada, no vuelve durante la sesión (sessionStorage). Sin audio hasta que la persona reproduce. */
 (function () {
   var box = document.querySelector('[data-camp]');
   if (!box) return;
@@ -12,7 +10,6 @@
 
   function show() {
     box.hidden = false;
-    // Solo la imagen de la versión visible (tarjeta en escritorio, mini en celular).
     box.querySelectorAll('img[data-src]').forEach(function (img) {
       if (img.offsetParent === null && getComputedStyle(img).position !== 'fixed') return;
       img.src = img.getAttribute('data-src'); img.removeAttribute('data-src');

@@ -1,7 +1,3 @@
-/* Explorador de coberturas de la página del plan (12/12/2026).
-   Sin JavaScript se ven todas las prestaciones agrupadas por categoría (HTML indexable).
-   Con JavaScript: buscador con sugerencias (sin tildes, coincidencia parcial y sinónimos), filtros por categoría
-   y listas resumidas con «Ver las N prestaciones». No hay IA: busca sobre los datos cargados en la página. */
 (function () {
   var root = document.querySelector('[data-explorer]');
   if (!root) return;
@@ -33,8 +29,6 @@
   function tokens(q) {
     return norm(q).split(' ').filter(function (t) { return t && STOP.indexOf(' ' + t + ' ') < 0; });
   }
-  // Coincidencia al comienzo de cada palabra, sin tildes, con variantes habituales:
-  // «cardiologo» encuentra «cardiología», «pediatra» encuentra «pediatría»; «eco» no encuentra «ginecología».
   function hit(t, hay) {
     hay = ' ' + hay;
     if (hay.indexOf(' ' + t) >= 0) return true;
@@ -96,7 +90,6 @@
     syncPanel();
   }
 
-  // ---------- Sugerencias (combobox con lista)
   var active = -1, options = [];
   function closeSug() {
     sug.hidden = true; sug.innerHTML = ''; options = []; active = -1;
@@ -189,7 +182,6 @@
     });
   });
 
-  // Enlaces directos: #<prestación> abre su ficha; #cat-<categoría> filtra; ?q= precarga la búsqueda.
   function fromHash() {
     var h = decodeURIComponent(location.hash.slice(1));
     if (!h) return;
@@ -200,7 +192,6 @@
       goCat(h.slice(4), false);
     }
   }
-  // «Lo que ofrece el plan» → la categoría correspondiente del explorador (sin búsqueda activa).
   function goCat(cat, push) {
     state.q = ''; input.value = ''; state.cat = cat; render();
     var g = document.getElementById('cat-' + cat);
@@ -214,7 +205,6 @@
     });
   });
 
-  // ---------- Detalle de la prestación (panel a la derecha; en celular, panel inferior)
   var panel = root.querySelector('[data-panel]');
   var mqWide = window.matchMedia('(min-width: 1024px)');
   var current = null, lastFocus = null;
@@ -283,7 +273,6 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && panel.classList.contains('is-sheet')) closeSheet(); });
   mqWide.addEventListener('change', function () { closeSheet(); syncPanel(); });
 
-  // ---------- Ordenar cada lista: como en el documento o A–Z
   groups.forEach(function (g) {
     var w = g.querySelector('[data-sort-wrap]'), sel = g.querySelector('[data-sort]'), ul = g.querySelector('.pp-list');
     w.hidden = false;
@@ -298,7 +287,6 @@
 
   var q0 = new URLSearchParams(location.search).get('q');
   root.classList.add('x-on');
-  // Categorías dentro de un selector desplegable (pedido de Alan 14/12: no ocupar varias filas con botones).
   var toggle = root.querySelector('[data-cat-toggle]');
   function menu(open) {
     filters.hidden = !open; toggle.setAttribute('aria-expanded', String(open));
@@ -321,7 +309,6 @@
   window.addEventListener('hashchange', fromHash);
 })();
 
-/* Navegación por secciones de la página del plan: marca la sección visible (aria-current) con un indicador. */
 (function () {
   var nav = document.querySelector('[data-secnav]');
   if (!nav || !('IntersectionObserver' in window)) return;
@@ -341,7 +328,6 @@
   }, { passive: true });
 })();
 
-/* «Lo que ofrece»: bolsas que se despliegan de a una (botón con aria-expanded). Sin JavaScript se ve todo. */
 (function () {
   var box = document.querySelector('[data-offer]');
   if (!box) return;
@@ -356,5 +342,4 @@
     b.hidden = false; panels[i].hidden = true;
     b.addEventListener('click', function () { open(b.getAttribute('aria-expanded') === 'true' ? -1 : i); });
   });
-  // Un enlace a una categoría del explorador desde una bolsa abierta sigue funcionando (data-goto-cat en planes.js).
 })();

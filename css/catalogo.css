@@ -1,9 +1,8 @@
-/* Catálogo de planes (SIME-06): navegación, presentación y cobertura. Solo se carga en /planes. */
 .is-catalog main { background: linear-gradient(180deg, #F4F5F9 0%, #F8F9FC 60%, #fff 100%); }
 .cat-page { position: relative; overflow: hidden; padding-bottom: var(--s-64); }
 .cat-curves { position: absolute; inset: 0 0 auto; width: 100%; height: 760px; pointer-events: none; }
 .cat-page > .wrap { position: relative; }
-/* El catálogo usa un ancho mayor; encabezado, franja y pie se alinean con él solo en esta página. */
+
 .is-catalog .wrap { max-width: 1296px; }
 
 .cat-head { display: grid; grid-template-columns: auto 1fr; gap: var(--s-32); align-items: end; padding: var(--s-32) 0 var(--s-24); }
@@ -22,10 +21,8 @@
 .cat-cov { grid-column: 3; }
 .cat-compare, .cat-more { grid-column: 1 / -1; }
 
-/* Tarjetas base */
 .cat-nav, .cat-plan, .cat-cov, .cm-card, .cat-compare { background: var(--surface); border-radius: 24px; box-shadow: 0 1px 2px rgba(24,33,58,.05), 0 14px 36px rgba(24,33,58,.08); }
 
-/* Navegación lateral */
 .cat-nav { padding: 8px; }
 .cn-group { border-radius: 18px; }
 .cn-group + .cn-group { margin-top: 4px; }
@@ -45,7 +42,6 @@
 .cn-group li a:hover { background: var(--surface-2); color: var(--sime-blue); }
 .cn-group li a[aria-current] { background: var(--sime-green-soft); color: var(--sime-blue); box-shadow: inset 3px 0 0 var(--sime-green); }
 
-/* Presentación del plan */
 .cat-plan { padding: 12px; overflow: hidden; display: flex; flex-direction: column; }
 .cat-plan-body { flex: 1; display: flex; flex-direction: column; }
 .cat-actions { margin-top: auto !important; padding-top: var(--s-24); }
@@ -73,7 +69,6 @@
 .cat-link.is-off { color: var(--ink-2); font-weight: 600; font-size: var(--fs-14); }
 .cat-link--doc { border-left: 1px solid var(--line); padding-left: var(--s-16); }
 
-/* Cobertura del plan */
 .cat-cov { padding: var(--s-24); }
 .cat-cov h2, .cm-card h2 { font-family: var(--font-display); font-size: 1.5rem; font-weight: 800; letter-spacing: -.02em; }
 .cat-cov h2 span, .cm-card h2 span { color: var(--ok-ink); }
@@ -95,14 +90,12 @@
 .cc-list .cc-inc .cc-st { color: var(--ok-ink); }
 .cc-list .cc-ni .cc-st { color: var(--ni-ink); }
 
-/* Selección para comparar */
 .cat-compare { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-12); padding: var(--s-12) var(--s-16) var(--s-12) var(--s-24); }
 .cat-compare p { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .cat-compare .cb-item { display: inline-flex; align-items: center; gap: 2px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 999px; padding: 2px 4px 2px 12px; font-weight: 600; font-size: var(--fs-14); }
 .cat-compare .cb-item a { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; color: var(--ink-2); }
 .cat-compare .cb-item a:hover { background: var(--line); }
 
-/* Complementaria */
 .cat-more { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-16); margin-top: var(--s-8); align-items: start; }
 .cm-detail { grid-row: span 2; }
 .cm-card.cm-detail h2 { display: block; }
@@ -116,14 +109,12 @@
 .cm-detail .accordion { border-radius: 16px; }
 .cat-sticky { display: none; }
 
-/* Tableta */
 @media (max-width: 1100px) {
   .cat-grid { grid-template-columns: 240px minmax(0, 1fr); }
   .cat-cov { grid-column: 2; }
   .cm-detail { grid-column: 1 / -1; grid-row: auto; }
 }
 
-/* Celular: selector visual arriba y una sola columna, sin apilar las tres áreas tal cual */
 @media (max-width: 760px) {
   .cat-head { grid-template-columns: 1fr; gap: 8px; padding: var(--s-24) 0 var(--s-16); }
   .cat-lead { border-left: 0; padding-left: 0; }
@@ -157,7 +148,7 @@
   .cat-more { grid-template-columns: 1fr; gap: var(--s-12); margin-top: 0; }
   .cat-page { padding-bottom: var(--s-16); }
   .cm-card { padding: var(--s-16); }
-  /* Barra fija: solo cuando el botón principal salió de la vista; deja su lugar al final */
+  
   .cat-sticky:not([hidden]) { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; background: var(--surface); border-top: 1px solid var(--line); box-shadow: 0 -8px 24px rgba(24,33,58,.08); padding: var(--s-12) var(--gutter-r) calc(var(--s-12) + env(safe-area-inset-bottom, 0px)) var(--gutter-l); gap: var(--s-12); align-items: center; }
   .cat-sticky .btn { flex: 1; }
   .cat-sticky .mc-name { font-weight: 700; color: var(--sime-blue); font-size: var(--fs-14); line-height: 1.2; }

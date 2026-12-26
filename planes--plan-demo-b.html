@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-3RJqC5Yo8rYxeG9rOxliybv/t2WtxH01XGza6AwwtQM='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Plan B · SIME Medicina Prepaga</title>
   <meta name="claude:search" content="Vista previa navegable del sitio web de SIME Medicina Prepaga en desarrollo, con planes y coberturas de ejemplo marcados como DEMO. Incluye catálogo de planes, fichas, comparador y formularios sin envío.">
@@ -17,11 +18,11 @@
   
   <meta name="twitter:card" content="summary">
     
-  <script id="sime-analytics-config">window.dataLayer=window.dataLayer||[];window.SIME_ANALYTICS={"enabled":false,"ga4":null,"gtm":null,"consent":null,"policy":"DEMO-2026-12","days":180,"cookie":"sime_cookies"};</script>
+  <script type="application/json" id="sime-analytics-config">{"enabled":false,"ga4":null,"gtm":null,"consent":null,"policy":"DEMO-2026-12","days":180,"cookie":"sime_cookies"}</script>
   <link rel="preload" href="fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/source-sans-3-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/sime.css?v=0.9.58-cache">
+  <link rel="stylesheet" href="css/sime.css?v=0.9.66-cer-sin-pausa">
     <link rel="icon" href="favicon.ico">
 </head>
 <body class="is-plan-page">
@@ -115,7 +116,7 @@
     <p class="small muted">El precio y la confirmación de cobertura los informa un asesor.</p>
                 <ul class="more-links">
       <li><a href="afiliacion__plan-plan-demo-b.html">Iniciar solicitud de afiliación</a></li>
-      <li><a href="cartilla__plan-plan-demo-b.html">Ver prestadores de este plan</a></li>      <li><a href="ofertas--oferta-demo-familias.html">Oferta vigente: Oferta DEMO para grupos familiares</a></li>      <li><a href="https://wa.me/595973929885?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20Plan%20B." rel="noopener">Consultar por WhatsApp</a></li>    </ul>
+      <li><a href="cartilla__plan-plan-demo-b.html">Ver prestadores de este plan</a></li>            <li><a href="https://wa.me/595973929885?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20Plan%20B." rel="noopener">Consultar por WhatsApp</a></li>    </ul>
   </div>
 </div></section>
 
@@ -196,14 +197,7 @@
 <p><strong>Vigencia de la información:</strong>
        sin fecha de actualización aprobada (contenido de ejemplo).            La cobertura definitiva la confirma un asesor.</p></div>
     </section>
-            <section aria-labelledby="pfaq-title" data-sime="SIME-21"><div class="block-head"><h2 id="pfaq-title">Preguntas frecuentes sobre este plan</h2><span class="demo-text">Ejemplo</span></div>
-      <div class="accordion"><details class="acc-item"><summary class="acc-trigger"><span class="acc-name">¿Qué incluye este plan?</span><svg class="chev" viewBox="0 0 20 20"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5"/></svg>
-</summary><div class="acc-panel"><div class="prose"><p>Respuesta DEMO: cada plan mostrará la cobertura aprobada por SIME en su ficha. Consulta con un asesor por el detalle.</p>
-</div>
-</div></details></div>
-      <p style="margin-top:12px"><a class="inline-link" href="preguntas-frecuentes.html">Ver todas las preguntas frecuentes</a></p>
-    </section>
-      </div>
+          </div>
     <aside class="side-stack" aria-label="Otros planes"><h2 style="font-size:1.25rem">Otros planes</h2><div class="related">
     <a href="planes--plan-demo-a.html"><span>Plan A <span class="small muted">· Individual</span></span><svg  viewBox="0 0 20 20"  width="18" height="18"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
 </a><a href="planes--plan-demo-c.html"><span>Plan C <span class="small muted">· Individual</span></span><svg  viewBox="0 0 20 20"  width="18" height="18"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
@@ -254,12 +248,9 @@
           <summary><h2 id="ft-h-planes">Nuestros planes</h2><svg class="chev ft-chev" viewBox="0 0 20 20"  width="18" height="18"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5"/></svg>
 </summary>
           <ul class="ft-links">
-            <li><a href="planes.html">Planes de salud</a></li>
-            <li><a href="comparar.html">Comparar planes</a></li>
-            <li><a href="orientador.html">Orientador de planes</a></li><li><a href="ofertas.html">Ofertas vigentes</a></li>            <li><a href="coberturas.html">Cobertura médica por necesidad</a></li>
-            <li><a href="empresas.html">Planes para empresas</a></li>
-            <li><a href="cotizar.html">Solicitar cotización</a></li>
-            <li><a href="afiliacion.html">Iniciar afiliación</a></li>
+            <li><a href="planes.html">Todos los planes</a></li>
+                                          <li><a href="planes--vida.html">Línea Vida</a></li>                              <li><a href="planes--dorado.html">Línea Dorado</a></li>                                                                                          <li><a href="planes--azul.html">Plan Azul</a></li>                                      <li><a href="comparar.html">Comparar planes</a></li>
+                         <li><a href="cotizar.html">Solicitar cotización</a></li>
           </ul>
         </details>
       </nav>
@@ -270,13 +261,11 @@
 </summary>
           <ul class="ft-links">
                                         <li><a href="sime.html">Quiénes somos</a></li>
-                                        <li><a href="respaldo-santa-barbara.html">Respaldo Santa Bárbara</a></li>
-                          <li><a href="cartilla.html">Cartilla médica</a></li>              <li><a href="tramites.html">Trámites</a></li>
-                                        <li><a href="documentos.html">Documentos</a></li>
-                                        <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
-                                                  <li><a href="beneficios.html">Beneficios para afiliados</a></li>
-                          <li><a href="novedades.html">Novedades y prevención</a></li>
-                      </ul>
+                                                      <li><a href="respaldo-santa-barbara.html">Respaldo Santa Bárbara</a></li>
+              <li><a href="cer.html">CER · Especialidades robóticas</a></li>                          <li><a href="cartilla.html">Cartilla médica</a></li>              <li><a href="tramites.html">Trámites</a></li>
+                                                      <li><a href="documentos.html">Documentos</a></li>
+                                                      <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+                                                            </ul>
         </details>
       </nav>
 
@@ -293,7 +282,11 @@
 </span>
               <span class="ft-ch-txt"><span class="ft-ch-lbl">WhatsApp comercial</span><a href="https://wa.me/595973929885?text=Hola%2C%20quiero%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer">Chateá con un asesor<span class="sr-only"> (se abre en una pestaña nueva)</span></a></span>
             </li>
-                                                <li>
+                                    <li>
+              <span class="ft-ch-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.6"/><rect x="16.5" y="13" width="4" height="6" rx="1.6"/><path d="M20 19a3 3 0 0 1-3 3h-3"/></svg></span>
+              <span class="ft-ch-txt"><span class="ft-ch-lbl">Call Center · turnos y consultas</span><a href="tel:+595213797200">021 37 97 200</a></span>
+            </li>
+                                    <li>
               <span class="ft-ch-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg></span>
               <span class="ft-ch-txt"><span class="ft-ch-lbl">Correo</span><a href="mailto:info@sime.com.py">info@sime.com.py</a></span>
             </li>
@@ -309,8 +302,7 @@
             </li>
                       </ul>
         </address>
-                          <p class="ft-note">El teléfono de atención al afiliado se suma cuando SIME lo confirme.</p>
-              </div>
+                      </div>
     </div>
   </div>
 
@@ -323,9 +315,12 @@
           <li><a href="legales.html">Política de cookies</a></li>
                   </ul>
       </nav>
-      <p class="ft-copy">© 2026 SIME Medicina Prepaga. Todos los derechos reservados.</p>
-      <p class="ft-dev">Desarrollado por Vector <span class="ft-ver">· v0.9.58-cache</span></p>
+      <p class="ft-copy">© 2027 SIME Medicina Prepaga. Todos los derechos reservados.</p>
+
       <span class="trace-cross"><span class="sime-tag" data-sime="SIME-31">SIME-31 diseño adaptable</span><span class="sime-tag" data-sime="SIME-32">SIME-32 accesibilidad</span><span class="sime-tag" data-sime="SIME-33">SIME-33 velocidad</span></span>
+    </div>
+    <div class="wrap ft-signrow">
+      <p class="ft-sign"><span class="ft-sign-lbl">Diseñado y desarrollado por</span><span class="ft-sign-name">Vector</span><span class="ft-ver">v0.9.66-cer-sin-pausa</span></p>
     </div>
   </div>
 </footer>
@@ -359,7 +354,7 @@
     <a class="btn btn-primary camp-dlg-cta" href="planes--azul.html">Conocé el Plan Azul <svg  viewBox="0 0 20 20"  width="18" height="18"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
 </a>  </div>
 </dialog>
-<script src="js/campania.js?v=0.9.58-cache" defer></script>
+<script src="js/campania.js?v=0.9.66-cer-sin-pausa" defer></script>
 <a class="wa-float" href="https://wa.me/595973929885?text=Hola%2C%20quiero%20informaci%C3%B3n." rel="noopener" target="_blank" aria-label="Escribinos por WhatsApp a un asesor SIME" data-track-cta="whatsapp_flotante">
   <span class="wa-float-tip" aria-hidden="true"><img src="img/isotipo-sime.png" alt="" width="22" height="22"><span>Hablá con un <strong>asesor SIME</strong></span></span>
   <span class="wa-float-btn" aria-hidden="true">
@@ -370,11 +365,7 @@
 </a>
 <div class="sr-only" aria-live="polite" id="live"></div>
 <div class="toast" id="toast" role="status" hidden></div>
-<script src="js/sime.js?v=0.9.58-cache" defer></script>
-<script>
-/* Vista previa estática: los formularios no envían datos. */
-document.addEventListener('submit', function (e) { e.preventDefault(); e.stopImmediatePropagation();
-  var t = document.getElementById('toast'); if (t) { t.textContent = 'Vista previa sin envío: en esta versión los formularios no envían ni guardan datos.'; t.hidden = false; setTimeout(function () { t.hidden = true; }, 4000); } }, true);
-</script>
+<script src="js/sime.js?v=0.9.66-cer-sin-pausa" defer></script>
+<script src="js/vista-previa.js?v=0.9.66-cer-sin-pausa" defer></script>
 </body>
 </html>

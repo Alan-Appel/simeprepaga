@@ -1,5 +1,3 @@
-/* Propuesta de Inicio v2 (10/12/2026) — maqueta, sin implementar.
-   Un solo sistema: azul y verde de SIME + color de cada línea de planes, Manrope en títulos, curvas de las piezas. */
 .i2 { --i2-r: 28px; background: linear-gradient(180deg, #F4F7FB 0, #fff 520px); }
 .i2 h1, .i2 h2 { font-family: var(--font-display); color: var(--sime-blue); letter-spacing: -.03em; }
 .i2-sec { padding: 72px 0 0; }
@@ -14,7 +12,6 @@
 .i2-btn-outline { background: #fff; color: var(--sime-blue); box-shadow: inset 0 0 0 2px var(--sime-blue); }
 .i2-btn-outline:hover { background: #F1F4FA; }
 
-/* ---------- 1. Hero ---------- */
 .i2-hero { padding: 28px 0 0; }
 .i2-hero-card { --h1: #223A79; --h2: #57BC9F; position: relative; display: grid; grid-template-columns: minmax(0, 1.02fr) minmax(0, 1fr); min-height: 540px; border-radius: 36px; overflow: hidden; isolation: isolate;
   background: radial-gradient(120% 90% at 100% 0, #E4F4EF 0, rgba(228,244,239,0) 55%), linear-gradient(135deg, #F7FAFD 0, #EAF0F8 100%); box-shadow: 0 1px 2px rgba(24,33,58,.05), 0 24px 60px rgba(24,33,58,.10); }
@@ -39,7 +36,6 @@
 .i2-hero-card.is-swap .i2-person, .i2-hero-card.is-swap .i2-badge { opacity: 0; }
 @media (prefers-reduced-motion: reduce) { .i2-person, .i2-badge, .i2-shapes * { transition: none; } }
 
-/* ---------- 2. Acceso por etapa ---------- */
 .i2-need-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
 .i2-need-card { position: relative; display: grid; grid-template-rows: 190px auto; height: 100%; border-radius: 24px; overflow: hidden; background: #fff; text-decoration: none; color: var(--ink); box-shadow: 0 1px 2px rgba(24,33,58,.05), 0 12px 30px rgba(24,33,58,.07); transition: transform .2s ease, box-shadow .2s ease; }
 .i2-need-card:hover { transform: translateY(-3px); box-shadow: 0 1px 2px rgba(24,33,58,.05), 0 18px 40px rgba(24,33,58,.12); }
@@ -59,7 +55,6 @@
 .i2-ic { flex: none; width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; background: var(--sime-green-soft); color: #223A79; }
 .i2-ic svg { width: 24px; height: 24px; }
 
-/* ---------- 3. Líneas ---------- */
 .i2-rail { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 3 * 16px) / 4); gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 14px; scrollbar-width: thin; }
 .i2-line { scroll-snap-align: start; display: grid; grid-template-rows: 230px auto; border-radius: 24px; overflow: hidden; background: #fff; text-decoration: none; color: var(--ink); box-shadow: 0 1px 2px rgba(24,33,58,.05), 0 12px 30px rgba(24,33,58,.07); }
 .i2-line-art { position: relative; overflow: hidden; background: linear-gradient(180deg, #fff 0, var(--s) 100%); }
@@ -73,7 +68,6 @@
 .i2-line-body small { color: var(--ink-2); font-size: .875rem; }
 .i2-line-body .more { margin-top: 4px; font-weight: 700; color: var(--sime-blue); }
 
-/* ---------- 4. Respaldo ---------- */
 .i2-trust-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: center; }
 .i2-trust-photo { position: relative; border-radius: 32px 32px 32px 160px; overflow: hidden; aspect-ratio: 5 / 4; background: #EAF0F8; }
 .i2-trust-photo img { width: 100%; height: 100%; object-fit: cover; }
@@ -84,7 +78,6 @@
 .i2-trust-list strong { font: 800 1.0625rem/1.2 var(--font-display); color: var(--sime-blue); }
 .i2-trust-list p { color: var(--ink-2); margin-top: 3px; }
 
-/* ---------- 5. Bienestar ---------- */
 .i2-well-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 16px; }
 .i2-post { position: relative; display: block; min-height: 340px; border-radius: 24px; overflow: hidden; text-decoration: none; color: #fff; background: #223A79; }
 .i2-post img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
@@ -95,7 +88,6 @@
 .i2-post-txt strong { font: 800 1.25rem/1.2 var(--font-display); }
 .i2-post.is-big .i2-post-txt strong { font-size: 1.625rem; }
 
-/* ---------- 6. Cierre ---------- */
 .i2-close { padding-bottom: 80px; }
 .i2-close-card { position: relative; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); align-items: center; gap: 24px; padding: 56px 64px 72px; border-radius: 36px; background: radial-gradient(90% 120% at 100% 100%, #2E6FA0 0, rgba(46,111,160,0) 60%), linear-gradient(120deg, #1B2F66 0, #223A79 60%, #24508F 100%); color: #fff; }
 .i2-close-card h2 { color: #fff; font-size: clamp(1.875rem, 1.2rem + 2vw, 2.75rem); line-height: 1.06; font-weight: 800; }
@@ -109,7 +101,6 @@
 .i2-close-faces img { position: absolute; left: 50%; bottom: -4%; transform: translateX(-50%); height: 112%; width: auto; }
 .i2-close-wave { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 70px; }
 
-/* ---------- Celular y tablet ---------- */
 @media (max-width: 1100px) {
   .i2-need-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .i2-rail { grid-auto-columns: calc((100% - 16px) / 2.2); }
@@ -148,7 +139,7 @@
   .i2-close-faces span { width: 84px; height: 84px; margin-left: -16px; border-width: 4px; }
   .i2-close-faces span:nth-child(2) { width: 94px; height: 94px; transform: translateY(-6px); }
 }
-/* Ajustes */
+
 .i2-person { -webkit-mask-image: linear-gradient(90deg, #000 86%, transparent 100%); mask-image: linear-gradient(90deg, #000 86%, transparent 100%); }
 .i2-pills em { display: inline-block; line-height: 1.2; }
 .i2-railnav { display: flex; align-items: center; gap: 8px; }
@@ -157,7 +148,6 @@
 .i2-railnav .i2-link { margin-left: 10px; }
 @media (max-width: 760px) { .i2-railnav button { display: none; } .i2-railnav .i2-link { margin-left: 0; } }
 
-/* ---------- Portada «Key Visual 2026» (11/12): degradado oficial de cuatro esquinas por plan ---------- */
 @property --kv-tl { syntax: '<color>'; inherits: true; initial-value: #1f3677; }
 @property --kv-tr { syntax: '<color>'; inherits: true; initial-value: #aabab9; }
 @property --kv-bl { syntax: '<color>'; inherits: true; initial-value: #58bd9f; }
@@ -199,7 +189,6 @@
   .kv-tabs button { flex: none; padding: 7px 11px; }
 }
 
-/* ---------- 1b. «No todos necesitamos lo mismo» (11/12): selector de líneas ---------- */
 .i2-pick { position: relative; overflow: hidden; padding: 96px 0 88px; margin-top: 40px; background: linear-gradient(180deg, #F6F8FC 0, #F1F4FA 100%); }
 .i2-pick-curves { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }
 .i2-pick-wrap { position: relative; z-index: 1; padding-left: max(var(--gutter-l), 72px); padding-right: max(var(--gutter-r), 72px); }
@@ -268,7 +257,6 @@
   .i2-pick-go { width: 46px; height: 46px; }
 }
 
-/* 2. ¿Por qué elegirnos? */
 .i2-why { padding: 104px 0 24px; background: #fff; }
 .i2-why-wrap { padding-left: max(var(--gutter-l), 72px); padding-right: max(var(--gutter-r), 72px); }
 .i2-why-head { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 64px; align-items: end; margin-bottom: 56px; }
@@ -329,7 +317,6 @@
 }
 @media (prefers-reduced-motion: reduce) { .i2-why-feature img, .i2-why-ftxt em span { transition: none; } }
 
-/* 4. Respaldo: foto + doble identidad */
 .i2-back { padding: 112px 0 16px; }
 .i2-back-wrap { padding-left: max(var(--gutter-l), 72px); padding-right: max(var(--gutter-r), 72px); display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 88px; align-items: center; }
 .i2-back-art { position: relative; padding-bottom: 36px; }
@@ -363,7 +350,6 @@
   .i2-back-lead { font-size: 1.0625rem; }
 }
 
-/* ¿Por qué elegirnos? — círculo de la pieza con los médicos */
 .i2-why-grid { align-items: center; }
 .i2-why-circle { position: relative; margin: 0 auto; width: min(100%, 500px); }
 .i2-why-circle img { position: relative; z-index: 1; display: block; width: 100%; height: auto; }
@@ -372,14 +358,12 @@
 @media (max-width: 1100px) { .i2-why-circle { width: min(100%, 440px); } }
 @media (max-width: 760px) { .i2-why-circle { width: min(92%, 340px); margin-bottom: 12px; } .i2-why-circle figcaption { padding: 12px 22px; border-radius: 12px; } }
 
-/* ¿Por qué elegirnos? — foto del médico (reemplaza el círculo) */
 .i2-why-photo { position: relative; margin: 0 auto 32px; width: min(100%, 440px); }
 .i2-why-photo img { display: block; width: 100%; height: auto; filter: drop-shadow(0 10px 28px rgba(34,58,121,.14)); }
 .i2-why-photo figcaption { position: absolute; left: 50%; bottom: 0; transform: translate(-50%, 45%); white-space: nowrap; padding: 16px 34px; border-radius: 16px; background: #57BC9F; color: #223A79; font: 800 clamp(1.125rem, .9rem + .6vw, 1.5rem)/1 var(--font-display); letter-spacing: -.01em; box-shadow: 0 16px 32px -14px rgba(34,58,121,.45); }
 @media (max-width: 1100px) { .i2-why-photo { width: min(100%, 380px); } }
 @media (max-width: 760px) { .i2-why-photo { width: min(88%, 300px); margin-bottom: 36px; } .i2-why-photo figcaption { padding: 12px 22px; border-radius: 12px; } }
 
-/* 3. Prevención masculina · campaña Plan Azul */
 .i2-azul { padding: 104px 0 8px; }
 .i2-azul-wrap { padding-left: max(var(--gutter-l), 72px); padding-right: max(var(--gutter-r), 72px); }
 .i2-azul-card { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: 520px; border-radius: 40px; overflow: hidden; isolation: isolate; color: #fff;
@@ -418,7 +402,6 @@
   .i2-azul-lead { font-size: 1.0625rem; }
 }
 
-/* Plan Azul: lazo y barra de marcas */
 .i2-azul-ribbon { width: 26px; height: auto; flex: none; filter: drop-shadow(0 4px 8px rgba(0,0,0,.25)); }
 .i2-azul-brands { margin-top: 36px; display: inline-flex; align-items: center; gap: 18px; padding: 14px 22px; border-radius: 18px; background: rgba(255,255,255,.08); box-shadow: inset 0 0 0 1px rgba(255,255,255,.16); backdrop-filter: blur(6px); }
 .i2-azul-brands img { display: block; height: 24px; width: auto; }
@@ -428,7 +411,6 @@
 .i2-azul-cta { margin-top: 28px; }
 .i2-azul-copy h2 { font-size: clamp(2.5rem, 1.5rem + 3vw, 4rem); }
 
-/* 7. Franja de contacto previa al pie */
 .i2-contact { padding: 88px 0 72px; }
 .i2-contact-wrap { padding-left: max(var(--gutter-l), 72px); padding-right: max(var(--gutter-r), 72px); }
 .i2-contact-card { display: flex; align-items: center; justify-content: space-between; gap: 40px; padding: 26px 44px; border-radius: 28px; background: #fff; box-shadow: 0 1px 2px rgba(24,33,58,.06), 0 18px 44px -18px rgba(34,58,121,.28); border: 1px solid #E7E7ED; }
@@ -459,11 +441,9 @@
   .i2-azul-brands span { height: 20px; }
 }
 
-/* Franja de contacto: mismo ancho que el pie */
 .i2-contact { padding: 40px 0 64px; }
 .i2-contact-wrap { padding-left: var(--gutter-l); padding-right: var(--gutter-r); }
 
-/* 8. Herramientas de SIME */
 .i2-tools { position: relative; overflow: hidden; padding: 104px 0 24px; background: linear-gradient(180deg, #fff 0%, #F7F8FB 100%); }
 .i2-tools-arc { position: absolute; right: -140px; top: -150px; width: 520px; pointer-events: none; }
 .i2-tools-head { position: relative; margin-bottom: 48px; }
@@ -490,7 +470,6 @@
 .i2-tool-btn:hover span { transform: translateX(4px); }
 .i2-tool-btn:focus-visible { outline: 3px solid #57BC9F; outline-offset: 3px; }
 
-/* abanico de planes */
 .i2-fan { position: relative; height: 340px; }
 .i2-fan-card { position: absolute; top: 20px; left: 8%; width: 168px; height: 250px; border-radius: 22px; padding: 22px 18px; display: grid; align-content: start; justify-items: center; gap: 10px; background: linear-gradient(170deg, #fff 0%, var(--a) 45%, var(--b) 130%); box-shadow: 0 18px 36px -18px rgba(34,58,121,.45), inset 0 0 0 1px rgba(255,255,255,.7); transform-origin: 50% 110%; overflow: hidden; transition: transform .35s cubic-bezier(.2,.7,.2,1); }
 .i2-fan-card::after { content: ""; position: absolute; left: -30%; right: -30%; bottom: -55%; height: 90%; border-radius: 50%; background: var(--b); opacity: .45; }
@@ -509,7 +488,6 @@
 .i2-tool--planes:hover .i2-fan-card.c3 { transform: translateX(110px) rotate(11deg); }
 .i2-tool--planes:hover .i2-fan-card.c2 { transform: translateX(56px) rotate(4deg); }
 
-/* laptop de cartilla */
 .i2-laptop { position: relative; margin-right: -40px; transform: perspective(1200px) rotateY(-14deg) rotateX(4deg); transform-origin: left center; }
 .i2-laptop-screen { position: relative; display: grid; gap: 10px; align-content: start; aspect-ratio: 16 / 10.5; padding: 18px 18px 16px; border-radius: 14px 14px 0 0; background: linear-gradient(180deg, #fff, #F5F8FC); border: 10px solid #23262E; border-bottom-width: 14px; box-shadow: 0 28px 50px -24px rgba(24,33,58,.55); overflow: hidden; }
 .i2-laptop-screen::after { content: ""; position: absolute; right: -40px; top: -40px; width: 120px; height: 120px; border-radius: 50%; border: 20px solid #57BC9F; opacity: .14; }
@@ -544,7 +522,7 @@
   .i2-fan-card.c2 { transform: translateX(40px) rotate(3deg); }
 }
 @media (prefers-reduced-motion: reduce) { .i2-fan-card, .i2-tool-btn, .i2-tool-btn span { transition: none; } }
-/* ajustes abanico y laptop */
+
 .i2-fan { height: 320px; }
 .i2-fan-card { width: 138px; height: 208px; left: 2%; padding: 18px 14px; }
 .i2-fan-card.c2, .i2-fan-card.c3, .i2-fan-card.c4 { justify-items: end; }
@@ -576,7 +554,7 @@
 .i2-fan-card.c1 i { gap: 4px; justify-content: space-between; padding: 9px 8px; }
 .i2-fan-card.c4 b { font-size: .875rem; }
 .i2-tool-btn { white-space: nowrap; }
-/* detalles del abanico */
+
 .i2-fan-card::after { display: none; }
 .i2-fan-card::before { content: ""; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(125deg, rgba(255,255,255,.75) 0%, rgba(255,255,255,0) 38%), radial-gradient(120% 60% at 50% -10%, rgba(255,255,255,.6), transparent 60%); pointer-events: none; z-index: 1; }
 .i2-fan-wave { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 52%; z-index: 0; }
@@ -592,13 +570,11 @@
 .i2-fan-card.c2 .i2-fan-chip svg, .i2-fan-card.c3 .i2-fan-chip svg, .i2-fan-card.c4 .i2-fan-chip svg { width: 17px; height: 17px; }
 .i2-fan-card.c2 .i2-fan-chip { color: #56683F; } .i2-fan-card.c3 .i2-fan-chip { color: #8A6D2E; } .i2-fan-card.c4 .i2-fan-chip { color: #6E4BA6; }
 
-/* Franja de contacto: acción debajo de cada número (12/12/2026) */
 .i2-contact-list a { grid-template-areas: "lbl ." "num ico" "cta ."; }
 .i2-contact-list .cta { grid-area: cta; justify-self: end; margin-top: 8px; font: 700 .875rem/1 var(--font-display); color: #57BC9F; letter-spacing: .01em; }
 .i2-contact-list a:hover .cta { color: #223A79; }
 @media (max-width: 720px) { .i2-contact-list .cta { justify-self: end; } }
 
-/* ===== 15/12: Respaldo con render del sanatorio y sello «30 años cuidando tu salud» (pedido de Alan) ===== */
 .i2-back { padding: 96px 0 40px; }
 .i2-back-photo.is-render { aspect-ratio: .98; background: linear-gradient(180deg, #eef0f4 0%, #e4e7ee 100%); }
 .i2-back-photo.is-render img { object-position: 50% 12%; filter: saturate(1.04) contrast(1.03); }
@@ -609,7 +585,6 @@
   .i2-back-photo.is-render { aspect-ratio: .92; }
 }
 
-/* ===== v0.9.22 Contacto bajo la portada (pedido de Alan 15/12): tarjeta que baja desde debajo de la portada ===== */
 .i2-hero { position: relative; z-index: 2; }
 .i2-contact.is-top { position: relative; z-index: 1; padding: 0 0 34px; margin-top: -30px; overflow: hidden; }
 .i2-contact.is-top .i2-contact-wrap { padding-left: var(--gutter-l); padding-right: var(--gutter-r); padding-bottom: 6px; }
@@ -627,14 +602,12 @@
   .i2-contact.is-top .i2-contact-card { margin: 0 10px; padding-top: 44px; border-radius: 0 0 22px 22px; }
 }
 
-/* v0.9.29 QR «Hablá con un asesor SIME» dentro de la tarjeta de contacto (solo pantallas grandes) */
 .i2-asesor { padding-left: 40px; border-left: 1.5px solid #E7E7ED; gap: 16px; }
 .i2-asesor .asesor-qr { width: 84px; height: 84px; padding: 7px; }
 .i2-asesor .asesor-t { font-size: 1rem; }
 .i2-asesor .asesor-t svg { width: 28px; height: 28px; }
 @media (max-width: 1000px) { .i2-asesor { display: none; } }
 
-/* v0.9.47 · Atención móvil (reemplaza «Explorá nuestros planes») */
 .i2-tool--movil { background: linear-gradient(145deg, #F1F4FB 0%, #EEF2FA 55%, #EAF1F7 100%); }
 .i2-tool--movil .i2-tool-ic { background: #DFE6F6; }
 .i2-tool--movil .i2-tool-copy p { max-width: 26ch; }
@@ -662,7 +635,6 @@
 }
 @media (prefers-reduced-motion: reduce) { .i2-movil img { transition: none; } }
 
-/* v0.9.49 · Cartilla en celular (reemplaza la computadora) */
 .i2-phone { position: relative; justify-self: center; width: 216px; padding: 9px; border-radius: 38px; background: #23262E; box-shadow: inset 0 0 0 2px #3A3E48, 0 30px 50px -26px rgba(24,33,58,.6); transform: perspective(1200px) rotateY(-12deg) rotateX(3deg) rotate(2deg); }
 .i2-phone::before { content: ""; position: absolute; right: -3px; top: 96px; width: 3px; height: 48px; border-radius: 0 3px 3px 0; background: #3A3E48; }
 .i2-phone-screen { position: relative; display: grid; gap: 11px; align-content: start; aspect-ratio: 9 / 18.5; padding: 14px 14px 16px; border-radius: 30px; background: linear-gradient(180deg, #fff, #F4F8F7); overflow: hidden; }
@@ -692,7 +664,6 @@
 @media (max-width: 640px) { .i2-phone { width: 190px; } .i2-movil-gema { width: 54%; } }
 @media (max-width: 1000px) { .i2-movil { align-self: start; width: 100%; } }
 
-/* v0.9.50 · Anchos intermedios (notebooks con escala 125 %: ~1000-1240 px) conservan el diseño de escritorio */
 @media (min-width: 1001px) and (max-width: 1240px) {
   .i2-contact-card { gap: 24px; padding: 22px 28px; }
   .i2-contact-logo { width: 120px; }
