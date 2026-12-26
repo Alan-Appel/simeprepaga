@@ -1,18 +1,9 @@
 .lg { --lg-top: calc(var(--strip-h, 34px) + 100px); padding-bottom: var(--s-96); }
-.lg-crumbs { padding-top: var(--s-32); }
-.lg-crumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: var(--s-8); margin: 0; padding: 0; font-size: var(--fs-14); color: var(--ink-2); }
-.lg-crumbs li + li::before { content: "/"; margin-right: var(--s-8); color: var(--line-strong); }
-.lg-crumbs a { color: var(--ink-2); text-underline-offset: 3px; }
-.lg-crumbs [aria-current] { color: var(--ink); }
-.lg-head { max-width: 760px; padding: var(--s-24) 0 var(--s-32); border-bottom: 1px solid var(--line); }
+.lg-head { max-width: 760px; padding: var(--s-48) 0 var(--s-32); border-bottom: 1px solid var(--line); }
 .lg-head h1 { font-family: var(--font-display, var(--font)); font-size: clamp(2rem, 1.4rem + 2vw, 2.75rem); line-height: 1.15; letter-spacing: -0.01em; color: var(--sime-blue); margin: 0 0 var(--s-12); }
 .lg-lead { font-size: 1.125rem; line-height: 1.55; color: var(--ink-2); margin: 0 0 var(--s-16); }
 .lg-meta { font-size: var(--fs-14); color: var(--ink-2); margin: 0 0 var(--s-16); }
 .lg-draft { font-size: var(--fs-14); line-height: 1.5; color: var(--demo-ink); background: var(--demo-bg); border-left: 3px solid #E0B54A; padding: var(--s-8) var(--s-12); margin: 0 0 var(--s-24); border-radius: 0 var(--r-8) var(--r-8) 0; }
-.lg-docs ul { list-style: none; display: flex; flex-wrap: wrap; gap: var(--s-8) var(--s-24); margin: 0; padding: 0; font-size: var(--fs-16); }
-.lg-docs a { color: var(--sime-blue); text-decoration: none; padding: 6px 0; border-bottom: 2px solid transparent; font-weight: 600; }
-.lg-docs a:hover { border-bottom-color: var(--line-strong); }
-.lg-docs a[aria-current] { color: var(--ink); border-bottom-color: var(--sime-green); }
 
 .lg-grid { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: var(--s-64); padding-top: var(--s-48); }
 .lg-toc { position: sticky; top: var(--lg-top); align-self: start; max-height: calc(100vh - var(--lg-top) - 24px); overflow: auto; }
@@ -76,10 +67,10 @@
   .lg-sec { padding: var(--s-32) 0; }
   .lg-summary { padding: var(--s-16) var(--s-16); }
   .lg-body { font-size: 1rem; }
-  .lg-head { padding-bottom: var(--s-24); }
-  .lg-docs ul { gap: var(--s-4) var(--s-16); font-size: .9375rem; }
+  .lg-head { padding: var(--s-32) 0 var(--s-24); }
 }
 @media (prefers-reduced-motion: reduce) { .lg-toc-m summary::after { transition: none; } }
-@media print { .lg-toc, .lg-toc-m, .lg-docs, .lg-crumbs, .site-header, .site-footer, .demo-strip { display: none !important; } .lg-grid { display: block; } }
+@media print { .lg-toc, .lg-toc-m, .site-header, .site-footer, .demo-strip { display: none !important; } .lg-grid { display: block; } }
 .lg-prefs { border-left: 3px solid var(--sime-green); padding: 4px 0 4px 16px; margin: 0 0 var(--s-16); }
 .lg-prefs p:last-child { margin-bottom: 0; }
+.lg-head .lg-draft { margin-bottom: 0; }
