@@ -684,3 +684,6 @@
   .i2-tool--cartilla { padding-right: 40px; }
   .i2-phone { width: 200px; zoom: .8; }
 }
+
+.i2-phone-bar em { position: relative; width: 18px; padding: 1px; box-sizing: border-box; background: linear-gradient(90deg, #23262E 0 80%, transparent 80%) content-box; }
+.i2-phone-bar em::after { content: ""; position: absolute; right: -3.5px; top: 50%; width: 2px; height: 3.5px; border-radius: 0 1px 1px 0; background: #23262E; transform: translateY(-50%); }

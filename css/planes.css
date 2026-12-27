@@ -1019,3 +1019,11 @@ a.cl-cover:hover .cl-cover-name, a.cl-cover:focus-visible .cl-cover-name { color
 .fb-sb.is-logo img { width: auto; height: 2.9em; display: block; filter: drop-shadow(0 1px 6px rgba(0, 0, 0, .25)); }
 
 .cl-cover-sb { position: absolute; left: 9%; bottom: 5%; z-index: 2; width: 36%; height: auto; filter: drop-shadow(0 1px 4px rgba(0, 0, 0, .3)); }
+
+.cl-name { container-type: inline-size; }
+.cl-name .cl-logo { max-width: none; max-height: calc(100cqi / var(--r, 3)); }
+@media (min-width: 961px) {
+  
+  .cl-plans { column-gap: 0; }
+  .cl-plan:not(:last-child) { padding-right: clamp(28px, 3.6vw, 48px); }
+}
