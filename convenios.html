@@ -22,7 +22,7 @@
   <link rel="preload" href="fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/source-sans-3-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/sime.css?v=0.9.73-sin-version-pie">
+  <link rel="stylesheet" href="css/sime.css?v=0.9.74-alianzas">
     <link rel="icon" href="favicon.ico">
 </head>
 <body class="">
@@ -52,7 +52,14 @@
           </ul>
         </li>
         <li><a href="cartilla.html" >Cartilla</a></li>
-        <li><a href="convenios.html"  aria-current="page" >Convenios</a></li>
+        <li class="nav-dd" data-js="nav-dd">
+          <button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="nav-dd-convenios"  data-current >Convenios <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub" id="nav-dd-convenios">
+            <li><a href="convenios.html#instituciones"><strong>Convenios</strong><span>Instituciones con convenio</span></a></li>
+            <li><a href="convenios.html#licitaciones"><strong>Licitaciones</strong><span>Empresas e instituciones</span></a></li>
+            <li><a href="convenios.html#alianzas"><strong>Alianzas</strong><span>Descuentos para afiliados de SIME</span></a></li>
+          </ul>
+        </li>
         <li><a href="contacto.html" >Contacto</a></li>
       </ul>
     </nav>
@@ -88,6 +95,8 @@
       <li class="mm-sub"><a href="comparar.html" >Comparar planes</a></li>
       <li><a href="cartilla.html">Cartilla</a></li>
       <li><a href="convenios.html"  aria-current="page" >Convenios</a></li>
+      <li class="mm-sub"><a href="convenios.html#licitaciones">Licitaciones</a></li>
+      <li class="mm-sub"><a href="convenios.html#alianzas">Alianzas</a></li>
       <li><a href="contacto.html" >Contacto</a></li>
     </ul>
   </nav>
@@ -107,7 +116,7 @@
   <h1>Instituciones con las que <span>tenemos convenio</span></h1>
 </div></section>
 <section class="cv-sec" aria-label="Convenios"><div class="wrap">
-  <ul class="cv-grid" role="list">
+  <ul class="cv-grid" id="instituciones" role="list">
         <li><img src="img/convenios/urologie-gronau.webp" alt="Urologie Gronau, St. Antonius-Hospital Gronau" loading="lazy" decoding="async"><span class="sr-only">Urologie Gronau, St. Antonius-Hospital Gronau</span></li>
         <li><img src="img/convenios/eau.webp" alt="European Association of Urology" loading="lazy" decoding="async"><span class="sr-only">European Association of Urology</span></li>
         <li><img src="img/convenios/aeu.webp" alt="Asociación Española de Urología" loading="lazy" decoding="async"><span class="sr-only">Asociación Española de Urología</span></li>
@@ -115,7 +124,7 @@
         <li><img src="img/convenios/ebu.webp" alt="European Board of Urology" loading="lazy" decoding="async"><span class="sr-only">European Board of Urology</span></li>
         <li><img src="img/convenios/dgu.webp" alt="Deutsche Gesellschaft für Urologie" loading="lazy" decoding="async"><span class="sr-only">Deutsche Gesellschaft für Urologie</span></li>
       </ul>
-  <header class="cv-lic-head">
+  <header class="cv-lic-head" id="licitaciones">
     <p class="cv-eyebrow">Licitaciones</p>
     <h2>Instituciones y empresas que <span>trabajan con nosotros</span></h2>
   </header>
@@ -168,6 +177,22 @@
             <li>
               <span class="cv-lic-name">Jotacebe E.A.S.</span>
           </li>
+      </ul>
+  
+  <header class="cv-lic-head" id="alianzas">
+    <p class="cv-eyebrow">Alianzas</p>
+    <h2>Beneficios para afiliados <span>con nuestras alianzas</span></h2>
+  </header>
+  <ul class="cv-al" role="list">
+        <li class="cv-al-card">
+      <div class="cv-al-logo"><img src="img/alianzas/visual-care.webp" alt="Visual Care · Clínica oftalmológica" width="375" height="78" loading="lazy" decoding="async"></div>
+      <div class="cv-al-body">
+        <p class="cv-al-off">25% OFF</p>
+        <h3>Visual Care · Clínica oftalmológica</h3>
+        <p>Descuento para afiliados de SIME en la clínica oftalmológica Visual Care.</p>
+        <a class="cv-al-more" href="contacto.html">Consultá las condiciones <svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true" focusable="false"><path d="M7 13l6-6M8 7h5v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </li>
       </ul>
   <p class="cv-note">Vista previa: SIME confirma el alcance de cada convenio antes de publicar.</p>  <aside class="cv-emp">
     <div><h2>¿Buscás un plan para tu empresa?</h2><p>Contanos cuántas personas querés cubrir y un asesor te prepara una propuesta.</p></div>
@@ -324,7 +349,7 @@
     <a class="btn btn-primary camp-dlg-cta" href="planes--azul.html">Conocé el Plan Azul <svg  viewBox="0 0 20 20"  width="18" height="18"  fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
 </a>  </div>
 </dialog>
-<script src="js/campania.js?v=0.9.73-sin-version-pie" defer></script>
+<script src="js/campania.js?v=0.9.74-alianzas" defer></script>
 <a class="wa-float" href="https://wa.me/595973929885?text=Hola%2C%20quiero%20informaci%C3%B3n." rel="noopener" target="_blank" aria-label="Escribinos por WhatsApp a un asesor SIME" data-track-cta="whatsapp_flotante">
   <span class="wa-float-tip" aria-hidden="true"><img src="img/isotipo-sime.png" alt="" width="22" height="22"><span>Hablá con un <strong>asesor SIME</strong></span></span>
   <span class="wa-float-btn" aria-hidden="true">
@@ -335,7 +360,7 @@
 </a>
 <div class="sr-only" aria-live="polite" id="live"></div>
 <div class="toast" id="toast" role="status" hidden></div>
-<script src="js/sime.js?v=0.9.73-sin-version-pie" defer></script>
-<script src="js/vista-previa.js?v=0.9.73-sin-version-pie" defer></script>
+<script src="js/sime.js?v=0.9.74-alianzas" defer></script>
+<script src="js/vista-previa.js?v=0.9.74-alianzas" defer></script>
 </body>
 </html>
