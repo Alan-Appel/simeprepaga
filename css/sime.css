@@ -1891,4 +1891,3 @@ a.ft-backing-logo { opacity: 1; }
 .cv-al-body p:not(.cv-al-off) { margin: 0; color: var(--ink-2); line-height: 1.55; }
 .cv-al-more { margin-top: auto; padding-top: 8px; display: inline-flex; align-items: center; gap: 6px; font-weight: 700; color: #1f7a62; text-decoration: none; }
 .cv-al-more:hover { text-decoration: underline; }
-[id="instituciones"], [id="licitaciones"], [id="alianzas"] { scroll-margin-top: 96px; }
